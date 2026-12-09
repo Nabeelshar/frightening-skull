@@ -1,48 +1,479 @@
 [
   {
-    "slug": "my-wife-and-mother-in-law-want-me-v1-00-waffle",
-    "title": "My Wife and mother-in-law Want Me",
-    "version": "V1.00",
-    "version_full": "1.00",
-    "developer": "waffle",
-    "developer_links": [],
+    "slug": "path-of-redemption-v1-1-beta-jonestep",
+    "title": "Path of Redemption",
+    "version": "v1.1 Beta",
+    "version_full": "1.1 – First public demo",
+    "developer": "JoneStep",
+    "developer_links": [
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/cw/JoeStep594"
+      },
+      {
+        "label": "Itch.io",
+        "url": "https://jonestep.itch.io/echoes-of-redemption"
+      }
+    ],
     "installation": [],
     "status": "Ongoing",
-    "engine": "Completed",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English",
+    "release": "2026-12-09",
+    "updated": "2026-12-09",
+    "published": "2026-12-10",
+    "censored": "",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "3dcg",
+      "animated",
+      "graphic violence",
+      "male protagonist",
+      "parody",
+      "rape"
+    ],
+    "genres": [
+      "3DCG",
+      "Animated",
+      "Male Protagonist"
+    ],
+    "overview": "Pain breeds anger, and anger breeds more pain, a cycle that never ends. Madara Uchiha dreamed of a world where everyone could live in peace, but his grand plan was crushed. He closed his eyes to rest forever… and woke up somewhere he didn’t know. Will he surrender to despair, or can he still find faith in humanity? Path of Redemption is a story-driven game built around dialogue choices. What you choose affects the characters, and some choices build up points that matter later. Certain scenes also include quick-time events. Many scenes are animated, not just the H-scenes.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "changelog": [
+      [
+        "1.1",
+        [
+          "First public demo"
+        ]
+      ]
+    ],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Linux": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/lS93hZZa#yBTOG3VS-f1XeByO6v1TFmCmn0SKkMg9q3wT76tVtLw"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/a3l5nvgd3p59/Path_of_Redemption-V.1.1-pc.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/TihVH9TX"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/jTyQZeQS7k6"
+        }
+      ],
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/lS93hZZa#yBTOG3VS-f1XeByO6v1TFmCmn0SKkMg9q3wT76tVtLw"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/a3l5nvgd3p59/Path_of_Redemption-V.1.1-pc.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/TihVH9TX"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/jTyQZeQS7k6"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/1blQxBaD#Xo2jWs_z5u5ce_goOBomieYTuZXFvUUG5R1d3eYgk6U"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/eft04avftc6n/Path_of_Redemption-V.1.1-mac.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/J5v7ziFj"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/LcvVuQwBdYw"
+        }
+      ],
+      "Android": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/NStyiQrB#kWxmWLYUsqtUbZyvLFHf6fJpvsuu_G2FGMSCBNil65k"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/qari56heosnf/Path_of_Redemption-1.1-1796752175-release.apk"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/HoxWnHAH"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/t9sremphe7x"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/path-of-redemption-v1-1-beta-jonestep/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "hook-her-up-v0-3-fleshforge-studio",
+    "title": "Hook Her Up!",
+    "version": "v0.3",
+    "version_full": "0.3",
+    "developer": "FleshForge Studio",
+    "developer_links": [
+      {
+        "label": "FleshForge Studio",
+        "url": "https://f95zone.to/members/fleshforge-studio.5565767/"
+      },
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/c/FleshForgeStudio"
+      },
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/5556610/"
+      },
+      {
+        "label": "Website",
+        "url": "https://fleshforgestudio.com/"
+      },
+      {
+        "label": "Discord",
+        "url": "https://discord.gg/UjpaZetKVW"
+      },
+      {
+        "label": "itch.io",
+        "url": "https://fleshforgestudio.itch.io/hook-her-up"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Godot",
     "os": "Windows",
-    "language": "Japanese, English (AI TEXT )",
-    "release": "2025-09-09",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
-    "censored": "Yes",
+    "language": "English (+30 more)",
+    "release": "2026-12-09",
+    "updated": "2026-12-09",
+    "published": "2026-12-10",
+    "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
       "2dcg",
-      "anal sex",
+      "ai cg",
+      "animated",
+      "big ass",
       "big tits",
-      "censored",
-      "corruption",
-      "creampie",
-      "groping",
-      "group sex",
       "harem",
-      "japanese game",
-      "lactation",
-      "male domination",
+      "interracial",
       "male protagonist",
-      "milf",
-      "vaginal sex",
-      "voiced"
+      "monster girl",
+      "oral sex",
+      "stripping",
+      "titfuck",
+      "vaginal sex"
     ],
     "genres": [
       "2DCG",
-      "Corruption",
+      "AI CG",
+      "Animated",
       "Harem",
-      "Japanese Game",
       "Male Protagonist"
     ],
-    "overview": "The story is about a son-in-law, Shinji, who works at the same company as his mother-in-law, Sanae. Sanae is a strong-willed manager and is often worried about Shinji’s mistakes and his potential as the future company president. Sanae lives with Shinji and his wife Miyuki, and frequently scolds Shinji at home. One day, Shinji reaches his breaking point and loses his temper with Sanae. After Sanae scolds him more harshly than usual, Shinji snaps and ends up assaulting Sanae. Afterward, Shinji leaves the company in a hurry.",
+    "overview": "Name’s Dolly, sugar. Dolly’s Tackle & Tease, end of the pier. You’ve got a leaky dinghy, a rod and a hook shaped like a heart, and the sea is full of girls nobody has ever reeled in. On the way down, hands off: brush a girl and she grabs the hook early, and your dive is over. On the way up, take them all. Swing the hook through every diver, mermaid and sea-girl you can reach, haul the whole tangle up on one line and send them flying over the boat. Queens don’t hang off your hook, they fight it: reel while she’s tired, let go when she thrashes, and keep the line out of the red. Every catch fills her page in the Catch Book, from swimsuit to topless to naked to her full animated scene, all uncensored. Spend your Love at Dolly’s on a longer line, a bigger hook and a better boat, and dive again. This release opens Sunny Lagoon, Coral Reef and Shipwreck: from lifeguards, divers and mermaids to Queen Marisol, Queen Coralie and Queen Grimtide waiting at the bottom.",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [
+      [
+        "v0.3",
+        [
+          "Shipwreck + Queen Grimtide"
+        ]
+      ],
+      [
+        "v0.2",
+        [
+          "Coral Reef + Dolly’s “Store Credit” scene"
+        ]
+      ],
+      [
+        "v0.1",
+        [
+          "Initial release: Sunny Lagoon"
+        ]
+      ]
+    ],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/zJNjBK7R#OUFP-3Gr2UWqcVUGbLD0s7de1KjssMfcVSmmeyB4rdg"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/99SCs15x"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/t3qafmk10aqq/HookHerUp_v0.3_Free.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/DcyCAk3K"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/hook-her-up-v0-3-fleshforge-studio/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "studio-hearts-v0-6-3-atemsiel",
+    "title": "Studio Hearts",
+    "version": "v0.6.3",
+    "version_full": "0.6.3",
+    "developer": "Atemsiel",
+    "developer_links": [
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/Atemsiel"
+      },
+      {
+        "label": "SubscribeStar",
+        "url": "https://subscribestar.adult/atemsiel"
+      },
+      {
+        "label": "Twitter",
+        "url": "https://x.com/atemsiel"
+      },
+      {
+        "label": "Itch.io",
+        "url": "https://atemsiel.itch.io/"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac",
+    "language": "English",
+    "release": "2026-12-09",
+    "updated": "2026-12-09",
+    "published": "2026-12-09",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "3dcg",
+      "anal sex",
+      "animated",
+      "bdsm",
+      "corruption",
+      "exhibitionism",
+      "groping",
+      "internal view",
+      "male domination",
+      "male protagonist",
+      "Mobile",
+      "oral sex",
+      "prostitution",
+      "sex toys",
+      "teasing",
+      "vaginal sex",
+      "voyeurism"
+    ],
+    "genres": [
+      "3DCG",
+      "Animated",
+      "Corruption",
+      "Male Protagonist"
+    ],
+    "overview": "In Studio Hearts, you play as Marcus (Or a custom name), a 30 year old Capital Raising Associate living and working in London. He doesn’t get too much time for a personal life as a result of work, and approximately three years before the start of the story, he finds himself filling the void by talking to a camgirl, Mila, whose name can also be customised. She’s a 22 year old woman who’s been solo camming since shortly after her 18th birthday, with it subtly or not so subtly affecting almost all aspects of her life. Her goals, friendships, and even her personality have all been influenced by her work.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/ytqpkypu8fq0"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/iaml9vv4raye/StudioHearts-v0.6.3-pc.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/AXJhkPMG"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/gqWj31SP"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/ytqpkypu8fq0"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/iaml9vv4raye/StudioHearts-v0.6.3-pc.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/AXJhkPMG"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/gqWj31SP"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/ypysm4t0dck2"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/kdnoqu8c31k1/StudioHearts-v0.6.3-mac.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/pWpHJmPa"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/6xP3gkVZ"
+        }
+      ],
+      "Android": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/wqchtkxigc4m"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/4vkb4cgmp101/StudioHearts_5.3.apk"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/S1GogPQ4"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!srgSEQrS!ljxFmli2i6qUbaABcJay9GmSXGECUEkCC4sT2FMsDpw"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/studio-hearts-v0-6-3-atemsiel/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "immoral-city-tales-of-lotys-lewd-inventions-v1-0-0-chest-box",
+    "title": "Immoral City: Tales of Loty’s Lewd Inventions",
+    "version": "v1.0.0",
+    "version_full": "1.0.0",
+    "developer": "Chest Box",
+    "developer_links": [
+      {
+        "label": "DLSite",
+        "url": "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG44830.html"
+      },
+      {
+        "label": "Ci-En",
+        "url": "https://ci-en.dlsite.com/creator/3569"
+      },
+      {
+        "label": "Twitter",
+        "url": "https://twitter.com/inubako"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English",
+    "release": "2026-11-25",
+    "updated": "2026-12-09",
+    "published": "2026-12-09",
+    "censored": "Yes (Mosaics)",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2d game",
+      "2dcg",
+      "adventure",
+      "anal sex",
+      "bdsm",
+      "blackmail",
+      "bukkake",
+      "censored",
+      "combat",
+      "corruption",
+      "creampie",
+      "exhibitionism",
+      "fantasy",
+      "female domination",
+      "female protagonist",
+      "groping",
+      "group sex",
+      "humiliation",
+      "japanese game",
+      "lesbian",
+      "male domination",
+      "monster",
+      "multiple endings",
+      "multiple penetration",
+      "oral sex",
+      "prostitution",
+      "puzzle",
+      "rape",
+      "rpg",
+      "sex toys",
+      "sexual harassment",
+      "slave",
+      "stripping",
+      "tentacles",
+      "urination",
+      "vaginal sex",
+      "virgin",
+      "voyeurism"
+    ],
+    "genres": [
+      "2D Game",
+      "2DCG",
+      "Adventure",
+      "Corruption",
+      "Fantasy",
+      "Female Protagonist",
+      "Japanese Game",
+      "Multiple Endings",
+      "RPG"
+    ],
+    "overview": "Loty, a genius beauty inventor, is always late to the Academy of Invention and gives her teachers no end of trouble, but the citizens adore her and she’s hugely popular. One day, at an Academy conference, she falls for the taunts of Minister of Science Lord Makamaka and accepts a reckless bet: conquer the dungeons around the city all by herself. If she wins, she takes Lord Makamaka’s seat as minister, but if she fails, she’ll become Lord Makamaka’s sex slave. However, what awaited them ahead were dungeons filled with lewd monsters and traps, not to mention the sabotage efforts of Lord Makamaka. Will Loty make it through the dungeons safely…?",
     "size": "",
     "format": "ZIP (Windows)",
     "changelog": [],
@@ -53,560 +484,77 @@
     "mirrors": {
       "Windows": [
         {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/VopzkxpH"
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/G75baJ1r"
         },
         {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/WbNaRSqw"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/ASVr2zpZ"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/SuEZdc8QhZ8"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!tjRUhbZL!ygneBdHTQ53zdNrY_03H9cQ-81QXSScYaNPYT2R9kg0"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/my-wife-and-mother-in-law-want-me-v1-00-waffle/",
+    "source_url": "https://f95zone.to.it/immoral-city-tales-of-lotys-lewd-inventions-v1-0-0-chest-box/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "peachland-v0-6-croxy",
-    "title": "Peachland",
-    "version": "v0.6",
-    "version_full": "0.6",
-    "developer": "Croxy",
+    "slug": "lucky-desires-behind-closed-doors-v1-01-demo-forbidden-roll-studio",
+    "title": "Lucky Desires: Behind Closed Doors",
+    "version": "v1.01 demo",
+    "version_full": "1.0.1 – Demo",
+    "developer": "Forbidden Roll Studio",
     "developer_links": [
       {
-        "label": "Croxy",
-        "url": "https://f95zone.to/members/croxyx.9243611/"
+        "label": "Forbidden Roll Studio",
+        "url": "https://f95zone.to/members/forbiddenrollstudio.12116085/"
       },
       {
         "label": "Patreon",
-        "url": "https://www.patreon.com/cw/Croxy"
-      },
-      {
-        "label": "Subscribestar",
-        "url": "https://subscribestar.art/croxyx"
-      },
-      {
-        "label": "Itch",
-        "url": "https://croxyx.itch.io/peachland"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/PuGT4mnVUX"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac",
-    "language": "English",
-    "release": "2026-12-08",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "adventure",
-      "ahegao",
-      "ai cg",
-      "anal sex",
-      "animated",
-      "creampie",
-      "fantasy",
-      "female domination",
-      "footjob",
-      "handjob",
-      "harem",
-      "humor",
-      "incest",
-      "male protagonist",
-      "milf",
-      "monster girl",
-      "oral sex",
-      "pov",
-      "sandbox",
-      "spanking",
-      "stripping",
-      "titfuck",
-      "vaginal sex"
-    ],
-    "genres": [
-      "2DCG",
-      "Adventure",
-      "AI CG",
-      "Animated",
-      "Fantasy",
-      "Harem",
-      "Male Protagonist",
-      "Sandbox"
-    ],
-    "overview": "Welcome to Peachland! After a series of unexpected events, our protagonist wakes up stranded on a seemingly deserted tropical island alongside Riley and Valeira, two women who are very close to him. At first, survival seems like the biggest problem. But it doesn’t take long to discover that the island is anything but empty. Deep within the jungle live strange and exotic monster girls, each with their own desires, personalities, and secrets. Explore the island, build relationships, complete quests, fight dangerous creatures, and uncover new locations. What started as a fight for survival may slowly turn into an unforgettable erotic adventure.",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/LPxlYw9W"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/eLyiXw5c"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/aY9jyK6D#7mgLw4x6Cr5_c6escgxal12RFeuWBL1XakDRnQIc_cU"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/T9LTnw3mpfW"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/527e8si0xsfb/peachland-0.6-pc.zip"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/LPxlYw9W"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/eLyiXw5c"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/aY9jyK6D#7mgLw4x6Cr5_c6escgxal12RFeuWBL1XakDRnQIc_cU"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/T9LTnw3mpfW"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/527e8si0xsfb/peachland-0.6-pc.zip"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/LPxlYw9W"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/vhrGnNiC"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/CB1UDQKT#3y21pFlQ5oc3OyALEKg6ZqSG6OcPNwn8IIddhgsP3fQ"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/cyxTtvLjFVD"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/wms8hd1g3yb1/peachland-0.6-mac.zip"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/peachland-v0-6-croxy/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "crimson-fate-s1-beta-fleurdelis-the-witch",
-    "title": "Crimson Fate",
-    "version": "S1 Beta",
-    "version_full": "Season 1 – Beta test",
-    "developer": "Fleurdelis the Witch",
-    "developer_links": [
-      {
-        "label": "Fleurdelis the Witch",
-        "url": "https://f95zone.to/members/fleurdelis-the-witch.11172320/"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cw/FleurdelistheWitch"
-      },
-      {
-        "label": "itch.io",
-        "url": "https://witch-fleurdelis.itch.io/"
-      },
-      {
-        "label": "X/Twitter",
-        "url": "https://x.com/witchfleurdelis"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.com/invite/WzDc4NFKU"
+        "url": "https://www.patreon.com/c/ForbiddenRollStudio"
       }
     ],
     "installation": [],
     "status": "Ongoing",
     "engine": "Godot",
-    "os": "Windows, Android",
+    "os": "Windows, Mac, Android",
     "language": "English",
-    "release": "2026-12-08",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
+    "release": "2026-11-25",
+    "updated": "2026-12-09",
+    "published": "2026-12-09",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
       "2dcg",
-      "animated",
-      "fantasy",
-      "female protagonist",
-      "groping",
-      "lesbian",
-      "Mobile",
-      "monster girl",
-      "multiple endings",
+      "ai cg",
+      "big tits",
+      "male protagonist",
+      "management",
       "romance",
-      "sex toys",
-      "teasing",
-      "vaginal sex"
+      "simulator"
     ],
     "genres": [
       "2DCG",
-      "Animated",
-      "Fantasy",
-      "Female Protagonist",
-      "Multiple Endings",
+      "AI CG",
+      "Male Protagonist",
+      "Management",
       "Romance"
     ],
-    "overview": "Crimson Fate is a short gothic yuri visual novel following Elara Kane, a baker whose life is shattered when her village is destroyed by vampires. After a fateful encounter with Lilith Voss, their cold but conflicted commander, Elara becomes entangled in a story of loss, temptation, and forbidden attraction within a lavish vampire palace. As Elara navigates her complicated feelings toward Lilith, the choices she makes shape the bond that develops between them.",
+    "overview": "Your uncle left you a casino-hotel in the middle of the desert. When you arrive, the lobby is empty and the place has seen better days. Now you have to decide what to fix first, who to trust, and how much you want to know about the place you just inherited. Lucky Desires: Behind Closed Doors is an 18+ narrative casino management game. v0.2.1 is a free beta gameplay demo focused on the core management loop. It includes the opening story, a guided first day, staffing, renovations, debt management, and character events.",
     "size": "",
-    "format": "ZIP (Windows) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/so7r2fkcbq6c/Crimson_Fate_S1-beta_windows.exe"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!K7p22brI!4MzbWqCTtFfrLVc18VkX45JtQTZgBvONyZcuaOoyVhU"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/mLjLktnX"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/bNAbQA5YF5U"
-        },
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/3lpbe7ndhrov00h"
-        }
-      ],
-      "Android": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/2nlnyip99wwy/Crimson_Fate_S1-beta_android.apk"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!rqIQGQSD!0mZV75qXTct0zzVHc7TA-81LdXKmeQeCBh3nvCrGkbw"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/HZKiSDiE"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/TzkWNhcGpgu"
-        },
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/uf4x3lvi6oc3pkh"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/5mbk1jjn1x7t"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/crimson-fate-s1-beta-fleurdelis-the-witch/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "gene-therapy-v0-34-root",
-    "title": "Gene Therapy",
-    "version": "v0.34",
-    "version_full": "0.34",
-    "developer": "root",
-    "developer_links": [
-      {
-        "label": "root",
-        "url": "https://f95zone.to/members/root.3568/"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/root_auth"
-      },
-      {
-        "label": "TFGames",
-        "url": "https://tfgames.site/index.php?module=viewgame&id=3465"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "HTML",
-    "os": "Windows, Linux, Mac",
-    "language": "English",
-    "release": "2026-12-08",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "big tits",
-      "blackmail",
-      "cheating",
-      "corruption",
-      "exhibitionism",
-      "female domination",
-      "female protagonist",
-      "humiliation",
-      "interracial",
-      "male protagonist",
-      "mind control",
-      "netorare",
-      "sissification",
-      "transformation",
-      "vaginal sex"
-    ],
-    "genres": [
-      "3DCG",
-      "Corruption",
-      "Female Protagonist",
-      "Male Protagonist",
-      "Transformation",
-      "HTML"
-    ],
-    "overview": "Sarah and Matt’s marriage was going through a difficult time. They are both incredibly unhappy, but he still tried to fight for their relationship. The new therapist is weird, but Matt has no choice if he wants to save his marriage. Will he succeed? (The game is grindy and boring with average quality renders so be careful.)",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · HTML (browser)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/XuXzpuu8"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/pWBX0aaB#bNIkiyFM4cxj8--JwmdiegaXvg3R6nTdg1PPQS95Uw8"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/EqAHaMm5"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/l920lwt63bap"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/66ump5ltihpm/GeneTherapy034ch3.zip"
-        }
-      ],
-      "Linux": [],
-      "Mac": []
-    },
-    "source_url": "https://f95zone.to.it/gene-therapy-v0-34-root/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "hypnogan-v0-1-0-imsoon",
-    "title": "Hypnogan",
-    "version": "v0.1.0",
-    "version_full": "0.1.0",
-    "developer": "imsoon",
-    "developer_links": [
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cw/imsoon"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/imsoon2026"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux",
-    "language": "English",
-    "release": "2026-12-08",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "adventure",
-      "animated",
-      "big ass",
-      "big tits",
-      "fantasy",
-      "groping",
-      "male protagonist",
-      "milf",
-      "monster",
-      "monster girl",
-      "multiple endings",
-      "netorare",
-      "oral sex",
-      "parody",
-      "superpowers",
-      "teasing",
-      "turn based combat",
-      "voyeurism"
-    ],
-    "genres": [
-      "2DCG",
-      "Adventure",
-      "Animated",
-      "Fantasy",
-      "Male Protagonist",
-      "Multiple Endings",
-      "Turn Based Combat"
-    ],
-    "overview": "This is a Naruto fan-made visual novel game. The game features interactive storytelling, character interactions, exploration, and RPG-inspired turn-based battles.",
-    "size": "",
-    "format": "ZIP (Windows / Linux)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/zlhq96fsamd5/Hypnogan-0.1.0-win.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/qqf3XMw7"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/hKW5f3LU"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/SVwa4A7N2Yr"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/zlhq96fsamd5/Hypnogan-0.1.0-win.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/qqf3XMw7"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/hKW5f3LU"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/SVwa4A7N2Yr"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/hypnogan-v0-1-0-imsoon/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "couples-lustbound-v0-7-0-p2-lustlynovels",
-    "title": "Couples: Lustbound",
-    "version": "v0.7.0 P2",
-    "version_full": "0.7.0 – Part 2",
-    "developer": "LustlyNovels",
-    "developer_links": [],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac",
-    "language": "English",
-    "release": "2026-12-08",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "cheating",
-      "corruption",
-      "creampie",
-      "exhibitionism",
-      "female protagonist",
-      "groping",
-      "handjob",
-      "interracial",
-      "male protagonist",
-      "multiple endings",
-      "multiple protagonist",
-      "netorare",
-      "oral sex",
-      "swinging",
-      "teasing",
-      "vaginal sex",
-      "voyeurism"
-    ],
-    "genres": [
-      "3DCG",
-      "Corruption",
-      "Female Protagonist",
-      "Male Protagonist",
-      "Multiple Endings"
-    ],
-    "overview": "Key notes: Content & renders The update might feel standard in length, but keep in mind that one of the scenes includes multiple outfit variations , which significantly increases the total number of renders. Replay menu For now, the replay menu is in a list format . I’m currently learning how to upgrade it into a more visual version with images. Translations The Spanish version was done in neutral Spanish . As for Italian, it’s not my native language, so I apologize in advance if you find any grammatical issues. Animations There are only two animations , and they’re relatively short. However, these are my first attempts, and I’m happy with how they turned out. Let me know your thoughts — one thing is certain: this is just the beginning, and more animations will come. I truly hope you enjoy this update as much as I enjoyed creating it. This small delay of a few days was mainly to implement features many of you requested, like the replay menu and other improvements. As you know, one of my strengths is focusing on angles, poses, and presentation to better appreciate the characters. Because of that, the render count increases, and the time between updates can vary — though I always try to maintain a pace of around one update every month and a half . Thank you all so much for your support ❤",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac)",
+    "format": "ZIP (Windows / Mac) · APK (Android)",
     "changelog": [
       [
-        "v0.7.0",
+        "v1.0.1",
         [
-          "Part 1"
-        ]
-      ],
-      [
-        "3",
-        [
-          "4 new, carefully developed scenes continuing the story."
-        ]
-      ],
-      [
-        "2",
-        [
-          "in-1 Unlocker"
+          "Official Demo"
         ]
       ]
     ],
@@ -615,523 +563,346 @@
     "cover_url": "",
     "screenshots": [],
     "mirrors": {
-      "Linux": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/s5otcmoex00m"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/fqzdbpnoxh28/Couples-Lustbound-0.7.0-Part-2-PC.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/eswGdCLc"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!QBJzGA7J!3UjA2l8zoEYe3cvFziKdZg2yTc8KvdQgXWbPPteiQEQ"
-        }
-      ],
       "Windows": [
         {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/s5otcmoex00m"
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/3jjMPmTr"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/fqzdbpnoxh28/Couples-Lustbound-0.7.0-Part-2-PC.zip"
+          "url": "https://datanodes.to/6dmmcj4u317k/Lucky-Desires-Demo-v1.0.1-Windows-x64.zip"
         },
         {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/eswGdCLc"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!QBJzGA7J!3UjA2l8zoEYe3cvFziKdZg2yTc8KvdQgXWbPPteiQEQ"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/VRCR4xc5"
         }
       ],
       "Mac": [
         {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/2lpf2u3ta0qu"
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/3jjMPmTr"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/DjRV6frLVRs"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/2mcktm2ggja9/Couples-Lustbound-0.7.0-Part-2-Mac.zip"
+          "url": "https://datanodes.to/p9cp3tdm748t/Lucky-Desires-Demo-v1.0.1-macOS.zip"
         },
         {
-          "host": "GOFILE",
-          "url": "https://f95zone.to/dl/17944115/?k=c9d14965e70f&h=gofile.io"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!xBgG0Q7R!Q89V-Nf5b8DviHbOxtYNuyLJTUo_b7mc8DcKFkOBZYU"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/e7EpcS1Q"
         }
       ],
       "Android": [
         {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/0g55kjquznmx"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/2dvbqy0hvfs5/Couples-Lustbound-0.7.0-Part-2-Android.apk"
-        },
-        {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/RUMKpXDW"
+          "url": "https://gofile.io/d/3jjMPmTr"
         },
         {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!lNA1nCSa!_SWqlXldgTBum6BJwMOAeskgwAea-zLflqFHhXvs9yg"
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/c5M8MKCNzCY"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/dnr5x1pg2d1u/Lucky-Desires-Demo-v1.0.1-Android-ARM64.apk"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/1fWANkc1"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/couples-lustbound-v0-7-0-p2-lustlynovels/",
+    "source_url": "https://f95zone.to.it/lucky-desires-behind-closed-doors-v1-01-demo-forbidden-roll-studio/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "the-receptionist-v0-4-kinky-red-fox",
-    "title": "The Receptionist",
-    "version": "v0.4",
-    "version_full": "0.4",
-    "developer": "Kinky Red Fox",
-    "developer_links": [
-      {
-        "label": "Kinky Red Fox",
-        "url": "https://f95zone.to/members/kinky-red-fox.11828057/"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cw/kinkyredfox"
-      },
-      {
-        "label": "Ko-fi",
-        "url": "https://ko-fi.com/kinkfox"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac, Android",
-    "language": "English",
-    "release": "2026-11-11",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "big ass",
-      "big tits",
-      "groping",
-      "kinetic novel",
-      "male protagonist",
-      "masturbation",
-      "milf",
-      "romance"
-    ],
-    "genres": [
-      "3DCG",
-      "Male Protagonist",
-      "Romance"
-    ],
-    "overview": "Overview: Night Shift at the Hotel Lobby Your boss “stepped out for five minutes” three hours ago. Your guests ? Mostly charming ladies who need help with their luggage, their Wi-Fi, and their very broken lightbulbs. Your only backup is a dying houseplant. Keep everyone happy, keep your job, keep your dignity. What could possibly go wrong?",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/PwBHQaAb#rWSeMcYUnIVyI7SXBzVOsmv4WbwV6dQDIvCcJ7XcUs0"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/m1horv4wuj86"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/d06w1x3ej03x/TheReceptionist-0.4-pc.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/SPRGgZVh"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/PwBHQaAb#rWSeMcYUnIVyI7SXBzVOsmv4WbwV6dQDIvCcJ7XcUs0"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/m1horv4wuj86"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/d06w1x3ej03x/TheReceptionist-0.4-pc.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/SPRGgZVh"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/WphBWCxA#A6Tcie4_fofd33HsjSrQc4KGZPgFS5y06_MBHQAupKc"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/bsvtsh05jytk"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/9n96k8qzkcij/TheReceptionist-0.4-mac.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/Pz2URwC1"
-        }
-      ],
-      "Android": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/v5AAyI5T#PBUiZTaoHXVtTms2IruEILeypvqxZTNt0AyLNo3zd3M"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/3la86bxqjf6j"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/mv5fvnqur685/TheReceptionist-0.4.apk"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/aAHoSqUz"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/the-receptionist-v0-4-kinky-red-fox/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "frankerman-halloween-final-franktopia",
-    "title": "Frankerman: Halloween",
-    "version": "Final",
-    "version_full": "Final",
-    "developer": "FRANKTOPIA",
+    "slug": "equilibrium-v0-3-4-enigmista",
+    "title": "Equilibrium",
+    "version": "v0.3.4",
+    "version_full": "0.3.4",
+    "developer": "Enigmista",
     "developer_links": [
       {
         "label": "Patreon",
-        "url": "https://www.patreon.com/franktopiagames"
-      },
-      {
-        "label": "Subscribestar",
-        "url": "https://subscribestar.adult/franktopia"
-      },
-      {
-        "label": "Itch.io",
-        "url": "https://franktopia.itch.io/frankerman-halloween"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Completed",
-    "os": "Windows, Linux, Mac, Android",
-    "language": "English",
-    "release": "2026-12-02",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "adventure",
-      "anal sex",
-      "animated",
-      "big ass",
-      "big tits",
-      "creampie",
-      "fantasy",
-      "footjob",
-      "groping",
-      "male protagonist",
-      "Mobile",
-      "monster",
-      "monster girl",
-      "parody",
-      "sandbox",
-      "teasing",
-      "tentacles",
-      "vaginal sex"
-    ],
-    "genres": [
-      "2DCG",
-      "Adventure",
-      "Animated",
-      "Fantasy",
-      "Male Protagonist",
-      "Sandbox"
-    ],
-    "overview": "It’s Halloween night. Velma called in five professionals to investigate an abandoned mansion. None of them came back. Now a masked killer is stalking the halls, and there is only one man who can get it done in time. Explore the haunted house, solve its puzzles, rescue the trapped girls and unmask the killer before he catches you.",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/44e83751e85t/FrankermanHalloween-public-pc.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/8IehoIl7"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/SUaZMzv3"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/JVTmJGnjkRU"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/44e83751e85t/FrankermanHalloween-public-pc.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/8IehoIl7"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/SUaZMzv3"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/JVTmJGnjkRU"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/uiewmuzqmdh4/FrankermanHalloween-public-mac.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/sGbRZQRo"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/Vo2EcsTV"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/4C69WmAdP7j"
-        }
-      ],
-      "Android": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/l0s5rhln49xw/FrankermanHalloween-public.apk"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/1d0QifwL"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/f49AFJKX"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/qqHVXPKZLU5"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/frankerman-halloween-final-franktopia/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "cyber-hypnosis-v0-1-274-faye-seraphine",
-    "title": "Cyber Hypnosis",
-    "version": "v0.1.274",
-    "version_full": "0.1.274",
-    "developer": "Faye Seraphine",
-    "developer_links": [
-      {
-        "label": "itch.io",
-        "url": "https://fayeseraphine.itch.io/"
+        "url": "https://www.patreon.com/Equilibro"
       },
       {
         "label": "Website",
-        "url": "https://fayeseraphine.com/"
+        "url": "https://equilibro.app"
       },
       {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/FayeSeraphine"
+        "label": "Discord",
+        "url": "https://discord.gg/dQHbehN7UG"
       }
     ],
     "installation": [],
     "status": "Ongoing",
     "engine": "HTML",
-    "os": "Windows, Linux, Mac",
-    "language": "English",
-    "release": "2026-12-07",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English, Russian, Spanish",
+    "release": "2026-12-08",
+    "updated": "2026-12-09",
+    "published": "2026-12-09",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
-      "ahegao",
       "ai cg",
       "anal sex",
-      "corruption",
-      "creampie",
-      "drugs",
-      "fantasy",
-      "female domination",
-      "futa/trans",
-      "groping",
-      "group sex",
-      "handjob",
-      "humiliation",
-      "internal view",
-      "male protagonist",
-      "mind control",
-      "monster girl",
-      "oral sex",
-      "prostitution",
-      "rape",
-      "sci-fi",
-      "sex toys",
-      "sexual harassment",
-      "sissification",
-      "slave",
-      "teasing",
-      "transformation",
-      "urination",
-      "vaginal sex"
-    ],
-    "genres": [
-      "AI CG",
-      "Corruption",
-      "Fantasy",
-      "Male Protagonist",
-      "Sci-Fi",
-      "Transformation",
-      "HTML"
-    ],
-    "overview": "You run with Afterburn, one of the two gangs fighting over the rotten lower levels of the Neon District. The night Cobalt ambushed your crew at the docks, you made it to the one person you trusted to put you back together: Bex, your crew’s ripperdoc. She sold you. You wake with a control chip in your neck, XARA tattooed under your ear, and a body already a little lighter than it was. Xara, Cobalt’s leader, paid for you. When she snaps her fingers, the chip obeys, and so do you.",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · HTML (browser)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/64h7ulf4dlwz/Cyber-Hypnosis-0.1.274-Free.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!0BxQkTLZ!2UHY81sydGa49Z-ckadXSA3EG8iQQKuLjPitGHmO2TY"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/qaNDrm2K"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/DWyuFgFZbzq"
-        }
-      ],
-      "Linux": [],
-      "Mac": []
-    },
-    "source_url": "https://f95zone.to.it/cyber-hypnosis-v0-1-274-faye-seraphine/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "opening-to-love-v0-8-jai-investigator",
-    "title": "Opening to Love",
-    "version": "v0.8",
-    "version_full": "0.8",
-    "developer": "JAI-Investigator",
-    "developer_links": [
-      {
-        "label": "itch.io",
-        "url": "https://jai-investigator.itch.io"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Mac, Linux, Android",
-    "language": "English",
-    "release": "2026-12-08",
-    "updated": "2026-12-08",
-    "published": "2026-12-08",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "ai cg",
       "animated",
-      "big ass",
       "big tits",
-      "cosplay",
-      "creampie",
-      "dating sim",
+      "cheating",
       "exhibitionism",
       "female domination",
       "footjob",
       "handjob",
+      "humiliation",
+      "humor",
       "male domination",
       "male protagonist",
       "masturbation",
       "Mobile",
-      "multiple endings",
       "oral sex",
+      "real porn",
       "romance",
+      "sandbox",
+      "sex toys",
       "spanking",
+      "stripping",
       "teasing",
       "vaginal sex",
       "voyeurism"
     ],
     "genres": [
+      "AI CG",
+      "Animated",
+      "Male Protagonist",
+      "Romance",
+      "Sandbox",
+      "HTML"
+    ],
+    "overview": "You play as Alex living under one roof with his wife Eva and her best friend Olivia. A VN / sandbox where your choices matter. Domination, submission, or romance. Intrigue, cheating, loyalty. And a coin that a couples therapist gave you: whoever wins the toss gets a wish for the day. 107,000 words of story, 100+ events, 750+ full-HD images. Play in any browser, on any device. Saves sync when you sign in with Patreon. No NTR for now. It may appear in the future, but it will always be avoidable.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android) · HTML (browser)",
+    "changelog": [
+      [
+        "v0.3.4",
+        [
+          "public"
+        ]
+      ],
+      [
+        "v0.1",
+        [
+          "Base version"
+        ]
+      ]
+    ],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/AF9mgYKJ#FxIIR6Tdsx5RdfmYfThgVqbyE5D5T2hWiV_YTZhU7tE"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/6kxqsqhT"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/d7cb07ad-5b99-4bde-ab6b-1b7bea9884ba"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/tybkyz1snooo/Equilibrium-0.3.4-public.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/Mxp3NTbkBVH"
+        }
+      ],
+      "Linux": [],
+      "Mac": [],
+      "Android": []
+    },
+    "source_url": "https://f95zone.to.it/equilibrium-v0-3-4-enigmista/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "gold-in-the-dust-v1-1-the-one-who-writes",
+    "title": "Gold in the Dust",
+    "version": "v1.1",
+    "version_full": "1.1",
+    "developer": "The-One-Who-Writes",
+    "developer_links": [
+      {
+        "label": "The-One-Who-Writes",
+        "url": "https://f95zone.to/members/the-one-who-writes.11658226/"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac",
+    "language": "English",
+    "release": "2026-12-07",
+    "updated": "2026-12-09",
+    "published": "2026-12-09",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ahegao",
+      "ai cg",
+      "big ass",
+      "big tits",
+      "blackmail",
+      "cheating",
+      "creampie",
+      "groping",
+      "humor",
+      "male protagonist",
+      "masturbation",
+      "oral sex",
+      "pov",
+      "spanking",
+      "stripping",
+      "teasing",
+      "titfuck",
+      "vaginal sex"
+    ],
+    "genres": [
       "2DCG",
       "AI CG",
+      "Male Protagonist"
+    ],
+    "overview": "Seoul. A megacity of limitless opportunities, a place where corruption, lust and injustice thrive, and corporations hold colossal power. You play as Seok-jin Hang: an influential businessman, a chaebol, the CEO of a leading corporation. You have it all: from the most expensive cars and real estate to unlimited power and total untouchability. And it will always stay that way. …Until now. What does this game offer you? The short story of the main character, his relationship with Kogane, his Ascension and encounters with divine beings whose power goes far beyond the simple concepts of good and evil, light and darkness.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/fc8bc8a8-5333-4f19-9eee-afe8470f6238"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/3PjanQKz"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/AjhA1ARZ#w5rMdhkyW3B8wZF_aaN-NQioJN0Q8gHhcl-rREQq2II"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/p7hz23zyk9hk/GoldInTheDust-1.1-1.1-pc.zip"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/fc8bc8a8-5333-4f19-9eee-afe8470f6238"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/3PjanQKz"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/AjhA1ARZ#w5rMdhkyW3B8wZF_aaN-NQioJN0Q8gHhcl-rREQq2II"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/p7hz23zyk9hk/GoldInTheDust-1.1-1.1-pc.zip"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/ed375616-10b2-4b2a-9416-1200ae204de0"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/V14VFBjn"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/1mYiGJBI#DGNOUlRUyB2ef7hbLNzeQ-EEc__SEGudGdD-uAJLbG8"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/p3wykv3g3h73/GoldInTheDust-1.1-1.1-mac.zip"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/gold-in-the-dust-v1-1-the-one-who-writes/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "aunts-secret-desires-v0-45-revazx",
+    "title": "Aunt’s Secret Desires",
+    "version": "v0.45",
+    "version_full": "0.45",
+    "developer": "Revazx",
+    "developer_links": [
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/c/revazx/posts"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English",
+    "release": "2026-12-09",
+    "updated": "2026-12-09",
+    "published": "2026-12-09",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "3dcg",
+      "animated",
+      "big tits",
+      "creampie",
+      "dating sim",
+      "groping",
+      "handjob",
+      "incest",
+      "male protagonist",
+      "masturbation",
+      "milf",
+      "Mobile",
+      "oral sex",
+      "romance",
+      "teasing",
+      "titfuck",
+      "vaginal sex",
+      "voyeurism"
+    ],
+    "genres": [
+      "3DCG",
       "Animated",
       "Dating Sim",
       "Male Protagonist",
-      "Multiple Endings",
       "Romance"
     ],
-    "overview": "Opening to Love: A Romantic Adventure Opening to Love starts as a slice of life erotic romance adventure, with small hints of a building mystery… You play as Michael Davis a 34 year old IT administrator working for a large accounting firm. Michael has never dated or had any romantic relationship, of any kind. Not because he wasn’t interested but because his life goals were always focused elsewhere, like work or study….However due to the constant pestering of his childhood friend Penelope, Michael is now, for the first time, considering if he should try to engage. Penelope has encouraged Michael to downloaded a dating app . All the while fate has made it so that many beautiful woman have started coming into Michael’s life…Is Penelope right, is it time to try something new?",
+    "overview": "Aunt’s Secret Desires, an Adult Visual Novel with a mix of romance and comedy. The game follows a young man who moves in with his aunt, leading to fun and exciting interactions.",
     "size": "",
-    "format": "ZIP (Windows / Mac / Linux) · APK (Android)",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
     "changelog": [],
     "faq": [],
     "reviews_list": [],
@@ -1141,93 +912,310 @@
       "Windows": [
         {
           "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/npwwg8r9lkeb"
+          "url": "https://bzzhr.to/bn7vh4qy4vyc"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/8uacguldxsoq/Opening_to_Love-0.8-pc.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!yiRhkaTY!XJER8_u5AdwKDkYNEsG0lNs0MQRaG4-PsMc48o2aKHU"
+          "url": "https://datanodes.to/7z6rhiyuakwe/AuntsSecretDesires-0.45-pc.zip"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/KN3X5HRa"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/n3FzS3MmVCd"
+          "url": "https://pixeldrain.com/u/XpFfYBYg"
         }
       ],
       "Linux": [
         {
           "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/npwwg8r9lkeb"
+          "url": "https://bzzhr.to/bn7vh4qy4vyc"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/8uacguldxsoq/Opening_to_Love-0.8-pc.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!yiRhkaTY!XJER8_u5AdwKDkYNEsG0lNs0MQRaG4-PsMc48o2aKHU"
+          "url": "https://datanodes.to/7z6rhiyuakwe/AuntsSecretDesires-0.45-pc.zip"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/KN3X5HRa"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/n3FzS3MmVCd"
+          "url": "https://pixeldrain.com/u/XpFfYBYg"
         }
       ],
       "Mac": [
         {
           "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/qpjm47g7inup"
+          "url": "https://bzzhr.to/ve6d4s4sehzx"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/tx6p16o5ggey/Opening_to_Love-0.8-mac.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!HvpEmTQR!djHHZ3OV0Vo8BbdVaCjn6Z9cLYWBZajT6059wRrpsI0"
+          "url": "https://datanodes.to/aic2y1s7w8i0/AuntsSecretDesires-0.45-mac.zip"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/f6E5USsx"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/kxjXPRcQEGH"
+          "url": "https://pixeldrain.com/u/1mLtEk5V"
         }
       ],
       "Android": [
         {
           "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/22dr3jdwik9o"
+          "url": "https://bzzhr.to/856t313i0q2d"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/09a0w0l0fzf1/Opening_to_Love-0.8.apk"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!DnRmADJK!gCFQG0rKWnbeSI1bh6leSr0boPsBBOneDHUqfJWUB9E"
+          "url": "https://datanodes.to/ol8e4pfledpt/auntsecretdiary-0.45.apk"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/7Er67B4E"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/gd8fEEXbR53"
+          "url": "https://pixeldrain.com/u/mWJBbQjP"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/opening-to-love-v0-8-jai-investigator/",
+    "source_url": "https://f95zone.to.it/aunts-secret-desires-v0-45-revazx/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "scavenger-v0-5-0-demo-hot-burr",
+    "title": "Scavenger",
+    "version": "v0.5.0 Demo",
+    "version_full": "0.5.0 Demo",
+    "developer": "Hot Burr",
+    "developer_links": [
+      {
+        "label": "SubscribeStar",
+        "url": "https://subscribestar.adult/tiglord"
+      },
+      {
+        "label": "itch.io",
+        "url": "https://hotburr.itch.io/scavenger"
+      },
+      {
+        "label": "Website",
+        "url": "https://www.hotburr.workers.dev"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "HTML",
+    "os": "Windows",
+    "language": "English, Korean",
+    "release": "2026-12-09",
+    "updated": "2026-12-09",
+    "published": "2026-12-09",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ai cg",
+      "anal sex",
+      "animated",
+      "bdsm",
+      "corruption",
+      "creampie",
+      "fantasy",
+      "graphic violence",
+      "humiliation",
+      "lactation",
+      "male domination",
+      "male protagonist",
+      "management",
+      "monster",
+      "oral sex",
+      "pregnancy",
+      "rape",
+      "religion",
+      "rpg",
+      "slave",
+      "trainer",
+      "turn based combat",
+      "vaginal sex"
+    ],
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Animated",
+      "Corruption",
+      "Fantasy",
+      "Male Protagonist",
+      "Management",
+      "RPG",
+      "Turn Based Combat",
+      "HTML"
+    ],
+    "overview": "Beneath the parasite frontier city of Dregen sprawls the ancient ossuary labyrinth Ossuaria . Left bleeding atop a pile of wiped-out paladins, a lowly corpse-picker known only as Scavenger awakens the Immortal Core —flipping the dungeon food chain upside down in a snappy, turn-based tactical dungeon-crawler roguelike with a deep Hideout & Velum Black-Market conditioning loop.",
+    "size": "approx. ~3.99 MB",
+    "format": "ZIP (Windows) · HTML (browser)",
+    "changelog": [
+      [
+        "0",
+        [
+          "Second Quick Retry & 3-Line Death Recap:"
+        ]
+      ]
+    ],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/sBQmgb6Q#VLdXjcg9swzXdfXkfC7OW9x-JZHh6Y0PSsBD0V_5GsM"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/p2mwfb0dt8qfgi9/Scavenger_Demo_0.5.0_x64-setup.exe/file"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/3r3bbcxvija5/Scavenger_Demo_0.5.0_x64-setup.exe"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/KuuZstrD"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/scavenger-v0-5-0-demo-hot-burr/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "the-hole-of-glory-v0-11-titdang",
+    "title": "The Hole of Glory",
+    "version": "v0.11",
+    "version_full": "0.11",
+    "developer": "TitDang",
+    "developer_links": [
+      {
+        "label": "TitDang",
+        "url": "https://f95zone.to/members/titdang.548094/"
+      },
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/titdang"
+      },
+      {
+        "label": "Twitter",
+        "url": "https://twitter.com/dang_tit"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Others",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English",
+    "release": "2026-08-21",
+    "updated": "2026-12-09",
+    "published": "2026-12-09",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ahegao",
+      "anal sex",
+      "big ass",
+      "big tits",
+      "bukkake",
+      "corruption",
+      "creampie",
+      "female domination",
+      "female protagonist",
+      "footjob",
+      "handjob",
+      "masturbation",
+      "Mobile",
+      "multiple penetration",
+      "oral sex",
+      "parody",
+      "simulator",
+      "vaginal sex"
+    ],
+    "genres": [
+      "2DCG",
+      "Corruption",
+      "Female Protagonist"
+    ],
+    "overview": "The Hole Of Glory is a deck-building game blending various card mechanics with a gloryhole theme. During the game, you will build your card decks however you like and enjoy bold artwork as you play your cards.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/39hl4r6soyuh/The-Hole-Of-Glory-v0.11-WINDOWS.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/t4EPcZxU"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/NcpXeZqw"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/EJdVhMvPBAn"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/1hg5jf84o59t/The-Hole-Of-Glory-v0.11-LINUX.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/C7Bt8g3Y"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/SBpUgPjk"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/hyzt2rrBDW4"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/nw17z0cln117/The-Hole-Of-Glory-v0.11-MAC.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/stEEvVt9"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/XSv5C9vM"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/2QxvjMFJzHy"
+        }
+      ],
+      "Android": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/gkaaavpn3xar/The-Hole-Of-Glory-v0.11-ANDROID.apk"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/4y3UBStr"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/sX6ZSein"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/CsGfpzH9B9S"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/the-hole-of-glory-v0-11-titdang/",
     "source": "f95zone.to.it"
   },
   {
