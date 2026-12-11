@@ -1826,8 +1826,8 @@
   {
     "slug": "pinked-and-owned-v0-2-4-1-pinkedandowned",
     "title": "Pinked and Owned",
-    "version": "v0.8",
-    "version_full": "0.8",
+    "version": "v0.9 LACED",
+    "version_full": "0.9",
     "developer": "PinkedAndOwned",
     "developer_links": [
       [
@@ -1852,8 +1852,8 @@
     "engine": "HTML",
     "os": "Windows, Android",
     "language": "English; +14 (community-polished, completeness varies)",
-    "release": "2026-02-15",
-    "updated": "2026-11-27",
+    "release": "2026-12-11",
+    "updated": "2026-12-11",
     "rating": 0.0,
     "reviews": 0,
     "genres": [
@@ -1877,45 +1877,45 @@
       "Windows": [
         {
           "host": "MEGA",
-          "url": "https://mega.nz/file/sWlBnQKQ#Xi846kM5NvvuzgPY_PEDrMAiKfdZR8PoOpJuqDDTV9w"
+          "url": "https://mega.nz/file/NOEnkJhD#1oiJVjOQ-MEMzoDmv-O8bls9CUR4kGrdZlVfN68rEkY"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/6CDYD9Ji"
+          "url": "https://gofile.io/d/iZPKEd4d"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/6fyU3417"
+          "url": "https://pixeldrain.com/u/vLCUUJj1"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/3crpf72ekaep/Pinked-and-Owned-Free-Portable-0.8.zip"
+          "url": "https://datanodes.to/vdfxbybm602j/Pinked-and-Owned-Free-Portable-0.9.zip"
         },
         {
           "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/XW87gD2a5rF"
+          "url": "https://workupload.com/file/Qt4csv8DYGS"
         }
       ],
       "Android": [
         {
           "host": "MEGA",
-          "url": "https://mega.nz/file/cOk1EI4R#TNQWI1HGXDS3GE5qGeqTqAMBlCT1ZwCDloz6G9cqpg8"
+          "url": "https://mega.nz/file/sKV1DTrI#6GzKWyjwNJmnB-sFVWyJf8hh0-1gZAFeHXCVhSvn0RU"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/JbF8GBUR"
+          "url": "https://gofile.io/d/OIeDYkLo"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/2djwN9bm"
+          "url": "https://pixeldrain.com/u/qzouNfER"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/4qujp05cb8qn/pinked-and-owned-0.8-free.apk"
+          "url": "https://datanodes.to/242w582zv5cl/pinked-and-owned-0.9-free.apk"
         },
         {
           "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/WCqeGK89fLE"
+          "url": "https://workupload.com/file/RwPJ5e976er"
         }
       ]
     },
@@ -32386,6 +32386,1015 @@
       ]
     },
     "source_url": "https://f95zone.to.it/the-spare-room-v0-3-1-velvo-games/",
+    "censored": "No",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "veil-ch-1-up-6-ashidev",
+    "title": "Veil",
+    "version": "Ch.1 Up.6",
+    "version_full": "Chapter 1 Update 6",
+    "developer": "AshiDev",
+    "developer_links": [
+      [
+        "AshiDev",
+        "https://f95zone.to/members/ashidev.701270/"
+      ],
+      [
+        "Patreon",
+        "https://www.patreon.com/cw/AshiDev"
+      ],
+      [
+        "Discord",
+        "https://discord.gg/cwWfbVKwaB"
+      ],
+      [
+        "Itch.io",
+        "https://ashidev.itch.io/veil"
+      ],
+      [
+        "Steam",
+        "https://store.steampowered.com/app/5334760/Veil/"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Unity",
+    "os": "Windows, Linux, Android, Mac",
+    "language": "English",
+    "release": "2026-09-20",
+    "updated": "2026-11-06",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "2D Game",
+      "2DCG",
+      "AI CG",
+      "Fantasy",
+      "Female Protagonist",
+      "Management",
+      "Multiple Endings",
+      "Strategy",
+      "Turn Based Combat"
+    ],
+    "overview": "Welcome to Veil, a NSFW 4X city-building and kingdom management game where you take the role of Seralyne, an ambitious ruler seeking to expand her realm through politics, conquest and diplomacy. Build thriving cities, shape the balance of power alongside, or against the factions ahead, and command unique characters in tactical card-driven combat.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) \u00b7 APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/HpZBlI4I#SnUDJdbGrFUvwFn5xejtOnI-GKKXiVMQjJKhdrJBgfQ"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/es8l7qbcht01"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/ut8y73wlc39d/Veil_Ch.1_Up.6_Windows.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/k6SmbWUR"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/q0pTDRDB#Vt4bWZsVsz4SlXCwEdqxJT1PS3NASLLuKgTMQJgJRwQ"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/RWffBjsv"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/cxozahffot5z/Veil_Ch.1_Up.5d_Mac.app.zip"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/jpqb5rl3k3vs"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/v68j8knh27u6one"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/O14yGAxR#3eQgik20QSV5_9g-HScK6u1XaCzfWe8Hz2gxv2cdVCY"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/7k9NakHX"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/ohcix50rgdgf/Veil_Ch.1_Up.5d_Linux.zip"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/tz1ja3fqjj0q"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/b4pnnpt0nnqyger"
+        }
+      ],
+      "Android": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/j4xAkIgD#DTHildxfKGhPpYBcDD4Y0xfCR3tvXY6833-kfzrcoSo"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/gqvn8bfkfcr5"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/ic29go78qdo3/Veil_Ch.1_Up.6_ANDROID.apk"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/1HL26uxE"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/veil-ch-1-up-6-ashidev/",
+    "censored": "No",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "the-alchemist-and-me-v1-0-fried-horse-mackerel",
+    "title": "The Alchemist and Me",
+    "version": "v1.0",
+    "version_full": "1.0",
+    "developer": "Fried horse mackerel",
+    "developer_links": [
+      [
+        "DLSite",
+        "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01029774.html"
+      ],
+      [
+        "Ci-en",
+        "https://ci-en.dlsite.com/creator/30381"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English (Opus AI TL)",
+    "release": "2026-10-29",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "2D Game",
+      "3DCG",
+      "Adventure",
+      "Animated",
+      "Corruption",
+      "Male Protagonist",
+      "Multiple Endings",
+      "RPG",
+      "Sandbox"
+    ],
+    "overview": "The protagonist lived a monotonous life doing odd jobs in a small village. One day, while chopping firewood as usual, he saw a familiar woman enter the forest. Worried, he followed her and found her collapsed.",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/gmjVWuBC"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/tf62aqsc6x4p"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/l38wioo93lp4/The_Alchemist_and_Me.rar"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!o7QxFT4S!naOREjcsQr1WcEmYvLxCPUnekhYKLNydX_VZ-sjEx14"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/the-alchemist-and-me-v1-0-fried-horse-mackerel/",
+    "censored": "Yes",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "elven-watcher-v1-0-0-sand-traveler",
+    "title": "Elven Watcher",
+    "version": "v1.0.0",
+    "version_full": "Demo \u2013 0.2",
+    "developer": "Sand Traveler",
+    "developer_links": [
+      [
+        "Steam",
+        "https://store.steampowered.com/search/?developer=Sand%20Traveler"
+      ],
+      [
+        "Discord",
+        "https://discord.com/invite/pRTCXXR6uG"
+      ],
+      [
+        "Twitter",
+        "https://x.com/SandTravelerADO"
+      ],
+      [
+        "Patreon",
+        "https://www.patreon.com/SandTraveler"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English, Japanese, Chinese",
+    "release": "2026-12-11",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "2D Game",
+      "2DCG",
+      "Animated",
+      "Female Protagonist",
+      "Japanese Game",
+      "RPG",
+      "Strategy",
+      "Transformation"
+    ],
+    "overview": "To protect the future of the Elven race and to avenge those who have perished, wage war upon the foul Undead!",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/tx455knod0rz/Elven_Watcher-1.0.0.7z"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/tekrgo7x29mjtgf"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!G2JlyRKK!aYcs17r0rHyExinnWESYoDkSADux6gpc-d2xuAB9jgI"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/8SRTLSDD"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/FCRCRVBTUfF"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/elven-watcher-v1-0-0-sand-traveler/",
+    "censored": "No",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "lol-lost-in-lectures-v0-4-2-json_dynamics",
+    "title": "LOL \u2013 Lost in Lectures",
+    "version": "v0.4.2",
+    "version_full": "0.4.2",
+    "developer": "JSON_Dynamics",
+    "developer_links": [
+      [
+        "Patreon",
+        "https://www.patreon.com/c/json_dynamics"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English, German, Russian",
+    "release": "2026-12-11",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Animated",
+      "Male Protagonist",
+      "Romance"
+    ],
+    "overview": "Nineteen years of small-town Wiesenbach are over. Your mom has dropped you at the dorm (with a not-so-subtle hint about what she packed in your toiletry bag) , and on your very first morning you\u2019re already lost, hunting for a lecture hall in a building that swears it has a \u201cWest Wing B\u201d. That\u2019s where you meet Elena : quick-witted, shameless and always one flirt ahead of you. She\u2019s supposed to be a first-year student too. But her notes are from last year, her lock screen shows snow in September, and a certain third-semester student seems to know her a little too well. Skip orientation for cake, doodle cats through statistics, help her with a presentation in her room, and decide how far you want to push, or be pushed.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) \u00b7 APK (Android)",
+    "changelog": [
+      [
+        "v0.4.2",
+        [
+          "2026-12-11"
+        ]
+      ],
+      [
+        "v0.3.0",
+        [
+          "2026-10-01"
+        ]
+      ],
+      [
+        "v0.2.0",
+        [
+          "2026-09-21"
+        ]
+      ],
+      [
+        "2026",
+        [
+          "09-19"
+        ]
+      ]
+    ],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/jjuyPyyL"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/XEHr9jQA"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/J2B0xIoD#78k3r6gUGkzyENoNog3h-RNH61YuTKcZlkxRHpcMOr8"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/aw8ommgpxhhs/LostInLectures-0.4.2-win.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/tYWaJVjvQVx"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/nhEopsfk"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/MY6NaNoH"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/02Iw2CbL#mgiqoC-nzbtrluaa--POmy_2lxuH3IYsvoklwC30_Lg"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/dc8sv82audwy/LostInLectures-0.4.2-linux.tar.bz2"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/AQbgVBnsRB6"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/dsq8qoqE"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/AHsBw1vz"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/li4SkYpL#dLNlLZNqR4HoIMEt0iTqOhxM27aCbKtqGa3TCQ5Hd8s"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/zfi1vafdwzip/LostInLectures-0.4.2-mac.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/9Cnn3eSysNR"
+        }
+      ],
+      "Android": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/wvG9E66w"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/qBUYyEv4"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/N3R3BQ7Q#9b8hbJbNr9vvCURFwBhJXR4zZdR8vzjV_ADOT6gUhjA"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/70twj54rdbcz/LostInLectures-0.4.2.apk"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/EcPgesyW2PY"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/lol-lost-in-lectures-v0-4-2-json_dynamics/",
+    "censored": "No",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "vera-vascorra-yeon-v0-1-5-studio-vvy",
+    "title": "Vera Vascorra-Yeon",
+    "version": "v0.1.5",
+    "version_full": "0.1.5",
+    "developer": "Studio VVY",
+    "developer_links": [
+      [
+        "Website",
+        "http://studiovvy.com"
+      ],
+      [
+        "Twitter",
+        "http://x.com/studiovvy"
+      ],
+      [
+        "SubscribeStar",
+        "https://subscribestar.adult/studiovvy"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English source + 17 (AI TLs)",
+    "release": "2026-12-11",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "3DCG",
+      "AI CG",
+      "Female Protagonist"
+    ],
+    "overview": "A photorealistic visual novel from Studio VVY: Vera Vascorra-Yeon is a woman with unusually high testosterone levels. Hers is a story about the tension between the masculine and the feminine: Vera confronts the best and worst of both, in her body, in her mind, and in the two societies that surround her, one patriarchal and one matriarchal.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) \u00b7 APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [],
+      "Linux": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/WhA2SAxK#2A0yhJOgUgYq340OHLWwpohZ3aw3eEMWQXTN120PxDQ"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/vzfafhw5nz7g"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/oz8e8xn0016t/vera-vascorra-yeon-0.1.5-1080p-pc.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/1acihycG"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/jYhDQ4uyrBX"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/21p2VIzI#FiUu9Hj6BVZ8_Ngte0Uv7h_HCKbBL9GVLME_eWDpR88"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/1n4zzp4cpof3"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/ro2tbbbamqmk/vera-vascorra-yeon-0.1.5-1080p-mac.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/hapC6M4i"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/WPdgCvdXycP"
+        }
+      ],
+      "Android": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/rtpjma6C#cxDTmsj-kJ7LS7-3AdyBy7jtqzbnb0XNyb0zXwLifNw"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/livxsgn51ygr"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/pltsnkrr50ml/vera-vascorra-yeon-0.1.5-1080p.apk"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/j2CMZSaX"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/bXLEjnftGhW"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/vera-vascorra-yeon-v0-1-5-studio-vvy/",
+    "censored": "No",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "saotome-yuis-lewd-secret-the-hidden-slutty-behind-the-scenes-life-of-an-idol-final-atelier-sakura",
+    "title": "Saotome Yui\u2019s Lewd Secret -The Hidden, Slutty Behind-the-Scenes Life of an Idol-",
+    "version": "Final",
+    "version_full": "Final",
+    "developer": "Atelier Sakura",
+    "developer_links": [
+      [
+        "DLSite",
+        "https://www.dlsite.com/pro/circle/profile/=/maker_id/VG01675.html"
+      ],
+      [
+        "Website",
+        "http://www.at-sakura.net/ntr/index.html"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English (",
+    "release": "2024-12-20",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "2DCG",
+      "Corruption",
+      "Female Protagonist",
+      "Japanese Game",
+      "Male Protagonist",
+      "Multiple Endings",
+      "Romance"
+    ],
+    "overview": "A tiny talent agency has produced a dazzling new idol. Her name is \u201cYuikawa Momo.\u201d Expanding her reach across every medium\u2014radio, television, and live concerts\u2014this rising star is steadily climbing her way to the very top as the idol of the next generation. Her real name is \u201cSaotome Yui.\u201d",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/yc6h86y79ojdr3p/Saotome_Yui%2527s_Lewd_Secret.zip/file"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/uqO8Z5T5"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/LyYknbyB#kC6SC3SSxRlhScQWfvtB73xkQSxhN0TQAkIvwHCOlRc"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/j4heckwL"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/3aieokutwh9b/Saotome_Yuis_Lewd_Secret.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/NfSWBPgqWAE"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/saotome-yuis-lewd-secret-the-hidden-slutty-behind-the-scenes-life-of-an-idol-final-atelier-sakura/",
+    "censored": "Yes (Mosaics)",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "the-world-after-silence-v1-0-silent-shelter-games",
+    "title": "The World After Silence",
+    "version": "v1.0",
+    "version_full": "1.0",
+    "developer": "Silent Shelter Games",
+    "developer_links": [
+      [
+        "Patreon",
+        "https://www.patreon.com/c/SilentShelterGames"
+      ],
+      [
+        "SubscribeStar",
+        "https://subscribestar.adult/silent-shelter-games"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "HTML",
+    "os": "Windows, Linux, Mac",
+    "language": "English, Ukrainian",
+    "release": "2026-12-08",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "Adventure",
+      "AI CG",
+      "Animated",
+      "Female Protagonist",
+      "Male Protagonist",
+      "RPG",
+      "Sandbox",
+      "HTML"
+    ],
+    "overview": "An unknown virus has destroyed the world as we know it. Civilization has collapsed, cities have been abandoned, and survival has become a daily struggle. But some people have managed to adapt and continue living in this new reality.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) \u00b7 HTML (browser)",
+    "changelog": [
+      [
+        "v0.4",
+        [
+          "Companions, Combat Visuals, Mobile Support & More"
+        ]
+      ],
+      [
+        "v0.3",
+        [
+          "Settlement"
+        ]
+      ],
+      [
+        "v0.1",
+        [
+          "Initial Release"
+        ]
+      ]
+    ],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/T9EWnA6J#0y2uCr1HpuJfi7WXWgH3_s4tEoJq8STZPVUosqI0lnY"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/wgrBxCMQ"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/sjqp4osrvu4m/The_world_after_silence_v1.0.zip"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/nu6xufarevyu"
+        }
+      ],
+      "Linux": [],
+      "Mac": []
+    },
+    "source_url": "https://f95zone.to.it/the-world-after-silence-v1-0-silent-shelter-games/",
+    "censored": "No",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "midnight-school-v1-01-aeba-no-mori",
+    "title": "Midnight School",
+    "version": "v1.01",
+    "version_full": "1.01",
+    "developer": "Aeba no Mori",
+    "developer_links": [
+      [
+        "DLSite",
+        "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG18910.html"
+      ],
+      [
+        "Ci-en",
+        "https://ci-en.dlsite.com/creator/11400"
+      ],
+      [
+        "Twitter",
+        "https://x.com/aebafuti"
+      ],
+      [
+        "Pixiv",
+        "https://www.pixiv.net/en/users/20046"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English, Japanese, Chinese, Russian, French, German, Portugese, Spanish (All AI TL)",
+    "release": "2026-08-25",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "2D Game",
+      "2DCG",
+      "Adventure",
+      "Animated",
+      "Horror",
+      "Japanese Game",
+      "Male Protagonist"
+    ],
+    "overview": "This game is a tit-fuck-only exploration horror game. There is no sex other than tit-fuck. All accumulated semen ends in ejaculation inside the breasts. You can enjoy a safe and secure tit-fuck sex experience from beginning to end. You and your busty, introverted childhood friend are trapped in the school late at night, and you investigate the mysteries of the seven wonders to find out the cause and meaning. An infinite staircase, a clock that goes back in time, a mirror that reflects yourself, a monster in the biology lab\u2014 And you also meet a busty, prince-like senior, and the mysteries of the school late at night deepen. What awaits you after solving all seven mysteries? Happy tit-fuck with your lover, or something else\u2026?",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/8mhs6dylsk3o"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/sthjeoomxfkt/Midnight_School_v1.01.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!snoCkCDS!8ML2jwJl1e8gguGiKsWvCeHu7iF0Z9IenHMN5pnkCU4"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/y1cxzmph"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/midnight-school-v1-01-aeba-no-mori/",
+    "censored": "Yes (Mosaic)",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "family-crush-s1-v1-1-7-wet-n-juicy-games",
+    "title": "Family Crush",
+    "version": "S1 v1.1.7",
+    "version_full": "S1 v1.1.7",
+    "developer": "Wet n\u2019 Juicy Games",
+    "developer_links": [
+      [
+        "Steam",
+        "https://store.steampowered.com/app/2600150/Family_Crush/"
+      ],
+      [
+        "Patreon",
+        "https://www.patreon.com/wetnjuicy"
+      ],
+      [
+        "Telegram",
+        "https://t.me/wetnjuicystudio"
+      ],
+      [
+        "Discord",
+        "https://discord.com/invite/hFExfcp6rB"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English",
+    "release": "2026-05-23",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "3DCG",
+      "Animated",
+      "Harem",
+      "Male Protagonist",
+      "Multiple Endings",
+      "Sandbox"
+    ],
+    "overview": "Due to his father\u2019s sudden business trip, the protagonist\u2019s quiet and peaceful life is turned upside down. He must return to the house he left as a child, ten years ago. There, he is greeted by Vanessa, the woman he once called \u201cmom,\u201d as well as her three daughters. Each woman in this house is an individual with her own desires, fears, and secrets. Whether a simple acquaintance grows into a friendship or something more is for him to decide.",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/nj1i5rz5w8rs"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/r2q93cvnsy96/Family_Crush_S1_v1.1.7_.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/Fc766r41"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/dibFtbZC"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/family-crush-s1-v1-1-7-wet-n-juicy-games/",
+    "censored": "No",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "barebackers-v0-1-3-slapjob",
+    "title": "BareBackers",
+    "version": "v0.1.3",
+    "version_full": "0.1.3",
+    "developer": "SlapJob",
+    "developer_links": [
+      [
+        "Patreon",
+        "https://www.patreon.com/cw/SlapJob"
+      ],
+      [
+        "itch.io",
+        "https://slapjob.itch.io/"
+      ],
+      [
+        "Discord",
+        "https://discord.com/invite/ZFXsFkHMW"
+      ]
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Godot",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English",
+    "release": "2026-12-11",
+    "updated": "2026-12-11",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Animated",
+      "Corruption",
+      "Dating Sim",
+      "Male Protagonist",
+      "Romance",
+      "Sandbox"
+    ],
+    "overview": "BareBackers is a sandbox dating sim with trainer and corruption systems, built around photo shoots. You share a house with Elena, a milf who wants to start posting on the online platform BareBackers . She needs your help to shoot and run the page. Sessions start clothed. From there you train her through poses, outfits, and increasingly explicit requests. She can refuse. You decide how to get past that.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) \u00b7 APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/UuRW3brI#tpXdAvm-L-CmmjLamsdVF-cLUYxiUzXsPzEPbKRCzIM"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/eN95YXRW"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/eBQeqkCo"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/6dzpjckd635l/BareBackers-v0.1.3-public-windows.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/jTuxQtwp9jZ"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/MmRiQLLT#Vk275JVgF6QfMLSj_v2SObcNW18AWp9mtHQPJhK7jsw"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/OOT0DAo0"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/Qxp5YC6w"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/4fprd0yfe2hz/BareBackers-v0.1.3-public-linux.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/DgzSwnHsGQR"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/EroH2AyJ#X0SoA_OS-HFOr9O5d4tAh96dp1pn_V44bT6cM1nXoW0"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/1X0lhG8q"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/4K4yLpAu"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/35ps38ulvcth/BareBackers-v0.1.3-public-macos.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/MXySfX3SXWS"
+        }
+      ],
+      "Android": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/UmRWGRAR#Ska_poxSv7j1vd8msg0v9yxkcA_T37-q7c1MrhIXMTc"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/biROIMQZ"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/mWCy5y8k"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/jzboq0snz656/BareBackers-v0.1.3-public-android.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/jZum7ML9uzL"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/barebackers-v0-1-3-slapjob/",
     "censored": "No",
     "source": "f95zone.to.it"
   }
