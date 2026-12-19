@@ -1,697 +1,259 @@
 [
   {
-    "slug": "mind-control-twisted-thoughts-v0-35-specialmind",
-    "title": "Mind Control: Twisted Thoughts",
-    "version": "v0.35",
-    "version_full": "0.35",
-    "developer": "specialmind",
+    "slug": "gogopizzaboy-v0-2-3-spicy-well-studio",
+    "title": "Go!Go!PizzaBoy!",
+    "version": "v0.2.3",
+    "version_full": "0.2.3",
+    "developer": "Spicy Well Studio",
     "developer_links": [
       {
         "label": "Itch.io",
-        "url": "https://specialmind.itch.io/"
+        "url": "https://spicy-well-studio.itch.io/gogopizzaboy"
       },
       {
-        "label": "SubscribeStar",
-        "url": "https://subscribestar.adult/mindcontrol"
+        "label": "Patreon",
+        "url": "https://www.patreon.com/c/SpicyWellStudio"
+      },
+      {
+        "label": "Subscribestar",
+        "url": "https://subscribestar.adult/spicywellstudio"
+      },
+      {
+        "label": "Wiki",
+        "url": "https://wiki.gogopizzaboy.com/"
       },
       {
         "label": "Discord",
-        "url": "https://discord.gg/EJFk9BkJpM"
-      },
-      {
-        "label": "Fansly",
-        "url": "https://fansly.com/specialmind/"
-      },
-      {
-        "label": "Boosty",
-        "url": "https://boosty.to/twistedthoughts"
+        "url": "https://discord.com/invite/2PJmcU5EdD"
       }
     ],
     "installation": [],
     "status": "Ongoing",
     "engine": "Ren'Py",
     "os": "Windows, Linux, Mac, Android",
-    "language": "English, French, Spanish, German, Brazilian, Dutch, Hinglish, Turkish, Italian, Russian",
-    "release": "2026-10-21",
-    "updated": "2026-12-28",
-    "published": "2026-12-18",
+    "language": "English",
+    "release": "2026-12-19",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
       "3dcg",
-      "anal sex",
-      "animated",
-      "big ass",
-      "big tits",
-      "cheating",
-      "corruption",
-      "creampie",
-      "dating sim",
-      "female domination",
-      "futa/trans",
-      "gay",
-      "group sex",
-      "incest",
-      "lesbian",
-      "male protagonist",
-      "masturbation",
-      "milf",
-      "mind control",
-      "Mobile",
-      "multiple endings",
-      "multiple penetration",
-      "netorare",
-      "oral sex",
-      "prostitution",
-      "rape",
-      "school setting",
-      "sex toys",
-      "slave",
-      "swinging",
-      "vaginal sex",
-      "virgin",
-      "voyeurism"
-    ],
-    "genres": [
-      "3DCG",
-      "Animated",
-      "Corruption",
-      "Dating Sim",
-      "Male Protagonist",
-      "Multiple Endings"
-    ],
-    "overview": "Overview: Mind Control: Twisted Thoughts is an adult visual novel that narrates the journey of a young man who discovers his mental powers. As a young man living with his parents and sister, you lead an everyday life attending school and socializing with friends. Despite being a virgin, your newfound abilities might offer new opportunities. In the ever-changing world of young adults personal relationships are a challenge. Add that the ethics of controlling another’s mind moves the stakes even higher. Will you succeed?",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/wvnupru0809q"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/0b3c2quyyg7i/Twisted-Thoughts-0.35-pc.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!MDd2lZ7K!y5R8oc3VL5djLww0mvsOYD9bMlJFkT-tvH9Vh0IsBWE"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/D4BryPML"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/wvnupru0809q"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/0b3c2quyyg7i/Twisted-Thoughts-0.35-pc.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!MDd2lZ7K!y5R8oc3VL5djLww0mvsOYD9bMlJFkT-tvH9Vh0IsBWE"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/D4BryPML"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/wkg1gysw4t4n"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/8p7lxef6xn9y/Twisted-Thoughts-0.3-mac.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!YMoCxTLC!SKsJCSJslI9qfBMn6l_-nYuKWzyg_MRvl-NdHmHExOQ"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/oVSPRPA4"
-        }
-      ],
-      "Android": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/od8d2b521tv9"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/rpe046jrmsg5/Twisted-Thoughts-0.3.apk"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!RAQkTaDA!MxIEDj39klXenMzlWXvwrq9whyuNXKkIPglCSZ15Np0"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/KHTYPruz"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/mind-control-twisted-thoughts-v0-35-specialmind/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "natural-needs-v0-1-1-darklimbic",
-    "title": "Natural Needs",
-    "version": "v0.1.1",
-    "version_full": "0.1.1",
-    "developer": "DarkLimbic",
-    "developer_links": [
-      {
-        "label": "itch.io",
-        "url": "https://darklimbic.itch.io"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cw/DarkLimbic"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Godot",
-    "os": "Windows, Mac, Android",
-    "language": "English, French, Spanish",
-    "release": "2026-12-16",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "ai cg",
-      "animated",
-      "dating sim",
-      "graphic violence",
-      "male protagonist",
-      "masturbation",
-      "Mobile",
-      "point & click",
-      "romance",
-      "teasing"
-    ],
-    "genres": [
-      "2DCG",
-      "AI CG",
-      "Animated",
-      "Dating Sim",
-      "Male Protagonist",
-      "Romance"
-    ],
-    "overview": "Michael lives alone in a cabin he built with his own hands, far up in the mountains. No road leads there. He has no neighbours and no phone.",
-    "size": "",
-    "format": "ZIP (Windows / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/9AgjxSSQ#5VXPb4KFBrRGxLZbx9pejKZ_CuWdT8UEksvFAPf60Qw"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/8VXVuUtX"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/CqZqsLnFLw3"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/lNf3KKMB"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/cdBWjKwJ#TIGQq-mL2gmuu86jHwkeQbfeXXjhgaiNZn-zxGZPR_A"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/vJsK64Jj"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/D2jT6vVZEDQ"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/pWyC5mAB"
-        }
-      ],
-      "Android": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/VMgFCLzS#m7F8k4Zt_MDYvHoaip8muikLbKPm54W1WY2II2Aw9l4"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/LeMpvMmK"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/5TTf4bMZfR2"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/gYRTxcFg"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/natural-needs-v0-1-1-darklimbic/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "the-boss-syndicate-of-sin-v0-1-11-playingteg_s",
-    "title": "THE BOSS: Syndicate of Sin",
-    "version": "v0.1.11",
-    "version_full": "0.01.11",
-    "developer": "PlayingTEG_S",
-    "developer_links": [
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/PlayingTEG_S"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac, Android",
-    "language": "English",
-    "release": "2026-12-18",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "ai cg",
-      "anal sex",
-      "animated",
-      "big ass",
-      "big tits",
-      "corruption",
-      "exhibitionism",
-      "groping",
-      "harem",
-      "male protagonist",
-      "management",
-      "milf",
-      "Mobile",
-      "oral sex",
-      "prostitution",
-      "sandbox",
-      "sex toys",
-      "teasing",
-      "vaginal sex",
-      "voyeurism"
-    ],
-    "genres": [
-      "2DCG",
-      "AI CG",
-      "Animated",
-      "Corruption",
-      "Harem",
-      "Male Protagonist",
-      "Management",
-      "Sandbox"
-    ],
-    "overview": "Step onto the rain-slicked streets of Port Marlowe in the 1940s. The old kingpin is dead, the empire has fractured, and three ruthless crime syndicates are locked in a brutal war for the throne. Will you play it smart with City Hall connections, rob rival registers blind, or bury the entire harbor in “White Gold”?",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/NZx2BCbD#XQnEwlwTsWaRjwssHXRoVJ3uTm8S0Rh2A4MMcYcud5M"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/ajP1GDW4"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/HaZ1Fevn"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/4x4DA6Wf6m7"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/NZx2BCbD#XQnEwlwTsWaRjwssHXRoVJ3uTm8S0Rh2A4MMcYcud5M"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/ajP1GDW4"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/HaZ1Fevn"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/4x4DA6Wf6m7"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/4NIwXaxI#IVXr04K5FCNbp8eOn3k40DtE596kIuO4w-5M0hBY4Cc"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/UD1FyDyT"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/LEQdgZRv"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/3y4wCsh54AC"
-        }
-      ],
-      "Android": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/UQAQ0LCa#o5xi2xDpZf-YU_xJ1Bgzhy0_cP95yJ3e9VtSgVntY3U"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/TP55EN2i"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/DraWbL9R"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/JP2zDr9h9Md"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/the-boss-syndicate-of-sin-v0-1-11-playingteg_s/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "tits-and-tales-demo-v0-8-56-jntgames",
-    "title": "Tits And Tales Demo",
-    "version": "v0.8.56",
-    "version_full": "0.8.56",
-    "developer": "JNTGames",
-    "developer_links": [
-      {
-        "label": "Itch.io",
-        "url": "https://justnicethings.itch.io/tits-and-tales"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/5457340/Tits_And_Tales/"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Unity",
-    "os": "Windows, Android",
-    "language": "English",
-    "release": "2027-12-12",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "3d game",
       "adventure",
-      "ai cg",
+      "ahegao",
       "anal sex",
       "animated",
+      "bdsm",
+      "big ass",
+      "big tits",
+      "corruption",
+      "cosplay",
       "creampie",
-      "dating sim",
       "fantasy",
-      "furry",
+      "footjob",
+      "groping",
+      "handjob",
+      "harem",
       "humor",
       "male protagonist",
+      "masturbation",
+      "milf",
       "Mobile",
-      "monster girl",
-      "prostitution",
+      "oral sex",
+      "paranormal",
+      "parody",
+      "pov",
+      "rape",
       "romance",
-      "simulator",
-      "tentacles",
+      "sandbox",
+      "teasing",
+      "titfuck",
+      "transformation",
       "vaginal sex"
     ],
     "genres": [
-      "2DCG",
-      "3D Game",
+      "3DCG",
       "Adventure",
-      "AI CG",
       "Animated",
-      "Dating Sim",
+      "Corruption",
       "Fantasy",
+      "Harem",
       "Male Protagonist",
-      "Romance"
+      "Romance",
+      "Sandbox",
+      "Transformation"
     ],
-    "overview": "Cursed by a mermaid’s song, a humble angler becomes irresistible to every woman at sea.",
-    "size": "",
-    "format": "ZIP (Windows) · APK (Android)",
+    "overview": "The story unfolds as a young man takes on a part-time job as a Pizzaboy, prompting his move to a new city. However, things take an unexpected turn when he finds himself entangled with a resort run by women, eccentric scientist, and even… code bugs?",
+    "size": "approx. ~2GB",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
     "changelog": [],
     "faq": [],
     "reviews_list": [],
     "cover_url": "",
     "screenshots": [],
     "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/hy4xdkysoujd/TitsAndTales-itch-windows-0.8.56.zip"
-        },
+      "Linux": [
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/7m7yfcB8"
+          "url": "https://gofile.io/d/Wsihj046"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/folder/MjVR0bLI#QeSpK5Qv_J_EUeU4XjaB-g"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/1eub71biy5v1/GOGOPIZZABOY-0.2.3-pc.zip"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/x3RFQBfs"
+          "url": "https://pixeldrain.com/u/hM2Kakxv"
+        }
+      ],
+      "Windows": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Wsihj046"
         },
         {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/WkLUSxtckwK"
+          "host": "MEGA",
+          "url": "https://mega.nz/folder/MjVR0bLI#QeSpK5Qv_J_EUeU4XjaB-g"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/1eub71biy5v1/GOGOPIZZABOY-0.2.3-pc.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/hM2Kakxv"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Wsihj046"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/folder/MjVR0bLI#QeSpK5Qv_J_EUeU4XjaB-g"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/0etrvejxbfic/GOGOPIZZABOY-0.2.3-mac.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/4XE34ELX"
         }
       ],
       "Android": [
         {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/p9suirjxztrn/TitsAndTales-itch-android-0.8.56.apk"
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Wsihj046"
         },
         {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/Eqa4OZfs"
+          "host": "MEGA",
+          "url": "https://mega.nz/folder/MjVR0bLI#QeSpK5Qv_J_EUeU4XjaB-g"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/rm7i1b1o09y5/gogopizzaboy_v0.2.3.apk"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/HhS7G8j6"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/uB9V9WE2L83"
+          "url": "https://pixeldrain.com/u/fLL8EvCc"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/tits-and-tales-demo-v0-8-56-jntgames/",
+    "source_url": "https://f95zone.to.it/gogopizzaboy-v0-2-3-spicy-well-studio/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "lust-island-village-horny-waifus-v1-05-zhenxin_corp",
-    "title": "Lust Island Village : Horny Waifus",
-    "version": "v1.05",
-    "version_full": "1.05",
-    "developer": "zhenxin_corp",
+    "slug": "hakoniwa-harem-colony-v1-0-1-rokantan",
+    "title": "Hakoniwa Harem Colony",
+    "version": "v1.0.1",
+    "version_full": "1.0.1",
+    "developer": "Rokantan",
     "developer_links": [
       {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/5609010/Lust_Island_Village_Horny_Waifus/"
+        "label": "DLsite",
+        "url": "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01080368.html"
+      },
+      {
+        "label": "Ci-en",
+        "url": "https://ci-en.dlsite.com/creator/41364"
       }
     ],
     "installation": [],
     "status": "Ongoing",
     "engine": "Completed",
     "os": "Windows",
-    "language": "English",
-    "release": "2026-12-18",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "ai cg",
-      "anal sex",
-      "animated",
-      "big ass",
-      "big tits",
-      "cheating",
-      "creampie",
-      "dating sim",
-      "groping",
-      "handjob",
-      "lactation",
-      "male protagonist",
-      "management",
-      "milf",
-      "oral sex",
-      "point & click",
-      "sandbox",
-      "side-scroller",
-      "teasing",
-      "vaginal sex"
-    ],
-    "genres": [
-      "2DCG",
-      "AI CG",
-      "Animated",
-      "Dating Sim",
-      "Male Protagonist",
-      "Management",
-      "Sandbox"
-    ],
-    "overview": "“Lust Island Village” is an adult romance adventure in which you build a daily life on the island through fishing and cooking, and share a secret, passionate love with 12 married women. A relationship that began between a customer and a shop owner slowly deepens through a plate of her favorite dish, messages that run late into the night, and promises only the two of you know. By day she greets you as if nothing ever happened. What face will she show you when you are alone together?",
-    "size": "",
-    "format": "ZIP (Windows)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/6ob82dgf90ts"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/44lva2brj12k/Lust_Island_Village.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/YdgsI2e0"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/zsCYrRey"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/lust-island-village-horny-waifus-v1-05-zhenxin_corp/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "five-nights-at-kinksdom-v5-0-fnak-developper",
-    "title": "Five Nights at KinksDom",
-    "version": "v5.0",
-    "version_full": "5.0",
-    "developer": "FNAK Developper",
-    "developer_links": [
-      {
-        "label": "F95zone",
-        "url": "https://f95zone.to/members/lososanimation.3166883/"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/LoSos35"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/yZD33qGwQq"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Unity",
-    "os": "Windows",
-    "language": "English",
-    "release": "2026-09-09",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
-    "censored": "No",
+    "language": "English, Japanese, Chinese",
+    "release": "2026-12-17",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
+    "censored": "Yes (Mosaics)",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
       "3d game",
       "ahegao",
       "animated",
+      "bdsm",
       "big ass",
       "big tits",
+      "censored",
+      "character creation",
+      "cheating",
+      "combat",
       "corruption",
       "creampie",
-      "dating sim",
+      "dilf",
+      "drugs",
+      "exhibitionism",
       "female domination",
-      "furry",
-      "groping",
+      "futa/trans",
+      "group sex",
       "harem",
-      "interracial",
+      "humiliation",
+      "incest",
+      "japanese game",
+      "lesbian",
       "male domination",
-      "male protagonist",
-      "masturbation",
-      "multiple endings",
-      "multiple protagonist",
+      "management",
+      "milf",
+      "mind control",
+      "multiple penetration",
       "oral sex",
-      "parody",
-      "point & click",
-      "pov",
+      "pregnancy",
+      "prostitution",
+      "rape",
       "romance",
-      "sci-fi",
+      "sandbox",
+      "simulator",
+      "slave",
       "strategy",
-      "teasing",
+      "stripping",
+      "trainer",
+      "trap",
       "vaginal sex",
       "virgin",
-      "voiced"
+      "voyeurism"
     ],
     "genres": [
       "3D Game",
       "Animated",
       "Corruption",
-      "Dating Sim",
       "Harem",
-      "Male Protagonist",
-      "Multiple Endings",
+      "Japanese Game",
+      "Management",
       "Romance",
-      "Sci-Fi",
+      "Sandbox",
       "Strategy"
     ],
-    "overview": "The games take in a Pole Dance area, where some erotics animatronics want yours. The aim of this game is to get away from the old basic erotic fnaf game, and into a different light. See things differently. With a system of relations, during the nights, allowing to gain particular animations and to develop unique exchanges. The aim of the game is to get players to develop a real affection for the animatronics.",
-    "size": "approx. ~14.4 GB",
+    "overview": "A 3D colony-management paradise of your own design. Build, manage, and defend a settlement while shaping the society and people within it. Your colony’s values decide how residents behave: a harem under your rule, a matriarchy where men serve, a futanari-packed world or an all-girl haven. Their speech and conduct shift to match.",
+    "size": "",
     "format": "ZIP (Windows)",
     "changelog": [],
     "faq": [],
@@ -702,184 +264,61 @@
       "Windows": [
         {
           "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/ha9hmlc272g9"
+          "url": "https://bzzhr.to/4gfyeeb4u1bo"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/a9stwzk3al2v/Five_Nights_at_KinksDom-v5.0-Premium-Windows.zip"
+          "url": "https://datanodes.to/5r3pm45ewiar/HakoniwaHaremColony_1.0.1.zip"
         },
         {
           "host": "MEGA",
-          "url": "https://mega.nz/#!BIoRkK6Y!Yd6f0-MRN_BXjhTOCiWAp_hrHlaumlpcA2RVR_QlIow"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/6dpEenNj"
+          "url": "https://mega.nz/#!zwJByYQB!Wmo4EDLIBS6j0TI_pvKiJeeqDa1GiAyDHSw-tvOMZGc"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/oSAHgkwY"
+          "url": "https://pixeldrain.com/u/AhGPpLnU"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/five-nights-at-kinksdom-v5-0-fnak-developper/",
+    "source_url": "https://f95zone.to.it/hakoniwa-harem-colony-v1-0-1-rokantan/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "her-other-side-v0-2-1-rv-obscuryn",
-    "title": "Her Other Side",
-    "version": "v0.2.1-RV",
-    "version_full": "0.2.1-RV",
-    "developer": "Obscuryn",
+    "slug": "lustland-academy-v0-1-78-ryadb",
+    "title": "Lustland Academy",
+    "version": "v0.1.78",
+    "version_full": "0.1.78",
+    "developer": "Ryadb",
     "developer_links": [
       {
-        "label": "Obscuryn",
-        "url": "https://f95zone.to/members/obscuryn.10521403/"
+        "label": "Ryadb",
+        "url": "https://f95zone.to/members/ryadb.11617057/"
       },
       {
         "label": "Patreon",
-        "url": "https://www.patreon.com/c/ObscurynAVN"
+        "url": "https://www.patreon.com/cw/OneMoreMessage"
       },
       {
-        "label": "SubscribeStar",
-        "url": "https://subscribestar.adult/obscuryn"
+        "label": "itch.io",
+        "url": "https://ryadb.itch.io/one-more-message"
       },
       {
         "label": "Discord",
-        "url": "https://discord.gg/Cn5JypqmJX"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac",
-    "language": "English",
-    "release": "2026-12-11",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "animated",
-      "big ass",
-      "big tits",
-      "cheating",
-      "creampie",
-      "drugs",
-      "fantasy",
-      "groping",
-      "male protagonist",
-      "masturbation",
-      "milf",
-      "multiple endings",
-      "multiple protagonist",
-      "oral sex",
-      "romance",
-      "stripping",
-      "teasing",
-      "vaginal sex"
-    ],
-    "genres": [
-      "3DCG",
-      "Animated",
-      "Fantasy",
-      "Male Protagonist",
-      "Multiple Endings",
-      "Romance"
-    ],
-    "overview": "Her Other Side — is an adult visual novel about consequence, fractured trust, moral choices, and the impossible weight of rebuilding yourself from the inside out. You seemingly have everything. Wealth. Status. A respected family name. But your life takes an unexpected turn when you become involved with an unavailable lady which sets off a chain of consequences you never saw coming. After another failed relationship and six months of isolation, you decide to take control of your life again. But the truth is, you never were. Somewhere in the shadows, a wealthy French woman is watching you. Patient. Deliberate. Her reasons are her own… at least for now. And she isn’t the only one with another side .",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/X7BxHL4a#x2mV0kCGRFm9pvG-EfHXmNJWkjbRZpauIxMW3iRPfq8"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/vgqtktpgob1e"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/942c9gp53fyv/HerOtherSide-v0.2.1-RV-win.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/fuy3xcGj"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/z2QnhYKC#CZL8BmPGEv0jtfS1o4aj7Lfa2vrq3OrR-1QOTprYBYU"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/u9mhi1gm20mt"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/donyuo09wvb5/HerOtherSide-v0.2.1-RV-linux.tar.bz2"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/U9Tk1Lu8"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/62BiyQZD#G7eQsmV-udruU7fz4ODjSmQsJgt05dDZie7UYWMHwCw"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/9xz1d1oo5hyo"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/53t6ppgndrtj/HerOtherSide-v0.2.1-RV-mac.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/RWBRoeHN"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/her-other-side-v0-2-1-rv-obscuryn/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "super-lezdom-camillas-story-act-1-volbells",
-    "title": "Super Lezdom: Camilla’s Story",
-    "version": "Act 1",
-    "version_full": "Act 1",
-    "developer": "volbells",
-    "developer_links": [
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/volbells"
+        "url": "https://discord.gg/zrTxpqdvks"
       },
       {
-        "label": "Itch.io",
-        "url": "https://volbells.itch.io"
+        "label": "Website",
+        "url": "https://ryadbstudio.com/"
       }
     ],
     "installation": [],
     "status": "Ongoing",
-    "engine": "RPGM",
-    "os": "Windows",
-    "language": "English",
-    "release": "2026-12-12",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
+    "engine": "Unity",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English, French, Spanish, Portuguese, Russian, Japanese, Chinese",
+    "release": "2026-12-15",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
@@ -887,30 +326,384 @@
       "2d game",
       "2dcg",
       "ai cg",
-      "bdsm",
+      "animated",
       "exhibitionism",
-      "female domination",
-      "female protagonist",
-      "groping",
-      "humiliation",
-      "lesbian",
-      "oral sex",
-      "rpg",
-      "sandbox",
+      "male protagonist",
+      "Mobile",
+      "romance",
       "school setting",
-      "superpowers",
+      "simulator",
       "teasing",
-      "virgin"
+      "voyeurism"
     ],
     "genres": [
       "2D Game",
       "2DCG",
       "AI CG",
+      "Animated",
+      "Male Protagonist",
+      "Romance"
+    ],
+    "overview": "Lustland Academy is our 18+ top-down adult game, made with Unity by a small team who put a lot of work and love into it. You play Tom, a student who just moved to Scarlet Bay, a big island city, to start his new life at Lustland Academy. Right after an accident on his first night, he starts hearing what the girls around him are thinking. A realistic-fantasy story with a supernatural side: explore the city, go to class, earn money, pay your rent, and get closer to Zoe, Camille, Eva, Sophia and many others.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/cbdggfbsqcft/Lustland_Academy_v0.1.78_-_Windows.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!MrADBS7S!jXTAAFiYFO4PS8sVcyBa3RSYSDeDbTnrig7hGUiXQ4E"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/c8ELRcGY"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/jmvzlb2qyxg0evp"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/fro85pngtn15/Lustland_Academy_v0.1.78_-_Linux.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!J7R1wLqK!Wzk0LhoBNeJ02am4xmNSFrOsxlo8rHkQxle0BkO07fw"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/fD56p4Ez"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/vmkgbqhmuy9t1r8"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/m8u5qhtrpq1g/Lustland_Academy_v0.1.78_-_Mac.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!5uoy2CCQ!YaYAJzn27Upu7r6KPNErrDcRkRp3n_-2D9LUagjr0EI"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/oqthBAq5"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/br8xa9rfrtk7km4"
+        }
+      ],
+      "Android": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/n12m02ftmszp/Lustland_Academy_v0.1.78_-_Android.apk"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!4zBB0AzQ!12XMNw7Dg7aVjSGIY16YcVHJs4uBRhPfLUJOSDgdz34"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/e9rgsJ9D"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/j0fxiol8uc4nw9t"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/lustland-academy-v0-1-78-ryadb/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "succumming-demo-comeplay-games",
+    "title": "SUCCUMMING",
+    "version": "DEMO",
+    "version_full": "Demo",
+    "developer": "ComePlay Games",
+    "developer_links": [
+      {
+        "label": "itch.io",
+        "url": "https://comeplay-games.itch.io/"
+      },
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/cw/ComePlay_Games"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Mac, Linux",
+    "language": "English",
+    "release": "2026-12-18",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ai cg",
+      "animated",
+      "big ass",
+      "big tits",
+      "futa/trans",
+      "humor",
+      "male protagonist",
+      "monster girl",
+      "oral sex",
+      "trap",
+      "virgin"
+    ],
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Animated",
+      "Male Protagonist"
+    ],
+    "overview": "Monstergirl Futa! Oral Only and Cum… In 2033, THAT man was killed in THAT event. Which caused THAT god to do THAT thing, which caused THAT demon to do THAT thing. Which changed THAT world forever… In 3032, unfortunately, you exist. You were born into society’s working male class. The internet still runs on ’90s tech and is so heavily censored that you don’t even know what a female of any species looks like. Since graduating from labour school at the age of twelve, you’ve kept yourself locked inside your room. You’ve been scraping by for years selling off your organs, but you’ve reached the point where selling another would mean a slow and painful death. If you want to live, your only realistic option is employment… The only job available? Janitor…",
+    "size": "",
+    "format": "ZIP (Windows / Mac / Linux)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/a5uh7mbxbenh/SUCCUMMING-Demo-0.1-pc.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/UA4S1DAT"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/ZP5Z93gR"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/gPnGJRb65nZ"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/a5uh7mbxbenh/SUCCUMMING-Demo-0.1-pc.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/UA4S1DAT"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/ZP5Z93gR"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/gPnGJRb65nZ"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/3gi0kuiq73vp/SUCCUMMING-Demo-0.1-mac.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/pjJJCi5W"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/5r5ehqFC"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/AbT9FDTK7LV"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/succumming-demo-comeplay-games/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "anti-demon-ninja-simulator-v0-1-wirelord",
+    "title": "Anti-Demon Ninja Simulator",
+    "version": "v0.1",
+    "version_full": "0.1 Trial",
+    "developer": "Wirelord",
+    "developer_links": [
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/cw/wire_lord"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Godot",
+    "os": "Windows, Linux",
+    "language": "English",
+    "release": "2026-12-15",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "3d game",
+      "3dcg",
+      "ahegao",
+      "ai cg",
+      "animated",
+      "big ass",
+      "big tits",
+      "female protagonist",
+      "groping",
+      "masturbation",
+      "parody",
+      "sandbox",
+      "spanking",
+      "teasing",
+      "vaginal sex",
+      "virgin"
+    ],
+    "genres": [
+      "2DCG",
+      "3D Game",
+      "3DCG",
+      "AI CG",
+      "Animated",
       "Female Protagonist",
-      "RPG",
       "Sandbox"
     ],
-    "overview": "Camilla, an abused orphan, is kicked out from her foster home onto the streets of Super City on her 18th birthday with nothing but the clothes on her back. Camilla’s life was never easy, but this new chapter of begging the sadistic women of the city for money to survive may turn out the darkest yet. At least, it seems that way until her fateful encounter with a Super Villainess known as The Liquid Demon who, oddly enough, runs a maid cafe. Could a villain like Liquid truly be the light at the end of the tunnel, or is she simply manipulating Camilla for her own ends?",
+    "overview": "Anti-Demon Ninjas have been going missing one after another, and it’s up to your crack squad of busty operatives to figure out why. Guide them through their undercover work in the Gokurakugai district of Amidahara, a city overrun by orcs and criminals, and get to the bottom of why these incredibly attractive ninjas are disappearing!",
+    "size": "",
+    "format": "ZIP (Windows / Linux)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/swsjlt832e6j"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/zjd8xydzrvae/TaimaninSimulator-Trial-v0.1.0.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/ti7PYDhk"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/RtP5PHQrFef"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/d0ceha95155cde7"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/r92hzwvenzt1"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/ml6iq8xjqgy9/TaimaninSimulator-Trial-v0.1.0-linux.tar.gz"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/sSHkvRSy"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/e8nmTr9kvhM"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/wj9jdokz6tle4ca"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/anti-demon-ninja-simulator-v0-1-wirelord/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "immorality-and-the-ruined-island-v1-01-cominami",
+    "title": "Immorality and the Ruined Island",
+    "version": "v1.01",
+    "version_full": "1.01",
+    "developer": "cominami",
+    "developer_links": [
+      {
+        "label": "Ci-en",
+        "url": "https://ci-en.dlsite.com/creator/6302"
+      },
+      {
+        "label": "DLsite",
+        "url": "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG71720.html"
+      },
+      {
+        "label": "Twitter/X",
+        "url": "https://x.com/co_minami"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English (MTL), Chinese Simplified, Chinese Traditional, Korean, Japanese",
+    "release": "2026-12-18",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
+    "censored": "Yes (Pixelated)",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2d game",
+      "2dcg",
+      "adventure",
+      "animated",
+      "big ass",
+      "big tits",
+      "creampie",
+      "groping",
+      "male protagonist",
+      "mind control",
+      "netorare",
+      "vaginal sex"
+    ],
+    "genres": [
+      "2D Game",
+      "2DCG",
+      "Adventure",
+      "Animated",
+      "Male Protagonist"
+    ],
+    "overview": "During a business trip, your ship sinks, leaving “you” washed ashore on a mysterious ruined island. Accompanying you are Hana Emino, your colleague; Nanase Kotaka, your childhood friend and first love who somehow happened to board the same ship; Kenji Kuga, your inseparable friend since high school standing right beside her; and Sanpei, a creepy middle-aged man…",
     "size": "",
     "format": "ZIP (Windows)",
     "changelog": [],
@@ -922,47 +715,393 @@
       "Windows": [
         {
           "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/2nqsm5awnxu9"
+          "url": "https://bzzhr.to/mfxqt5kjt9m4"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/0qi3nworik08/Camillas_Story_Act_1.rar"
+          "url": "https://datanodes.to/mxnscmuhsb5n/Immorality_and_the_Ruined_Island_V1.01.zip"
         },
         {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!D6xjRB5a!GmoDpBPK8n-i_68Fj4CTGuzW3kJ2tQY6HzTlMkpdzxA"
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/9x6ej9NC"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/5B2XwjGs"
+          "url": "https://pixeldrain.com/u/FJjEimZa"
         },
         {
           "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/nDakXKqDnGS"
+          "url": "https://workupload.com/file/MEdAjF7PJ7b"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/super-lezdom-camillas-story-act-1-volbells/",
+    "source_url": "https://f95zone.to.it/immorality-and-the-ruined-island-v1-01-cominami/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "project-kiki-domesticated-v0-4-weakling",
-    "title": "Project Kiki: Domesticated",
-    "version": "v0.4",
-    "version_full": "0.4",
-    "developer": "Weakling",
+    "slug": "byte-desktop-pet-v0-8-0-fenvon",
+    "title": "Byte – Desktop Pet",
+    "version": "v0.8.0",
+    "version_full": "0.8.0",
+    "developer": "Fenvon",
     "developer_links": [
       {
-        "label": "weakling",
-        "url": "https://f95zone.to/members/weakling112.2803104/"
+        "label": "Itch.io",
+        "url": "https://cindesh.itch.io/byte-desktop-pet"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Godot",
+    "os": "Windows",
+    "language": "English",
+    "release": "2026-10-31",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2d game",
+      "animated",
+      "creampie",
+      "female protagonist",
+      "furry",
+      "male domination",
+      "oral sex",
+      "sci-fi",
+      "tentacles"
+    ],
+    "genres": [
+      "2D Game",
+      "Animated",
+      "Female Protagonist",
+      "Sci-Fi"
+    ],
+    "overview": "Byte is an NSFW Desktop Pet that will hang out on your desktop and peck away at her own super important robot work – but, that doesn’t mean she minds you interrupting her with a sweet treat or delivering her e-mails straight to her hands!",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [
+      [
+        "3",
+        [
+          "dimensional malware!"
+        ]
+      ]
+    ],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/awxwumx1291c"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/eupk9dd6n858/Byte_-_Desktop_Pet_0.8.0_LIVE.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/koGTrTv1"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/ysgMMWZ6tzk"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/drwmbkdnsb4n"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/7ty6t2h6gmrf/Byte_-_Desktop_Pet_0.8.0_LIVE_-_Linux.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/CKCxE78L"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/7SXXdh2SdDM"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/byte-desktop-pet-v0-8-0-fenvon/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "vocalewd-futamix-ch-3-and-4-v0-2-lewd-symphony",
+    "title": "Vocalewd FutaMix",
+    "version": "Ch.3 and 4 – v0.2",
+    "version_full": "Chapter 3 and 4 – v0.2",
+    "developer": "Lewd Symphony",
+    "developer_links": [
+      {
+        "label": "Itch.io",
+        "url": "https://lewd-symphony.itch.io/vocalewd-futa-mix"
       },
       {
         "label": "Patreon",
-        "url": "https://www.patreon.com/weakling"
+        "url": "https://www.patreon.com/LewdSymphony"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English, Portuguese",
+    "release": "2026-12-01",
+    "updated": "2026-12-18",
+    "published": "2026-12-19",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ai cg",
+      "big ass",
+      "big tits",
+      "dating sim",
+      "female domination",
+      "futa/trans",
+      "handjob",
+      "harem",
+      "humor",
+      "male protagonist",
+      "milf",
+      "oral sex",
+      "parody",
+      "pov",
+      "romance",
+      "virgin"
+    ],
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Dating Sim",
+      "Harem",
+      "Male Protagonist",
+      "Romance"
+    ],
+    "overview": "You were a nobody with a camera, until the biggest virtual idols in the world invited you to move into their mansion and shoot them up close. Dream job, right? Then you found out what they’re really hiding. You play as a down-on-your-luck photographer who just wanted one good break. What you got was the keys to the idols’ house, and a front-row seat to who they become once the stage lights go off and the door locks. Off-stage, the girls are nothing like their perfect personas… and the camera isn’t the only thing that gets turned on.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/xKsWDqsV"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/p17571t8h640"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/710qrrx7ltmv/VocalewdFutaMix-0.2-VFM-Public-PC.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/Bsz7AUyX9tt"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/xKsWDqsV"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/p17571t8h640"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/710qrrx7ltmv/VocalewdFutaMix-0.2-VFM-Public-PC.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/Bsz7AUyX9tt"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/4jx7bztV"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/77lx604fsvg0"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/o9uy9qr30qu4/VocalewdFutaMix-0.2-VFM-Public-Mac.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/t8eLX4wj5ZP"
+        }
+      ],
+      "Android": [
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/4B6PUnCK"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/qjfdd3wpkms9"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/5a0ykt5hivh3/VocalewdFutaMix-0.2-VFM-Public.apk"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/dMPepgfPmeS"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/vocalewd-futamix-ch-3-and-4-v0-2-lewd-symphony/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "nom-de-plume-v0-40a-scarlet-letters",
+    "title": "Nom de Plume",
+    "version": "v0.40a",
+    "version_full": "0.40a",
+    "developer": "Scarlet Letters",
+    "developer_links": [
+      {
+        "label": "Ohara Scarlett",
+        "url": "https://f95zone.to/members/8194702/"
       },
       {
-        "label": "Itch.io",
-        "url": "https://eveisright.itch.io/"
+        "label": "Patreon",
+        "url": "https://www.patreon.com/ScarletLetters"
+      },
+      {
+        "label": "Discord",
+        "url": "https://discord.gg/xzv8KjMcBW"
+      },
+      {
+        "label": "TFgames",
+        "url": "https://tfgames.site/index.php?module=viewgame&id=3542"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "HTML",
+    "os": "Windows",
+    "language": "English",
+    "release": "2026-08-18",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ahegao",
+      "ai cg",
+      "anal sex",
+      "big ass",
+      "big tits",
+      "corruption",
+      "creampie",
+      "dilf",
+      "exhibitionism",
+      "female domination",
+      "footjob",
+      "futa/trans protagonist",
+      "gay",
+      "groping",
+      "group sex",
+      "handjob",
+      "humiliation",
+      "interracial",
+      "male domination",
+      "male protagonist",
+      "masturbation",
+      "oral sex",
+      "romance",
+      "sandbox",
+      "sex toys",
+      "sissification",
+      "spanking",
+      "stripping",
+      "teasing",
+      "transformation",
+      "vaginal sex",
+      "voyeurism"
+    ],
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Corruption",
+      "Male Protagonist",
+      "Romance",
+      "Sandbox",
+      "Transformation",
+      "HTML"
+    ],
+    "overview": "A struggling author turns to crossdressing to get in touch with their feminine side to improve their writing. The more feminine they become, the better their writing. Will you finish your novel under your feminine Nom de Plume, and how much will you have changed by the end?",
+    "size": "",
+    "format": "ZIP (Windows) · HTML (browser)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/w7xhnpkb9ilc"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/c0tbmtsk6f17/Nom_De_Plume-0.40a.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/mpMw47da"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/CYhUkNDewez"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/nom-de-plume-v0-40a-scarlet-letters/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "indulgence-v1-1-clearx",
+    "title": "Indulgence",
+    "version": "v1.1",
+    "version_full": "1.1",
+    "developer": "clearx",
+    "developer_links": [
+      {
+        "label": "clearx",
+        "url": "https://f95zone.to/members/clearx.12180530/"
+      },
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/cw/clearx"
+      },
+      {
+        "label": "itch.io",
+        "url": "https://clearx.itch.io/"
       }
     ],
     "installation": [],
@@ -970,165 +1109,46 @@
     "engine": "Ren'Py",
     "os": "Windows, Linux, Mac, Android",
     "language": "English",
-    "release": "2026-12-18",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "big ass",
-      "big tits",
-      "female domination",
-      "furry",
-      "futa/trans",
-      "male protagonist",
-      "milf",
-      "Mobile",
-      "monster girl",
-      "oral sex",
-      "sissification"
-    ],
-    "genres": [
-      "3DCG",
-      "Male Protagonist"
-    ],
-    "overview": "v0.3b – Added Arirri’s Bad Boy Day Scene – new chastity teasing scene. (Requirements: `ArirriLove >= 15` and `Badboy >= 7`) – Added some missing images.",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Linux": [
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/oup3520yydhrcz7/ProjectKiki-0.4+WIN+MAC+LIN.zip/file"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/JmM3DZ6N"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/t8WexDsLBfR"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!yuhQgLiS!tOoSbZj5U0aiR7DnlqHuAcTzmoDCvScJLwXKWxopeMg"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/oup3520yydhrcz7/ProjectKiki-0.4+WIN+MAC+LIN.zip/file"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/JmM3DZ6N"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/t8WexDsLBfR"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!yuhQgLiS!tOoSbZj5U0aiR7DnlqHuAcTzmoDCvScJLwXKWxopeMg"
-        }
-      ],
-      "Windows": [
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/oup3520yydhrcz7/ProjectKiki-0.4+WIN+MAC+LIN.zip/file"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/JmM3DZ6N"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/t8WexDsLBfR"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!yuhQgLiS!tOoSbZj5U0aiR7DnlqHuAcTzmoDCvScJLwXKWxopeMg"
-        }
-      ],
-      "Android": [
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/gq5owvt2ghmtkn7/ProjectKiki-0.4+ANDROID.apk/file"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/bPDGSH1B"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/BUCYQEaLP9S"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!bywBnJJA!A4wqqk1u1by-0oQnp9kS5F1zy9CbEaT6s96nhiCCnBM"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/project-kiki-domesticated-v0-4-weakling/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "two-doors-down-ch-3-kivi-games",
-    "title": "Two Doors Down",
-    "version": "Ch.3",
-    "version_full": "Chapter 3 (0.3.0)",
-    "developer": "Kivi Games",
-    "developer_links": [
-      {
-        "label": "Kivi Games",
-        "url": "https://f95zone.to/members/kivigames.12086222/"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/c/kivigames"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac, Android",
-    "language": "English, Turkish, Spanish, Portuguese, French, German, Russian, Arabic, Japanese, Chinese",
-    "release": "2026-12-18",
-    "updated": "2026-12-18",
-    "published": "2026-12-18",
+    "release": "2026-12-11",
+    "updated": "2026-12-19",
+    "published": "2026-12-19",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
       "2dcg",
+      "ahegao",
       "ai cg",
+      "big ass",
       "big tits",
-      "cheating",
+      "creampie",
+      "dating sim",
+      "exhibitionism",
+      "groping",
+      "group sex",
+      "handjob",
       "male protagonist",
+      "masturbation",
       "Mobile",
-      "multiple endings",
-      "netorare",
+      "multiple penetration",
       "oral sex",
       "romance",
-      "swinging",
+      "sandbox",
+      "sex toys",
+      "teasing",
+      "titfuck",
       "vaginal sex",
       "voyeurism"
     ],
     "genres": [
       "2DCG",
       "AI CG",
+      "Dating Sim",
       "Male Protagonist",
-      "Multiple Endings",
-      "Romance"
+      "Romance",
+      "Sandbox"
     ],
-    "overview": "A small blue house for the summer, you and your wife Jess, and next door Marco and Dana: ten years married, six of them open, and not shy about it. It starts with a cup of sugar and a hot tub built for three. A slow-burn swinging story about a married couple and the swingers next door. You lead, your “no” always works, and you get your own scenes with Dana. NTR exists only if you switch it on at the start. Chapters 1 to 3 are free here in full, sex scenes included. Chapter 1 alone is 60 in-game days, 165 CGs, three routes and ten languages.",
+    "overview": "A fresh start in a foreign country turns into an unforgettable adventure. You’ve moved abroad for an internship. You figured the hardest part would be finding your feet at work. Then you met your new roommate, Lyla .",
     "size": "",
     "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
     "changelog": [],
@@ -1137,80 +1157,64 @@
     "cover_url": "",
     "screenshots": [],
     "mirrors": {
-      "Linux": [
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/m7qQ6kxxCzV"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/Wv77VqPq"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!WvgH2RQC!w6qs8BFmo2rx0hcKQ52yx6qK3yannp2ApyTZYaQmAz0"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/LDChrBSn"
-        }
-      ],
       "Windows": [
         {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/m7qQ6kxxCzV"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/T3AudfDJ"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/Wv77VqPq"
+          "url": "https://gofile.io/d/JV5pCvez"
         },
         {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!WvgH2RQC!w6qs8BFmo2rx0hcKQ52yx6qK3yannp2ApyTZYaQmAz0"
-        },
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/d4lvo5n5i3ny"
+        }
+      ],
+      "Linux": [
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/LDChrBSn"
+          "url": "https://pixeldrain.com/u/T3AudfDJ"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/JV5pCvez"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/d4lvo5n5i3ny"
         }
       ],
       "Mac": [
         {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/yLz9hjcqypa"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/Eqwcqr8u"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/ejV0iCXJ"
+          "url": "https://gofile.io/d/3XGYuUKt"
         },
         {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!e3YTnCjK!kFDDEU5zbI9tNR35tGSNajbinZRBHIFuZx6A-zcs9fw"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/1sj8HC4b"
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/9qn4rc1fgy43"
         }
       ],
       "Android": [
         {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/Y5SpVnZkP9W"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/ds84aABW"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/x83YT1C1"
+          "url": "https://gofile.io/d/Unp4qsci"
         },
         {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!33hUCC6Z!sjP2fD6DP7tgHMQNZSMF59YHd2bU6QIewNFFoSwx1xU"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/fCj4fEKt"
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/6fu6sy0scm8k"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/two-doors-down-ch-3-kivi-games/",
+    "source_url": "https://f95zone.to.it/indulgence-v1-1-clearx/",
     "source": "f95zone.to.it"
   },
   {
