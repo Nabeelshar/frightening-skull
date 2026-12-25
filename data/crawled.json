@@ -1,80 +1,298 @@
 [
   {
-    "slug": "my-girlfriend-is-an-influencer-demo-oneplayerforge",
-    "title": "My Girlfriend Is an Influencer",
-    "version": "DEMO",
-    "version_full": "0.1 DEMO",
-    "developer": "OnePlayerForge",
+    "slug": "under-the-lens-v0-4-5-badagc",
+    "title": "Under the Lens",
+    "version": "v0.4.5",
+    "version_full": "0.4.5",
+    "developer": "BadAGC",
     "developer_links": [
       {
-        "label": "OnePlayerForge",
-        "url": "https://f95zone.to/members/oneplayerforge.10245966/"
+        "label": "Patreon",
+        "url": "https://www.patreon.com/c/badagc"
+      },
+      {
+        "label": "BOOSTY",
+        "url": "https://boosty.to/badagc"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac",
+    "language": "English",
+    "release": "2026-12-25",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "ai cg",
+      "animated",
+      "blackmail",
+      "corruption",
+      "exhibitionism",
+      "female domination",
+      "groping",
+      "handjob",
+      "interracial",
+      "male domination",
+      "male protagonist",
+      "masturbation",
+      "oral sex",
+      "real porn",
+      "sexual harassment",
+      "teasing"
+    ],
+    "genres": [
+      "AI CG",
+      "Animated",
+      "Corruption",
+      "Male Protagonist"
+    ],
+    "overview": "Welcome to the City of Stars, where dreams usually end in the back of an expensive hotel suite. You play as a young freelance photographer struggling to make it in the cutthroat world of Hollywood. Everything changes when your friend Eddie, a shady model agent, lands you a gig with the industry’s sweetheart Em Myers . But this isn’t just a regular shoot. Eddie has a plan, and you’re the lens through which it will unfold.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac)",
+    "changelog": [
+      [
+        "12",
+        [
+          "sided die (d12)"
+        ]
+      ]
+    ],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/5g4n8dt5bxko/UnderTheLens-0.4.5-pc.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/ApSsvF5d"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/dFFMumRLxFQ"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Kze6NQgQ"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/5g4n8dt5bxko/UnderTheLens-0.4.5-pc.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/ApSsvF5d"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/dFFMumRLxFQ"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Kze6NQgQ"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/v7ulzgarvrc9/UnderTheLens-0.4.5-mac.zip"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/YV9Yf9vy"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/mY3psCyMhUR"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/GSd9buYu"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/under-the-lens-v0-4-5-badagc/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "adult-choices-v1-0-liaenjoyer",
+    "title": "Adult Choices",
+    "version": "v1.0",
+    "version_full": "1.0",
+    "developer": "LiaEnjoyer",
+    "developer_links": [
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/cw/Farawaydreams"
+      },
+      {
+        "label": "itch.io",
+        "url": "https://farawaydreams.itch.io/adult-choices"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac",
+    "language": "English",
+    "release": "2026-11-30",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ai cg",
+      "big ass",
+      "big tits",
+      "male protagonist",
+      "milf",
+      "point & click",
+      "romance",
+      "teasing"
+    ],
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Male Protagonist",
+      "Romance"
+    ],
+    "overview": "Adult Choices is an 18+ visual novel focused on relationships, daily life, exploration and character interactions. Spend your days living alongside Ellie and Lia, getting to know their personalities and building your relationships through conversations and daily activities. Explore the house, discover hidden objects, unlock special character events, take photographs and gradually expand your collection of CGs. Your daily routine and the time of day influence the activities and interactions available throughout the game.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/b4106a90-e389-4d18-88ee-23b288ea6ffd"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/81entj8dq9g53gy/AdultChoices-1.0-pc.zip/file"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/A5wT7xRg"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/g8HBJdmgjqz"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/b4106a90-e389-4d18-88ee-23b288ea6ffd"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/81entj8dq9g53gy/AdultChoices-1.0-pc.zip/file"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/A5wT7xRg"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/g8HBJdmgjqz"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/b4106a90-e389-4d18-88ee-23b288ea6ffd"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/m035kxzs37oxpyw/AdultChoices-1.0-mac.zip/file"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/1odYkDP2"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/nWxVnDF4zLc"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/adult-choices-v1-0-liaenjoyer/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "another-one-v0-1-0-nut-safe-for-work",
+    "title": "Another One",
+    "version": "v0.1.0",
+    "version_full": "0.1.0",
+    "developer": "Nut Safe For Work",
+    "developer_links": [
+      {
+        "label": "nickqtnight69",
+        "url": "https://f95zone.to/members/nickqtnight69.10791247/"
       },
       {
         "label": "Patreon",
-        "url": "https://patreon.com/OnePlayerForge?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink"
-      },
-      {
-        "label": "Itch.io",
-        "url": "https://oneplayerforge.itch.io/"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/5927870/My_Girlfriend_Is_an_Influencer/"
+        "url": "https://patreon.com/Nutsafe?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink"
       }
     ],
     "installation": [],
     "status": "Ongoing",
     "engine": "Godot",
-    "os": "Windows, Linux, Mac",
-    "language": "English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Italian, Polish, Russian, Turkish, Spanish (Spain and Latin America) and Portuguese (Portugal and Brazil)",
-    "release": "2026-12-24",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
+    "os": "Windows, Linux, Android",
+    "language": "English",
+    "release": "2026-11-20",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
-      "2d game",
       "2dcg",
       "ai cg",
+      "anal sex",
       "animated",
-      "cheating",
-      "corruption",
-      "dating sim",
-      "exhibitionism",
+      "big ass",
+      "big tits",
+      "creampie",
       "handjob",
       "male protagonist",
-      "management",
-      "multiple endings",
+      "milf",
+      "Mobile",
       "netorare",
       "oral sex",
+      "romance",
       "simulator",
       "swinging",
-      "vaginal sex"
+      "teasing",
+      "text based"
     ],
     "genres": [
-      "2D Game",
       "2DCG",
       "AI CG",
       "Animated",
-      "Corruption",
-      "Dating Sim",
       "Male Protagonist",
-      "Management",
-      "Multiple Endings"
+      "Romance"
     ],
-    "overview": "Manage your banned streamer girlfriend’s comeback, and decide how much of her the world gets to see.",
+    "overview": "This story follows the lives of a married couple: Andy, an executive at a major firm, and Sarah, a dedicated teacher. Their world is upended when Andy is forced to relocate out of town for work. The distance becomes the ultimate crucible, pushing the dynamics of their marriage to the absolute limit. Which path will they ultimately choose?",
     "size": "",
-    "format": "ZIP (Windows / Linux / Mac)",
-    "changelog": [
-      [
-        "v0.1",
-        [
-          "DEMO"
-        ]
-      ]
-    ],
+    "format": "ZIP (Windows / Linux) · APK (Android)",
+    "changelog": [],
     "faq": [],
     "reviews_list": [],
     "cover_url": "",
@@ -82,98 +300,126 @@
     "mirrors": {
       "Windows": [
         {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/s1NleJW2"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/9g3b1pZB"
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/4q8otvz3tgbd"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/u4q5wxkw1ied/MGII_Demo_P084_Windows_compressed.zip"
+          "url": "https://datanodes.to/0zx9f4d5rcgv/another_one_0.9_pc.zip"
         },
         {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/dEJwuUD7F9N"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/wNV3Jqce"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/JOmSc4V1"
         }
       ],
       "Linux": [
         {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/s1NleJW2"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/6zKysBvQ"
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/4q8otvz3tgbd"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/s5i3wr1vkb0m/MGII_Demo_P084_Linux_compressed.zip"
+          "url": "https://datanodes.to/0zx9f4d5rcgv/another_one_0.9_pc.zip"
         },
         {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/XuhbaNUVPXV"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/wNV3Jqce"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/5C9N3Pud"
         }
       ],
       "Mac": [
         {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/s1NleJW2"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/FprrBQ4J"
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/8sgizis4893p"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/b5raot12kjgh/MGII_Demo_P084_macOS_compressed.zip"
+          "url": "https://datanodes.to/yab4v2go9c9h/another_one_0.9_mac.zip"
         },
         {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/gSvWR3cS6JV"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/3JzAQAmh"
+        }
+      ],
+      "Android": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/qlvym9lwhdvf"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/s0jt4qe6624l/another_one.apk"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/TSP23iPZ"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/jatc7TR4"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/my-girlfriend-is-an-influencer-demo-oneplayerforge/",
+    "source_url": "https://f95zone.to.it/another-one-v0-1-0-nut-safe-for-work/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "trust-app-v0-001-immortal-turtle",
-    "title": "Trust App",
-    "version": "v0.001",
-    "version_full": "0.001",
-    "developer": "Immortal Turtle",
-    "developer_links": [],
+    "slug": "ecchi-card-shop-demo-v2-0-9-8-2415-studios",
+    "title": "Ecchi Card Shop",
+    "version": "DEMO v2 – 0.9.8",
+    "version_full": "DEMO v2 (0.9.8)",
+    "developer": "2415 Studios",
+    "developer_links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/5078870/Ecchi_Card_Shop/"
+      }
+    ],
     "installation": [],
     "status": "Ongoing",
-    "engine": "Others",
+    "engine": "Unity",
     "os": "Windows",
     "language": "English",
     "release": "2026-12-24",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
-    "censored": "",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
+    "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
+      "3d game",
+      "3dcg",
+      "adventure",
       "ai cg",
-      "animated",
-      "incest",
+      "big ass",
+      "big tits",
+      "fantasy",
       "male protagonist",
-      "milf",
-      "mind control",
-      "real porn",
+      "management",
+      "monster girl",
+      "oral sex",
       "sandbox",
-      "school setting"
+      "sex toys",
+      "vaginal sex"
     ],
     "genres": [
+      "3D Game",
+      "3DCG",
+      "Adventure",
       "AI CG",
-      "Animated",
+      "Fantasy",
       "Male Protagonist",
+      "Management",
       "Sandbox"
     ],
-    "overview": "Hello! The story follows a young guy living a seemingly ordinary life until an event changes everything. Out of nowhere, he is granted powers far beyond his imagination. Yet despite the power in his hands, he must choose and move carefully. The one who gave him these powers also chained him into a deadly game of cat and mouse. Can he escape his shackles and survive? Will he be blinded by pure greed and lose everything? Or will he manage to turn the odds in his favor and achieve the impossible against an enemy he cannot even fathom?”",
+    "overview": "Ecchi Card Shop is a first-person trading card shop simulator with an 18+ twist. You start with an empty little shop on a city street. Stock it with booster packs, goods and model kits, set your own prices and work the register, while a cast of regulars comes in to browse, buy, trade and play cards. Every one of the 900 cards shows a different uncensored heroine, spread across 10 themed sets. The women who walk into your shop have their own stories, if you take the time to win them over.",
     "size": "",
     "format": "ZIP (Windows)",
     "changelog": [],
@@ -184,298 +430,273 @@
     "mirrors": {
       "Windows": [
         {
-          "host": "MEGA",
-          "url": "https://mega.nz/folder/3mYxHJ5I#KbI7mhHt6JTyyhsHFQQ4JA"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/caRwi66M"
-        },
-        {
           "host": "DATANODES",
-          "url": "https://datanodes.to/fl3xh0umq23o/Trust-App.exe"
+          "url": "https://datanodes.to/mndtop48fp28/Ecchi_Card_Shop_DEMO_v2.7z"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!kZBBFI4C!BZ95_ak6buTDwe872Qk8zkCCrwNKruuqsDdLllg18W0"
         },
         {
           "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/DqkHZCGNWut"
+          "url": "https://workupload.com/file/vYZEYtafSeC"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/trust-app-v0-001-immortal-turtle/",
+    "source_url": "https://f95zone.to.it/ecchi-card-shop-demo-v2-0-9-8-2415-studios/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "my-sister-i-v0-10-tortilla-dreams",
-    "title": "My Sister & I",
-    "version": "v0.10",
-    "version_full": "0.10",
-    "developer": "Tortilla Dreams",
+    "slug": "hanamizu-onsen-academy-couple-smashing-v1-14-panomoris",
+    "title": "Hanamizu Onsen Academy – Couple Smashing",
+    "version": "v1.14",
+    "version_full": "1.14",
+    "developer": "Panomoris",
     "developer_links": [
       {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/tortilladreams"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/Pp8RUXmA92"
+        "label": "DLSite",
+        "url": "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01088341.html"
       }
     ],
     "installation": [],
     "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac, Android",
-    "language": "English",
-    "release": "2026-09-16",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
-    "censored": "No",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English, Japanese, Chinese, Korean",
+    "release": "2026-12-04",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
+    "censored": "Yes",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
-      "3dcg",
+      "2dcg",
+      "3d game",
+      "adventure",
       "ahegao",
       "animated",
-      "big ass",
       "big tits",
+      "censored",
+      "cheating",
+      "creampie",
       "dating sim",
-      "groping",
-      "handjob",
-      "humor",
-      "incest",
+      "harem",
+      "japanese game",
       "male protagonist",
-      "masturbation",
-      "Mobile",
-      "pov",
-      "pregnancy",
+      "multiple endings",
+      "point & click",
+      "puzzle",
       "romance",
-      "teasing",
-      "vaginal sex",
-      "virgin"
+      "sandbox",
+      "school setting",
+      "vaginal sex"
     ],
     "genres": [
-      "3DCG",
+      "2DCG",
+      "3D Game",
+      "Adventure",
       "Animated",
       "Dating Sim",
+      "Harem",
+      "Japanese Game",
       "Male Protagonist",
-      "Romance"
+      "Multiple Endings",
+      "Romance",
+      "Sandbox"
     ],
-    "overview": "You’ve been living by yourself for three years now, set into your own pace of life in a new town after you landed a comfy job. One lazy day you receive a phone call from your mother whom you hadn’t talked to in some time. She tells you that your little sister , who is 18 as of now, is moving to your city to start studying at the local college, during which she’ll move to your apartment Will you be capable of reconnecting after so long? As summer comes to an end, old feelings arise anew",
+    "overview": "NTR? No—pure payback! The hot spring academy dating sim! Crush 4 toxic fiancés gaslighting 4 heroines and win their hearts! Full Live2D cast, 300K+ character story, addictive MochiPang minigame, hot spring jobs, dates, and multiple endings! Explore the town, dance with the female characters, feed them snacks, give gifts, and enjoy the selfie feature. Enjoy town life through mini-games such as fishing, MochiPang, and helping out at the inn. In addition to the endings for each main character, a harem ending is also available.",
     "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "format": "ZIP (Windows)",
     "changelog": [],
     "faq": [],
     "reviews_list": [],
     "cover_url": "",
     "screenshots": [],
     "mirrors": {
-      "Linux": [
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/NcWbMtU1"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/hY8ykb7J#sfqyYczRRWgOM3RRW4EZYcqoW9BlQGekAerqZRM4eOk"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/quieejnsorx0/My-Sister-And-I-0.10-pc.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/VWiHD9JB"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/d05nzc5mxsii"
-        }
-      ],
       "Windows": [
         {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/NcWbMtU1"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/hY8ykb7J#sfqyYczRRWgOM3RRW4EZYcqoW9BlQGekAerqZRM4eOk"
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/bffwlxsn1xh8"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/quieejnsorx0/My-Sister-And-I-0.10-pc.zip"
+          "url": "https://datanodes.to/srzfoqnhzsid/Hanamizu_Onsen_Academy_-_Couple_Smashing_v1.14.zip"
         },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/VWiHD9JB"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/d05nzc5mxsii"
-        }
-      ],
-      "Mac": [
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/xdKw6QVL"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/RUcn1YRI#qOsUZOTDCBkmx3yHHkaoWNVSZqipkZuKW6NuCDTHFz0"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/hadu8pjm6ebp/My-Sister-And-I-0.10-mac.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/fVfqCciB"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/8sszxykm1ztl"
-        }
-      ],
-      "Android": [
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/bMh0FBF2"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/0AMjiYBQ#mLI0vpp4MG0lkgdKZkqBFtmirU1fGWoQA6JTZmuvfsw"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/z4krgcgcwnj7/com.tortilladreams.mysisterandi-0.10-1793222846-release.apk"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/jqFdAAZC"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/hdi8gd0w94t6"
+          "url": "https://gofile.io/d/VPoFNd1T"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/my-sister-i-v0-10-tortilla-dreams/",
+    "source_url": "https://f95zone.to.it/hanamizu-onsen-academy-couple-smashing-v1-14-panomoris/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "chronoromancer-v1-2-6p_christmas-chronoromancer-studio",
-    "title": "Chronoromancer",
-    "version": "v1.2.6p_CHRISTMAS",
-    "version_full": "1.2.6p_CHRISTMAS",
-    "developer": "Chronoromancer Studio",
+    "slug": "stellar-heat-v4-0-1-advanced-game-labs",
+    "title": "Stellar Heat",
+    "version": "v4.0.1",
+    "version_full": "4.0.1 (The Nikole Story Arc)",
+    "developer": "Advanced Game Labs",
     "developer_links": [
       {
-        "label": "Chronoromancer Studio",
-        "url": "https://f95zone.to/members/chronoromancer.9666985/"
-      },
-      {
         "label": "Patreon",
-        "url": "https://www.patreon.com/c/ChronoromancerStudio"
+        "url": "https://www.patreon.com/cw/advancedgamelabs"
       },
       {
-        "label": "Website",
-        "url": "https://chronoromancergame.com/"
+        "label": "Itch.io",
+        "url": "https://advgamelabs.itch.io/stellarheat"
       },
       {
-        "label": "Discord",
-        "url": "https://discord.gg/6ggs8AS6S6"
-      },
-      {
-        "label": "itch.io",
-        "url": "https://chronoromancer.itch.io/chronoromancer"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/4890730/Chronoromancer/"
+        "label": "X",
+        "url": "https://x.com/AdvGameLabs"
       }
     ],
     "installation": [],
     "status": "Ongoing",
-    "engine": "Completed",
-    "os": "Windows, Linux, Mac, Android",
-    "language": "English, Simplified Chinese, Traditional Chinese, Japanese, German, Russian, Spanish (LATAM), Spanish (Spain), French, Polish, Brazilian Portuguese, Thai",
-    "release": "2026-12-24",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
+    "engine": "Unity",
+    "os": "Windows",
+    "language": "English",
+    "release": "2026-12-17",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2d game",
+      "2dcg",
+      "3dcg",
+      "adventure",
+      "ai cg",
+      "anal sex",
+      "big ass",
+      "big tits",
+      "combat",
+      "fantasy",
+      "female domination",
+      "female protagonist",
+      "groping",
+      "interracial",
+      "lesbian",
+      "male domination",
+      "masturbation",
+      "monster",
+      "monster girl",
+      "multiple penetration",
+      "oral sex",
+      "sandbox",
+      "sci-fi",
+      "shooter",
+      "teasing",
+      "vaginal sex"
+    ],
+    "genres": [
+      "2D Game",
+      "2DCG",
+      "3DCG",
+      "Adventure",
+      "AI CG",
+      "Fantasy",
+      "Female Protagonist",
+      "Sandbox",
+      "Sci-Fi"
+    ],
+    "overview": "The hottest sex adventure in the galaxy! Gemma is a sexy mech pilot with a debt to pay and a crew she can’t keep her hands off. Take jobs across the galaxy in fast, action-packed mech combat. Then head back to your station hub, hire co-pilots, upgrade your mech, play the arcade, hit the bar and get very close to the crew. Every girl has her own personality and story, and the heat builds slowly, from flirting and kisses to full sex scenes. Each job ends with steamy video rewards: lesbian, straight, domination, oral, anal and more. 4.0.1: the full Nikole story arc is in. Free to play: every mission and the full story. Supporters unlock every reward scene in full.",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/icaUoyH6"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/t7Mr6A4u"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/8nnwxf6z0eab/StellarHeat_4.0.1_f95.zip"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/hq6nbebal0mi"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/stellar-heat-v4-0-1-advanced-game-labs/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "six-months-apart-v0-6-1-kuroyasha-studio",
+    "title": "Six Months Apart",
+    "version": "v0.6.1",
+    "version_full": "0.6.1",
+    "developer": "KuroYasha Studio",
+    "developer_links": [],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Unity",
+    "os": "Windows, Mac, Android",
+    "language": "English",
+    "release": "2026-11-27",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
       "2dcg",
-      "adventure",
-      "ahegao",
       "ai cg",
-      "anal sex",
-      "animated",
-      "bdsm",
-      "big ass",
-      "big tits",
-      "character creation",
-      "corruption",
-      "creampie",
-      "dating sim",
-      "exhibitionism",
-      "fantasy",
-      "female domination",
-      "footjob",
-      "furry",
-      "handjob",
+      "cheating",
       "harem",
       "male protagonist",
-      "management",
-      "masturbation",
-      "milf",
       "Mobile",
-      "monster girl",
+      "netorare",
       "oral sex",
-      "pregnancy",
-      "prostitution",
-      "rpg",
-      "sandbox",
-      "sci-fi",
+      "romance",
       "teasing",
-      "titfuck",
-      "vaginal sex",
-      "virgin"
+      "text based",
+      "vaginal sex"
     ],
     "genres": [
       "2DCG",
-      "Adventure",
       "AI CG",
-      "Animated",
-      "Corruption",
-      "Dating Sim",
-      "Fantasy",
       "Harem",
       "Male Protagonist",
-      "Management",
-      "RPG",
-      "Sandbox",
-      "Sci-Fi"
+      "Romance"
     ],
-    "overview": "An AI named VOID wants to erase all of existence—and the only person who can stop it is some unemployed dude with no skills, no plan, no game, and no idea what’s happening. You. Travel between a Medieval kingdom, the modern day, and a dystopian future. Build relationships. Train your stats. Run a brothel. Explore dungeons. Get intimate with dozens of unique characters across centuries of history. Princesses and witches. Classmates and coworkers. Rebels and androids. Every era has its perks. RPG depth meets visual novel heart—dungeon crawling, brothel management, actual minigames, and a full harem experience woven into a sandbox where you decide what matters. Save the universe. Get the girls. Try not to screw up the timeline.",
-    "size": "approx. ~5GB",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "overview": "Six Months Apart is an adult visual novel told entirely through a phone. You play as a man in a long-term relationship with his girlfriend, Emma. When Emma receives an unusually lucrative six-month work assignment far from home, the two of you agree to endure the distance. Six months apart should be manageable. Right? Your conversations and choices will shape how the relationship develops, while Emma’s longtime friends Alice and Nina become increasingly involved in your life. NTR content will be COMPLETELY AVOIDABLE",
+    "size": "",
+    "format": "ZIP (Windows / Mac) · APK (Android)",
     "changelog": [
       [
-        "v0.9.9.7",
+        "2026",
         [
-          "Halloween: The 2nd Story"
+          "12-25"
         ]
       ],
       [
-        "100",
+        "2026",
         [
-          "Achievement key item reward"
+          "11-27"
+        ]
+      ],
+      [
+        "v0.5.1",
+        [
+          "Chapter 5"
         ]
       ],
       [
         "v0.4",
         [
-          "Brothel"
+          "Chapter 4"
         ]
       ]
     ],
@@ -487,412 +708,125 @@
       "Windows": [
         {
           "host": "MEGA",
-          "url": "https://mega.nz/folder/cmARhbra#x7mNWdlQzqRIAOBaQprByQ"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/5y8zedtdjdjr/Chronoromancer-V1.2.6p_CHRISTMAS-pc.zip"
+          "url": "https://mega.nz/file/rtwSBR6D#u07JsIXhzdcVY9OFPJ0g7-Kj1uRBmyY7zG-XQGyXA3A"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/kP8HXqqy"
-        }
-      ],
-      "Linux": [
+          "url": "https://gofile.io/d/Xw9wYY6y"
+        },
         {
-          "host": "MEGA",
-          "url": "https://mega.nz/folder/cmARhbra#x7mNWdlQzqRIAOBaQprByQ"
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/l/B7G4JAjX#item=1"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/5y8zedtdjdjr/Chronoromancer-V1.2.6p_CHRISTMAS-pc.zip"
+          "url": "https://datanodes.to/myt6bhsjhbsl/Six_Months_Apart_Chapter_6.1_-_WIndows.7z"
         },
         {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/kP8HXqqy"
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/tFfSXpPNd8G"
         }
       ],
       "Mac": [
         {
           "host": "MEGA",
-          "url": "https://mega.nz/folder/cmARhbra#x7mNWdlQzqRIAOBaQprByQ"
+          "url": "https://mega.nz/file/GwZRgR6b#54ISCXdnDSh4PCO-SS-Ltt2m7zBQ55pUt5k_98oYMFE"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/ujQBc0bw"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/p2jrersk8096/Chronoromancer-V1.2.6p_CHRISTMAS-mac.zip"
+          "url": "https://gofile.io/d/aOjiD7eK"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/Nc19hVPZ"
+          "url": "https://pixeldrain.com/l/B7G4JAjX#item=0"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/6frlyazt8b1m/Six_Months_Apart_Chapter_6.1_Mac.app.7z"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/kzguRd42WQt"
         }
       ],
       "Android": [
         {
           "host": "MEGA",
-          "url": "https://mega.nz/folder/cmARhbra#x7mNWdlQzqRIAOBaQprByQ"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/sb73f5oms3l2/chronoromancer-2-1798104190-release.apk"
+          "url": "https://mega.nz/file/ulgTwLYD#ZTUIs7KbafILuIc-lVXSnvlyW9oyl5uQ-P0XPBUb_1A"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/Q2KIndKK"
+          "url": "https://gofile.io/d/vKdluUyt"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/a54y1Gzu"
+          "url": "https://pixeldrain.com/l/B7G4JAjX#item=2"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/f2uyjvq8uhaw/SixMonthsApartChapter6.1_Android.apk"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/Q3PTf7Ak8XH"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/chronoromancer-v1-2-6p_christmas-chronoromancer-studio/",
+    "source_url": "https://f95zone.to.it/six-months-apart-v0-6-1-kuroyasha-studio/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "idolism-dx-rising-stars-project-v0-1-6a-a-idolismdx",
-    "title": "Idolism DX- Rising Stars Project",
-    "version": "v0.1.6a-a",
-    "version_full": "v0.1.6a-a",
-    "developer": "idolismDX",
+    "slug": "lets-make-love-before-we-die-again-demo-2026-12-23-feydblack",
+    "title": "Let’s Make Love Before We Die Again",
+    "version": "Demo 2026-12-23",
+    "version_full": "Demo 2026-12-23",
+    "developer": "FeydBlack",
     "developer_links": [
       {
         "label": "itch.io",
-        "url": "https://idolismdx.itch.io/"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/tG4hWv5gf"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/IdolismDX"
+        "url": "https://feydblack.itch.io/"
       },
       {
         "label": "Patreon",
-        "url": "https://www.patreon.com/cw/IdolismDX"
+        "url": "https://www.patreon.com/c/Feydblack"
       }
     ],
     "installation": [],
     "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Android",
+    "engine": "Unreal Engine",
+    "os": "Windows",
     "language": "English",
     "release": "2026-12-24",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
-      "2dcg",
-      "ai cg",
-      "big ass",
-      "big tits",
-      "groping",
-      "harem",
-      "management",
-      "Mobile",
-      "romance",
-      "rpg",
-      "strategy"
-    ],
-    "genres": [
-      "2DCG",
-      "AI CG",
-      "Harem",
-      "Management",
-      "Romance",
-      "RPG",
-      "Strategy"
-    ],
-    "overview": "An idol raising sim with RPG and roguelike elements.",
-    "size": "",
-    "format": "ZIP (Windows) · APK (Android)",
-    "changelog": [
-      [
-        "v0.1.6a",
-        [
-          "a"
-        ]
-      ]
-    ],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/9ujpbiry7r7a"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/mzewybnke3u5/idolism-dx-windows.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/sWN9rOT9"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/iXHRXGXd"
-        }
-      ],
-      "Android": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/vtper5cnpv8r"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/he3ddpxom98x/IdolismDX-0.1.6a-android.apk"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/kFPXPXRv"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/ds15MY1M"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/idolism-dx-rising-stars-project-v0-1-6a-a-idolismdx/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "simple-days-v0-22-4-mega-lono",
-    "title": "Simple Days",
-    "version": "v0.22.4",
-    "version_full": "0.22.4",
-    "developer": "Mega Lono",
-    "developer_links": [
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/megalono"
-      },
-      {
-        "label": "Subscribestar",
-        "url": "https://subscribestar.adult/mega-lono"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/RnAFVTXY43"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac, Android",
-    "language": "English",
-    "release": "2026-12-23",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "anal sex",
+      "3d game",
+      "adventure",
       "animated",
-      "bdsm",
-      "big ass",
-      "big tits",
-      "blackmail",
-      "cheating",
-      "creampie",
-      "drugs",
-      "group sex",
-      "harem",
-      "interracial",
-      "lactation",
-      "lesbian",
-      "male protagonist",
-      "masturbation",
-      "Mobile",
-      "multiple penetration",
-      "oral sex",
-      "pregnancy",
-      "prostitution",
-      "rape",
-      "romance",
-      "sandbox",
-      "sex toys",
-      "sleep sex",
-      "stripping",
-      "vaginal sex",
-      "virgin",
-      "voyeurism"
-    ],
-    "genres": [
-      "3DCG",
-      "Animated",
-      "Harem",
-      "Male Protagonist",
-      "Romance",
-      "Sandbox"
-    ],
-    "overview": "Simple Days story is based on simple days. One at a time… Your character is a young boy, just after his 19 years birthday. You will take control of his life …finding his first job, girlfriend(s), touching the shady life, encounter awkward situations, buying first car etc. Maybe will go after the money, maybe after study, maybe just start a family. Do you want to make your character a stand up guy or join the dark side? It will be up to you. The game will give you the choice.. but it is you, who will decide what will happen. It will start with simple days, but more simple days pass, more complicated and colorful the story will become.",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [
-      [
-        "1.1g",
-        [
-          "Ema"
-        ]
-      ],
-      [
-        "2.1g",
-        [
-          "Ema (Get Drunk and Horny) animation, let MC to sleep in her bedroom (new house Mohoro) and unlock unlimited kids – NOT CHOSEN and LEFT for another update."
-        ]
-      ],
-      [
-        "2.2g",
-        [
-          "Betty (Part 2) will have her first sex and pregnancy – 100% completed"
-        ]
-      ],
-      [
-        "3g",
-        [
-          "Secret will still be able to join you, even if you keep your gang and Madam closes your access to BDSM club – 100% completed"
-        ]
-      ]
-    ],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/40nyurnuyvhe"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/6f1ff57d3yfe/SimpleDays-0.22.4-pc-v2.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/OQxiy6CI"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/6o4pKnJY"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/40nyurnuyvhe"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/6f1ff57d3yfe/SimpleDays-0.22.4-pc-v2.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/OQxiy6CI"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/6o4pKnJY"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/8ovl783gvfko"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/8t2jcujs77l0/SimpleDays-0.22.4-mac-v2.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://f95zone.to/dl/4201921/?k=6403736ae3c8&h=gofile.io"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/MsHs1yzx"
-        }
-      ],
-      "Android": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/mpf90mstc0bf"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/3elvti3wgdvm/simple.days-release-0.22.4-v2.apk"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/k96sScaU"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/yepP1nrX"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/simple-days-v0-22-4-mega-lono/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "the-associate-v1-0-1-wifetrainer",
-    "title": "The Associate",
-    "version": "v1.0.1",
-    "version_full": "1.0.1",
-    "developer": "WifeTrainer",
-    "developer_links": [],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Completed",
-    "os": "Windows, Mac",
-    "language": "English",
-    "release": "2021-12-17",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "anal sex",
-      "animated",
-      "corruption",
+      "character creation",
+      "fantasy",
       "female protagonist",
-      "groping",
-      "group sex",
-      "handjob",
-      "humiliation",
-      "male domination",
-      "masturbation",
-      "multiple endings",
+      "male protagonist",
+      "monster",
       "oral sex",
-      "real porn",
-      "sexual harassment",
-      "slave",
-      "teasing",
+      "sandbox",
       "vaginal sex"
     ],
     "genres": [
+      "3D Game",
+      "Adventure",
       "Animated",
-      "Corruption",
+      "Fantasy",
       "Female Protagonist",
-      "Multiple Endings"
+      "Male Protagonist",
+      "Sandbox"
     ],
-    "overview": "As a new law school graduate, could you pass up the opportunity to become the first female associate at one of the most prestigious law firms in the country? A firm led by a respected, if enigmatic, senior partner. Of course, you couldn’t. You had to fight hard to stand out from the crowd and be selected for this position. What happens next, depends on you. Will you make partner someday? Or perhaps you’ll find you become happier in some other position?",
+    "overview": "Stranded on a beautiful island with beautiful people, and you have nothing to wear. You wash up on a black pebble beach with nothing. The island is open: walk it, swim it, climb it, and find out who else is on it. Then a pirate ship shows up. This is the free demo of an open-world adult adventure, rebuilt from the old browser version in Unreal Engine 5. The demo is the first island and the pirate ship.",
     "size": "",
-    "format": "ZIP (Windows / Mac)",
+    "format": "ZIP (Windows)",
     "changelog": [],
     "faq": [],
     "reviews_list": [],
@@ -902,123 +836,236 @@
       "Windows": [
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/gjesohdno7jd/TheAssociate-1.0.1-pc.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!hRJA2QBR!JZjuudqaGyyJ7X-BcrMnk5Bp--LvXeU5osw14YvM4Ic"
+          "url": "https://datanodes.to/tt7y6c0kapr4/LMLB_Demo_cut17.zip"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/4oFAMsci"
+          "url": "https://pixeldrain.com/u/h2Ydjj6u"
         },
         {
           "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/6yY4ePGzQUF"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/gjesohdno7jd/TheAssociate-1.0.1-pc.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!hRJA2QBR!JZjuudqaGyyJ7X-BcrMnk5Bp--LvXeU5osw14YvM4Ic"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/4oFAMsci"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/6yY4ePGzQUF"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/zsohoa5iaofy/TheAssociate-1.0.1-mac.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!4coTkbjb!rdjPOQ0nYNHO7f-epsANHSkMOuVpZRcadOMZLjt8FG8"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/BixioVzK"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/SC9fW7CMPcE"
+          "url": "https://workupload.com/file/VxnJCt4vzBz"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/the-associate-v1-0-1-wifetrainer/",
+    "source_url": "https://f95zone.to.it/lets-make-love-before-we-die-again-demo-2026-12-23-feydblack/",
     "source": "f95zone.to.it"
   },
   {
-    "slug": "the-girls-of-your-dreams-v0-8-65-synthoel",
-    "title": "The Girls of Your Dreams",
-    "version": "v0.8.65",
-    "version_full": "0.8.65",
-    "developer": "Synthoel",
+    "slug": "everybody-wants-to-be-seen-v1-1-2-studiolucy",
+    "title": "Everybody Wants To Be SEEN",
+    "version": "v1.1.2",
+    "version_full": "1.1.2 (Sandbox Remaster, Chapters 1-2)",
+    "developer": "StudioLucy",
     "developer_links": [
       {
-        "label": "Itch.io",
-        "url": "https://synthoel.itch.io/"
+        "label": "Patreon",
+        "url": "https://www.patreon.com/c/StudioLucy"
       },
       {
-        "label": "Discord",
-        "url": "https://discord.gg/meGwhmurjf"
-      },
-      {
-        "label": "Reddit",
-        "url": "https://www.reddit.com/r/NetShag/"
+        "label": "itch.io",
+        "url": "https://studiolucy.itch.io/seen-remaster"
       }
     ],
     "installation": [],
     "status": "Ongoing",
-    "engine": "Others",
-    "os": "Windows",
-    "language": "English",
-    "release": "2024-10-27",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English, German, Spanish, Portuguese, Polish, Russian, Turkish, Italian, Chinese (Simplified), Japanese",
+    "release": "2026-10-28",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
-      "2d game",
       "2dcg",
-      "adventure",
-      "ahegao",
-      "anal sex",
-      "big ass",
+      "ai cg",
+      "animated",
+      "bdsm",
       "big tits",
-      "fantasy",
-      "harem",
+      "creampie",
+      "lesbian",
       "male protagonist",
-      "monster girl",
+      "management",
+      "milf",
+      "Mobile",
       "oral sex",
-      "point & click",
-      "rpg",
-      "text based",
-      "titfuck",
-      "turn based combat",
+      "romance",
+      "sandbox",
       "vaginal sex"
     ],
     "genres": [
-      "2D Game",
       "2DCG",
-      "Adventure",
-      "Fantasy",
-      "Harem",
+      "AI CG",
+      "Animated",
       "Male Protagonist",
-      "RPG",
-      "Turn Based Combat"
+      "Management",
+      "Romance",
+      "Sandbox"
     ],
-    "overview": "You woke up one day with a dream. Harem full of demon girls… Wait… Agh HELL! You go to sleep one day, and find yourself in a dream: exotic girls, monster girls, and yes demon girls too. Whether you dream of bedding vampires, angels, cowgirls or succubi, you’ve fallen into the right place, Dreamwalker . Enter a realm of dreams to find adventures over and over again, striving to survive long enough to make it to the idyllic locale – the Succubus’ Castle – and its sensual ruler; it’s up to your skill to reach the summit, but she decides whether you measure up. Impress her, and gain rewards far beyond what you ever thought possible, even in dreams.",
+    "overview": "You’re Theo, assistant manager at a big talent agency, right up until you give a stolen song back to the girl who wrote it. By 1 a.m. a clip of you walking out holding a cactus is everywhere, and a streamer named Nova asks you to teach her how. Now you run a tiny agency of your own: six clients, a broken neon sign, and a rival, Vincent Kade, who sends lilies before he takes what’s yours. Build their careers, keep them from burning out, and decide who you stand by. This is the 0.9 VN rebuilt as a sandbox: free roam, a phone that runs everything, and a Guide that always tells you why.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Linux": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/folder/VF5TwbCb#1mCmM5TKNZVrJd2ifD5ISA"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/NTueG2ge"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Z4ry7VLh"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/htbzemidxydk/SEEN-1.1.2-pc.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/5AuCJx3QGW4"
+        }
+      ],
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/folder/VF5TwbCb#1mCmM5TKNZVrJd2ifD5ISA"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/NTueG2ge"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Z4ry7VLh"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/htbzemidxydk/SEEN-1.1.2-pc.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/5AuCJx3QGW4"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/folder/VF5TwbCb#1mCmM5TKNZVrJd2ifD5ISA"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/R8tadvYM"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Z4ry7VLh"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/uakiakix64j4/SEEN-1.1.2-mac.zip"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/5xyHuT6UVKC"
+        }
+      ],
+      "Android": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/folder/VF5TwbCb#1mCmM5TKNZVrJd2ifD5ISA"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/tuqXT5Fs"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/Z4ry7VLh"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/wcl2t37n4qr8/SEEN-1.1.2-android.apk"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/HTJRtyGjCJ7"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/everybody-wants-to-be-seen-v1-1-2-studiolucy/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "kaiitosoroku-chronicles-of-supernatural-escapes-final-cain",
+    "title": "Kaiitosoroku – Chronicles of Supernatural Escapes",
+    "version": "final",
+    "version_full": "final",
+    "developer": "Cain",
+    "developer_links": [
+      {
+        "label": "DLsite",
+        "url": "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01086217.html"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Completed",
+    "os": "Windows",
+    "language": "English (",
+    "release": "2026-12-11",
+    "updated": "2026-12-25",
+    "published": "2026-12-25",
+    "censored": "Yes",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "3d game",
+      "3dcg",
+      "adventure",
+      "animated",
+      "big ass",
+      "big tits",
+      "censored",
+      "combat",
+      "creampie",
+      "female domination",
+      "footjob",
+      "handjob",
+      "horror",
+      "japanese game",
+      "male domination",
+      "male protagonist",
+      "milf",
+      "monster girl",
+      "multiple endings",
+      "oral sex",
+      "paranormal",
+      "puzzle",
+      "titfuck",
+      "vaginal sex",
+      "voiced"
+    ],
+    "genres": [
+      "3D Game",
+      "3DCG",
+      "Adventure",
+      "Animated",
+      "Horror",
+      "Japanese Game",
+      "Male Protagonist",
+      "Multiple Endings"
+    ],
+    "overview": "You wake up in an unfamiliar place and must escape from the encroaching supernatural entities. If you happen to be caught by one…",
     "size": "",
     "format": "ZIP (Windows)",
     "changelog": [],
@@ -1030,293 +1077,27 @@
       "Windows": [
         {
           "host": "MEGA",
-          "url": "https://mega.nz/file/3F5TnQ4C#ze1Ip0gfihXfoqJwSdt_pFy9eRTM9aT-CYGBDQPCjoY"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/5164imwpunb3/the-girls-of-your-dreams-win.rar"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/CbGnGrEg"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/QbcHSFtyTVr"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/the-girls-of-your-dreams-v0-8-65-synthoel/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "family-trouble-v0-9-97-goth-girl-games",
-    "title": "Family Trouble",
-    "version": "v0.9.97",
-    "version_full": "0.9.97",
-    "developer": "Goth Girl Games",
-    "developer_links": [
-      {
-        "label": "Goth Girl Games",
-        "url": "https://f95zone.to/members/gothgirlgames.6972476/"
-      },
-      {
-        "label": "Itch.io",
-        "url": "https://gothgirlgames.itch.io/family-trouble"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/ZnjKSpVuSX"
-      },
-      {
-        "label": "Subscribestar",
-        "url": "https://subscribestar.adult/gothgirlgames"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/c/GothGirlGames"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac, Android",
-    "language": "English",
-    "release": "2026-12-08",
-    "updated": "2026-12-20",
-    "published": "2026-12-24",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "anal sex",
-      "animated",
-      "big ass",
-      "big tits",
-      "cheating",
-      "combat",
-      "corruption",
-      "creampie",
-      "dilf",
-      "exhibitionism",
-      "female domination",
-      "furry",
-      "futa/trans",
-      "gay",
-      "handjob",
-      "harem",
-      "humiliation",
-      "incest",
-      "interracial",
-      "male domination",
-      "male protagonist",
-      "masturbation",
-      "Mobile",
-      "monster girl",
-      "multiple penetration",
-      "oral sex",
-      "possession",
-      "religion",
-      "romance",
-      "sandbox",
-      "school setting",
-      "sissification",
-      "superpowers",
-      "swinging",
-      "titfuck",
-      "trap",
-      "turn based combat",
-      "urination",
-      "vaginal sex",
-      "voyeurism"
-    ],
-    "genres": [
-      "3DCG",
-      "Animated",
-      "Corruption",
-      "Harem",
-      "Male Protagonist",
-      "Romance",
-      "Sandbox",
-      "Turn Based Combat"
-    ],
-    "overview": "Family Trouble is an engaging and humorous erotic comedy novel game. You take on the role of an education professor at a university. Your peaceful life takes a turn when your best friend’s daughter moves in with you after enrolling at the same university. What starts as a series of quirky and hilarious events soon evolves into a supernatural conspiracy that pushes you to become the hero of the family. Over 400 animations ; More than 2,000 renders to enhance storytelling. Vanilla Mode , an optional feature that removes all controversial themes, such as: Homosexuality; Transgender content; Watersports; Sharing scenarios. Customize your gameplay experience to your preferences. All these themes are still optional, but in Vanilla mode they will not even appear as option. VN MODE: Play as Sandbox or Visual novel the choice is yours!",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/swxlcipjvtj1"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/kx8vnbnst5z3/Family_trouble-0.9.97-pc.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!DsIyCJbI!7oiJgG61TB8lHi_u8_7lw9ZCdlBcJPwmg-_DT0Nm7mc"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/qFCj75gA"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/swxlcipjvtj1"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/kx8vnbnst5z3/Family_trouble-0.9.97-pc.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!DsIyCJbI!7oiJgG61TB8lHi_u8_7lw9ZCdlBcJPwmg-_DT0Nm7mc"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/qFCj75gA"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/86r1bz1mv3hg"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/vrrzom17at74/Family_trouble-0.9.97-mac.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!z5RCHI4D!rmDWTUMVOFgzooAM5bx8muHwaM8jajW_vX4BcWfeveU"
+          "url": "https://mega.nz/file/klIl3QSa#eqEqRf1y-0FvB1X7wb0qnQSCFPksjM9teFPtv1hSgcQ"
         },
         {
           "host": "GOFILE",
-          "url": "https://gofile.io/d/h25EqXqI"
+          "url": "https://gofile.io/d/C2GpQdiA"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/N7s4TDCs"
-        }
-      ],
-      "Android": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/e52vnws57ohz"
+          "url": "https://pixeldrain.com/u/QwP1acRg"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/rnkn40kwrlvw/Family_trouble-0.9.97.apk"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!rhxAVaIC!lDk57D3rihl4EPZHQ4XKKxPzozIyPcV5uV-ySuc6GTY"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/TdNeysAA"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/ehcaJN"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/family-trouble-v0-9-97-goth-girl-games/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "minigolf-champion-v0-01-kanecow",
-    "title": "Minigolf Champion",
-    "version": "v0.01",
-    "version_full": "0.1",
-    "developer": "kanecow",
-    "developer_links": [
-      {
-        "label": "itch.io",
-        "url": "https://kanecow.itch.io/"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/c/kanecow"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "HTML",
-    "os": "Windows, Linux",
-    "language": "N/A",
-    "release": "2026-12-22",
-    "updated": "2026-12-24",
-    "published": "2026-12-24",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "ai cg",
-      "animated",
-      "big ass",
-      "big tits",
-      "groping",
-      "handjob",
-      "harem",
-      "male protagonist",
-      "masturbation",
-      "oral sex",
-      "point & click",
-      "real porn",
-      "romance",
-      "simulator",
-      "teasing",
-      "vaginal sex"
-    ],
-    "genres": [
-      "AI CG",
-      "Animated",
-      "Harem",
-      "Male Protagonist",
-      "Romance",
-      "HTML"
-    ],
-    "overview": "Travel the world, playing in Minigolf tournaments and fucking beautiful women.",
-    "size": "",
-    "format": "ZIP (Windows / Linux) · HTML (browser)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/ve8rcy5nymfz/minigolf_champion_V0.01-public.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!cRwCyCrZ!-A2Cg-BStMs7MpN10RCxEoCGf1zyEZEDTvuebsQeEmw"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/FFtJkbsW"
+          "url": "https://datanodes.to/j1ck0fo1pajo/Escape_from_Hachishakusama_-_Windows_-_English_Subtitles.zip"
         },
         {
           "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/7XD3PhpWs9p"
+          "url": "https://workupload.com/file/RCLHeW8qmDw"
         }
-      ],
-      "Linux": []
+      ]
     },
-    "source_url": "https://f95zone.to.it/minigolf-champion-v0-01-kanecow/",
+    "source_url": "https://f95zone.to.it/kaiitosoroku-chronicles-of-supernatural-escapes-final-cain/",
     "source": "f95zone.to.it"
   },
   {
