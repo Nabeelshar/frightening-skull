@@ -1,1160 +1,26 @@
 [
   {
-    "slug": "k-da-management-v1-0-ataeshi",
-    "title": "K/DA Management",
-    "version": "v1.0",
-    "version_full": "1.0",
-    "developer": "Ataeshi",
+    "slug": "health-points-v0-3-2-9-beetleroid",
+    "title": "Health Points",
+    "version": "v0.3.2.9",
+    "version_full": "0.3.2.9",
+    "developer": "BeetleRoid",
     "developer_links": [
       {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cw/ataeshi"
-      },
-      {
-        "label": "Website",
-        "url": "https://oppai.stream/kda/"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Others",
-    "os": "Windows, Linux, Android",
-    "language": "English",
-    "release": "2026-12-31",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "dating sim",
-      "harem",
-      "male protagonist",
-      "Mobile",
-      "monster girl",
-      "parody",
-      "pov",
-      "romance",
-      "voyeurism"
-    ],
-    "genres": [
-      "3DCG",
-      "Dating Sim",
-      "Harem",
-      "Male Protagonist",
-      "Romance"
-    ],
-    "overview": "You are appointed as the new manager of world sensation band K/DA Move in with them, take care of them and deepen your bond all for the sake of their new album release.",
-    "size": "",
-    "format": "ZIP (Windows / Linux) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/nwh72m9wiq1p/KDA-VN-1.0.0-free-windows.exe"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/jVVWbFfV"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/Vy4CE5Dv"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/AaBh27daWW6"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/eo9jfd4ru0vg/KDA-VN-1.0.0-free-linux.tar.gz"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/x0w0AxM8"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/X9bNoarV"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/Mbk5FQmCDKX"
-        }
-      ],
-      "Android": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/14phyz3n8cau/KDA-VN-1.0.01-free-android.apk"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/Hwo2jA2K"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/YA95LTeJ"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/XtVEZUZK6Nr"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/k-da-management-v1-0-ataeshi/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "bound-armaments-v0-3-0-devomon",
-    "title": "Bound Armaments",
-    "version": "v0.3.0",
-    "version_full": "0.3.0",
-    "developer": "Devomon",
-    "developer_links": [
-      {
-        "label": "Devomon",
-        "url": "https://f95zone.to/members/devomon.11117013/"
-      },
-      {
-        "label": "itch.io",
-        "url": "https://devomon.itch.io"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cw/Devomon"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/gXbyZC4y"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Godot",
-    "os": "Windows, Linux, Mac",
-    "language": "English",
-    "release": "2026-12-30",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "bdsm",
-      "big ass",
-      "big tits",
-      "fantasy",
-      "female protagonist",
-      "monster girl",
-      "rpg",
-      "sandbox",
-      "stripping",
-      "teasing",
-      "turn based combat"
-    ],
-    "genres": [
-      "2DCG",
-      "Fantasy",
-      "Female Protagonist",
-      "RPG",
-      "Sandbox",
-      "Turn Based Combat"
-    ],
-    "overview": "A game about Monster Girls and Bondage. This game is currently in its early stages of development. Bound Armaments is a turn-based dungeon crawler where combat mostly revolves around the mechanics of restriction. Enemies will bind, gag, and lock down your party to strip away your skills. However, your characters are able to equip cursed, restrictive equipment that seals some skills in exchange for other powers.",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/qc2b0fzmakzm/Bound_Armaments_0.3.0_Hotfix_Windows.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/3LF1iqa2"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/tHeqtvkHndM"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/44ZzixBW"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/jut87uxn9ask/Bound_Armaments_0.3.0_Hotfix_Linux.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/rNUcffGa"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://f95zone.to/dl/20773329/?k=f8aa67183c88&h=workupload.com"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/EvTkfjDE"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/8w22csfanphs/Bound_Armaments_0.3.0_Hotfix_macOS.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/4Pe1UNgH"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/qw9mWEEgazC"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/2ckJwXFr"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/bound-armaments-v0-3-0-devomon/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "unholy-sanctuary-v1-2-1-unholy-creation",
-    "title": "UnHolY SaNctuaRy",
-    "version": "v1.2.1",
-    "version_full": "1.2.1",
-    "developer": "Unholy Creation",
-    "developer_links": [
-      {
-        "label": "DLSite",
-        "url": "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG37948.html"
-      },
-      {
-        "label": "Ci-en",
-        "url": "https://ci-en.dlsite.com/creator/186/"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.com/invite/r7b6rnBnzk"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/search/?developer=UnholY%20CreatioN"
-      },
-      {
-        "label": "Fantia",
-        "url": "https://fantia.jp/fanclubs/2008"
-      },
-      {
-        "label": "Website",
-        "url": "http://unholy-creation.net/"
-      },
-      {
-        "label": "Twitter",
-        "url": "https://x.com/UnholYCreatioN?mx=2"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Completed",
-    "os": "Windows",
-    "language": "English (",
-    "release": "2013-08-15",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "Yes (Mosaic)",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2d game",
-      "2dcg",
-      "animated",
-      "bdsm",
-      "big ass",
-      "big tits",
-      "bukkake",
-      "censored",
-      "combat",
-      "creampie",
-      "female protagonist",
-      "graphic violence",
-      "group sex",
-      "handjob",
-      "japanese game",
-      "masturbation",
-      "monster",
-      "monster girl",
-      "oral sex",
-      "rape",
-      "side-scroller",
-      "tentacles",
-      "vaginal sex",
-      "virgin"
-    ],
-    "genres": [
-      "2D Game",
-      "2DCG",
-      "Animated",
-      "Female Protagonist",
-      "Japanese Game"
-    ],
-    "overview": "Her friend Constance is missing. To find her, Saint Marianne must traverse the forsaken land of UnHolY SaNctuaRy. Slash enemies as R*gnarok Onl*ne’s priest armed with holy chains and magic scroll. Classic pixel-based side scrolling action platformer. Lives are limited. Brave the 5 + 1 stages and defeat the final boss to win the game.",
-    "size": "",
-    "format": "ZIP (Windows)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/106vuhq0qdv8"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/2saswdkolo8m/UnHolY_SaNctuaRy_Ver1.21.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!cB43BLaT!s5t2UMsE6Cy9COFE9fCDWZxLXOuOO5mAr12ueguoxFc"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/cnfESpWT"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/unholy-sanctuary-v1-2-1-unholy-creation/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "deviant-brew-update-5-healthpotgames",
-    "title": "Deviant Brew",
-    "version": "Update 5",
-    "version_full": "Update 5",
-    "developer": "HealthPotGames",
-    "developer_links": [
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cw/HealthPotGames"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.com/invite/NsJ6QXmhKM"
-      },
-      {
-        "label": "Twitter/X",
-        "url": "https://x.com/HealthPotGames"
+        "label": "BeetleRoid",
+        "url": "https://f95zone.to/members/beetleroid.10148328/"
       },
       {
         "label": "Itch.io",
-        "url": "https://healthpotgames.itch.io/deviant-brew"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Android, Mac",
-    "language": "English",
-    "release": "2027-01-01",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "ahegao",
-      "ai cg",
-      "anal sex",
-      "animated",
-      "big ass",
-      "big tits",
-      "creampie",
-      "exhibitionism",
-      "fantasy",
-      "furry",
-      "interracial",
-      "Mobile",
-      "monster girl",
-      "oral sex",
-      "pov",
-      "simulator",
-      "titfuck",
-      "transformation",
-      "vaginal sex"
-    ],
-    "genres": [
-      "2DCG",
-      "AI CG",
-      "Animated",
-      "Fantasy",
-      "Transformation"
-    ],
-    "overview": "",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/folder/kzR1nQSL#vVYZqlesiOUmy7DFF5Ylkg"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/l/1VssR9k3"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/uYazhoEV"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/xn4o970heseo/DeviantBrew-Update5-pc.zip"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/mgmBbtEUAtc"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/folder/kzR1nQSL#vVYZqlesiOUmy7DFF5Ylkg"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/l/1VssR9k3"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/uYazhoEV"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/xn4o970heseo/DeviantBrew-Update5-pc.zip"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/mgmBbtEUAtc"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/folder/kzR1nQSL#vVYZqlesiOUmy7DFF5Ylkg"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/l/1VssR9k3"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/uYazhoEV"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/30llvrswtefp/DeviantBrew-Update5-mac.zip"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/ydAnPgMybJw"
-        }
-      ],
-      "Android": [
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/folder/kzR1nQSL#vVYZqlesiOUmy7DFF5Ylkg"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/l/1VssR9k3"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/uYazhoEV"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/569hfslry9op/DeviantBrew-Update5-android.apk"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/QMWSbs7KHQC"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/deviant-brew-update-5-healthpotgames/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "neon-nineteen-v1-1-corpa-studios",
-    "title": "Neon Nineteen",
-    "version": "v1.1",
-    "version_full": "1.1",
-    "developer": "Corpa Studios",
-    "developer_links": [
-      {
-        "label": "Website",
-        "url": "https://play.corpacorp.com/neon19"
+        "url": "https://beetleroid.itch.io/health-points"
       },
       {
         "label": "Patreon",
-        "url": "https://www.patreon.com/cw/CorpaStudios"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Others",
-    "os": "Windows",
-    "language": "English",
-    "release": "2026-12-30",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "ahegao",
-      "ai cg",
-      "anal sex",
-      "big ass",
-      "big tits",
-      "blackmail",
-      "bukkake",
-      "cheating",
-      "corruption",
-      "creampie",
-      "dilf",
-      "fantasy",
-      "female domination",
-      "female protagonist",
-      "handjob",
-      "harem",
-      "humiliation",
-      "humor",
-      "interracial",
-      "male domination",
-      "male protagonist",
-      "masturbation",
-      "Mobile",
-      "multiple endings",
-      "netorare",
-      "oral sex",
-      "parody",
-      "sexual harassment",
-      "stripping",
-      "swinging",
-      "teasing",
-      "vaginal sex",
-      "virgin",
-      "voiced"
-    ],
-    "genres": [
-      "2DCG",
-      "AI CG",
-      "Corruption",
-      "Fantasy",
-      "Female Protagonist",
-      "Harem",
-      "Male Protagonist",
-      "Multiple Endings"
-    ],
-    "overview": "“I’m nineteen now. I don’t need a hall pass to make bad decisions.” It’s midnight, and Rae just turned nineteen. No more asking for permission, no more curfew, and definitely no more putting up with people telling her what to do. When her needy ex-boyfriend tries to ruin her birthday night, Rae decides tonight is about pushing every boundary she can find. What starts as a rebellious night in her bedroom quickly spirals into a chaotic, neon-drenched adventure through underground dive bars, exclusive VIP lounges, and wild house parties. Neon Nineteen is an interactive visual novel and choice-driven video player game featuring a continuous branching story, authentic adult AI-animated cinematography, and multiple paths that put Rae’s wildest night entirely in your hands.",
-    "size": "",
-    "format": "ZIP (Windows)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/zr8dr47P"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/amtkbdxr"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/Q2KpPgRg2S8"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/ynjwrqjyn2ke/NEON_NINETEEN_v1.1.zip"
-        },
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/s3ybpr9txbla"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/neon-nineteen-v1-1-corpa-studios/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "true-love-95-port-v0-2-14-kameleon",
-    "title": "True Love ’95 Port",
-    "version": "v0.2.14",
-    "version_full": "0.2.14",
-    "developer": "Kameleon",
-    "developer_links": [],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Godot",
-    "os": "Android, Windows, Linux, Mac",
-    "language": "English, German, Russian",
-    "release": "2027-01-01",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "bdsm",
-      "cheating",
-      "dating sim",
-      "gay",
-      "handjob",
-      "humor",
-      "japanese game",
-      "male domination",
-      "male protagonist",
-      "milf",
-      "Mobile",
-      "monster girl",
-      "multiple endings",
-      "oral sex",
-      "rape",
-      "romance",
-      "school setting",
-      "simulator",
-      "stripping",
-      "teasing",
-      "vaginal sex",
-      "virgin",
-      "voyeurism"
-    ],
-    "genres": [
-      "2DCG",
-      "Dating Sim",
-      "Japanese Game",
-      "Male Protagonist",
-      "Multiple Endings",
-      "Romance"
-    ],
-    "overview": "This is a port to Godot of the classic 1995 Japanese visual novel and bishojo dating dev simulation game developed by Software House Parsley. A 19-year-old male Japanese college senior living in the city of Meiai, pushed out by his parents to gain independence and find a partner. A day-by-day scheduling sim spanning three in-game months. Players manage daily action slots to balance stats like scholarship, appearance, physical strength, art, and passion, alongside work and fatigue management. Multiple distinct female characters can be pursued, each requiring specific stats, items, or event triggers.",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/vp931v531r1w/TrueLove95_Windows_x86_64_0.2.14_build55.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/UYCvm19G"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/uMym9kK7jhk"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/YoA9eOW1"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/m7nxk2vh5b6i/TrueLove95_Linux_x86_64_0.2.14_build55.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/57QiNcXS"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://f95zone.to/dl/22319543/?k=3673a8fc510d&h=workupload.com"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/MUARbjrn"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/tapgswtgmta8/TrueLove95_macOS_Universal_0.2.14_build55.zip"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/2KraNDHy"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/5Mx4u9yhtAL"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/xYTilxzr"
-        }
-      ],
-      "Android": [
-        {
-          "host": "DATANODES",
-          "url": "https://f95zone.to/dl/22319543/?k=c1e6caec973f&h=datanodes.to"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/TwNZTo8f"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/E6gXPZWWsp9"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/yqSJ82D4"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/true-love-95-port-v0-2-14-kameleon/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "the-reason-i-keep-visiting-the-shiraishi-family-the-side-of-her-mother-and-younger-sister-they-show-only-to-me-v1-0-studio-hoshibune",
-    "title": "The Reason I Keep Visiting the Shiraishi Family – The Side of Her Mother and Younger Sister They Show Only to Me –",
-    "version": "v1.0",
-    "version_full": "1.0",
-    "developer": "Studio Hoshibune",
-    "developer_links": [
-      {
-        "label": "DLsite",
-        "url": "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01092111.html"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Completed",
-    "os": "Windows",
-    "language": "English (AI TL)",
-    "release": "2026-12-17",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "Yes (Mosaics)",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3d game",
-      "3dcg",
-      "anal sex",
-      "animated",
-      "censored",
-      "cheating",
-      "creampie",
-      "group sex",
-      "handjob",
-      "harem",
-      "incest",
-      "internal view",
-      "japanese game",
-      "male protagonist",
-      "masturbation",
-      "milf",
-      "oral sex",
-      "romance",
-      "sex toys",
-      "simulator",
-      "teasing",
-      "vaginal sex",
-      "voiced"
-    ],
-    "genres": [
-      "3D Game",
-      "3DCG",
-      "Animated",
-      "Harem",
-      "Japanese Game",
-      "Male Protagonist",
-      "Romance"
-    ],
-    "overview": "Invited to his girlfriend Kaho’s family home two months into their relationship, the protagonist expects to have an intimate experience but loses the privacy that made it possible. Her sister Yuzu, curious about sex and not inclined to wait, gets him alone. He also walks in on Kaho’s mother Chizuru, married and long unfulfilled. Chores, shopping, dinner and the shared bathroom keep all three within earshot of each other, so every encounter happens under the table or behind a door, one wrong sound from exposure. Until the noise is noticed anyway.",
-    "size": "",
-    "format": "ZIP (Windows)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/fpnq9335r6d9"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/vnf3u3h7aztn/The_Reason_I_Keep_Visiting_the_Shiraishi_Family.zip"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!dJMSET6Q!a5wGz4-QjVzE3DYVKPkLfTliU7MV6mssoFwoW2BbLQo"
-        },
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/g5stwv83a1yfgc3"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/4QKDQw84"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/the-reason-i-keep-visiting-the-shiraishi-family-the-side-of-her-mother-and-younger-sister-they-show-only-to-me-v1-0-studio-hoshibune/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "curse-of-the-naked-v0-2-znoyy",
-    "title": "Curse of the Naked",
-    "version": "v0.2",
-    "version_full": "0.2",
-    "developer": "Znoyy",
-    "developer_links": [
-      {
-        "label": "Patreon",
-        "url": "https://patreon.com/Znoy"
-      },
-      {
-        "label": "SubscribeStar",
-        "url": "https://subscribestar.adult/znoy"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Linux, Mac",
-    "language": "English, Russian",
-    "release": "2026-12-31",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "2dcg",
-      "ai cg",
-      "exhibitionism",
-      "fantasy",
-      "female protagonist",
-      "group sex",
-      "lesbian",
-      "masturbation",
-      "oral sex",
-      "rpg",
-      "stripping",
-      "vaginal sex"
-    ],
-    "genres": [
-      "2DCG",
-      "AI CG",
-      "Fantasy",
-      "Female Protagonist",
-      "RPG"
-    ],
-    "overview": "Eliana is twenty-six, a former tribune of the royal army, proud and disciplined. Vestria, the goddess of war, curses her for a dishonourable victory: cloth on her body starts to lose its substance. To lift the curse she has to gather the shards of the goddess’s broken Mirror of Truth, and every shard asks for a sacrifice: one piece of her clothing, given up for good. Which piece goes is your choice. Travel the roads of a kingdom with strict laws on decency, meet the people along the way, and decide how far Eliana goes and with whom.",
-    "size": "",
-    "format": "ZIP (Windows / Linux / Mac)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/xnsdSYXe"
-        },
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/gm59i1sr8l8aeqr/CurseOfTheNaked-0.2-pc.zip/file"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/qfBEihU4"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/CwAAkaCQ#eCfUz1oGrxJKsDTbAdzLbGI3wX08N1ZHLtqRZlw_N3E"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/nek831fw6ku1/CurseOfTheNaked-0.2-pc.zip"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/xnsdSYXe"
-        },
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/gm59i1sr8l8aeqr/CurseOfTheNaked-0.2-pc.zip/file"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/qfBEihU4"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/CwAAkaCQ#eCfUz1oGrxJKsDTbAdzLbGI3wX08N1ZHLtqRZlw_N3E"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/nek831fw6ku1/CurseOfTheNaked-0.2-pc.zip"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/U1jRkku8"
-        },
-        {
-          "host": "MEDIAFIRE",
-          "url": "https://www.mediafire.com/file/e1554cubkm6ig80/CurseOfTheNaked-0.2-mac.zip/file"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/mI5zZIOF"
-        },
-        {
-          "host": "MEGA",
-          "url": "https://mega.nz/file/u0BVHSZY#XdrO4guioAWscgzG9M2iKBPB3DBjGqI2lp17SvoPZHo"
-        },
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/gsuhcidg07bm/CurseOfTheNaked-0.2-mac.zip"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/curse-of-the-naked-v0-2-znoyy/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "pm2-the-futa-strikes-back-ch-1-the-magical-gurl",
-    "title": "PM2: The Futa Strikes Back",
-    "version": "Ch.1",
-    "version_full": "Ch.1",
-    "developer": "The Magical Gurl",
-    "developer_links": [
-      {
-        "label": "The Magical Gurl",
-        "url": "https://f95zone.to/members/themagicalgurl.5829052/"
-      },
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cw/THEMagicalGurl"
-      },
-      {
-        "label": "SubscribeStar",
-        "url": "https://subscribestar.adult/serena-the-mg"
-      },
-      {
-        "label": "Itch.io",
-        "url": "https://themagicalgurl.itch.io/"
+        "url": "https://www.patreon.com/cw/BeetleRoid"
       },
       {
         "label": "Discord",
-        "url": "https://discord.gg/qWtcjHExP4"
-      },
-      {
-        "label": "Xitter (X)",
-        "url": "https://x.com/AsiaTHEMagicalG"
-      },
-      {
-        "label": "BlueSky",
-        "url": "https://bsky.app/profile/themagicalgurl.bsky.social"
-      },
-      {
-        "label": "FurAffinity",
-        "url": "https://www.furaffinity.net/user/themagicalgurl"
-      },
-      {
-        "label": "Linktree (All else)",
-        "url": "https://linktr.ee/AsiatheMagicalGurl"
-      }
-    ],
-    "installation": [],
-    "status": "Ongoing",
-    "engine": "Ren'Py",
-    "os": "Windows, Mac, Linux, Android",
-    "language": "English",
-    "release": "2026-12-02",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
-    "censored": "No",
-    "rating": 0.0,
-    "reviews": 0,
-    "genres_raw": [
-      "3dcg",
-      "big ass",
-      "big tits",
-      "creampie",
-      "futa/trans",
-      "futa/trans protagonist",
-      "harem",
-      "humor",
-      "Mobile",
-      "monster girl",
-      "pregnancy",
-      "sci-fi",
-      "vaginal sex"
-    ],
-    "genres": [
-      "3DCG",
-      "Harem",
-      "Sci-Fi"
-    ],
-    "overview": "This futanari COYA got a sequel? You are asked to undertake a journey no human has ever taken and impregnate women along the way. Can you truly box god?",
-    "size": "",
-    "format": "ZIP (Windows / Mac / Linux) · APK (Android)",
-    "changelog": [],
-    "faq": [],
-    "reviews_list": [],
-    "cover_url": "",
-    "screenshots": [],
-    "mirrors": {
-      "Windows": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/t62t0pcbxhqg/PM2TFSBChapter1-CHAPTER1-pc.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/1eyKvdYM"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/NdwvZyKa"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/SGDXPL5rV2f"
-        }
-      ],
-      "Linux": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/t62t0pcbxhqg/PM2TFSBChapter1-CHAPTER1-pc.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/1eyKvdYM"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/NdwvZyKa"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/SGDXPL5rV2f"
-        }
-      ],
-      "Mac": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/p4fbjwz89bhw/PM2TFSBChapter1-CHAPTER1-mac.zip"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/aHKJ1i0J"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/Ck516xhh"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/Rfthe5MpJhq"
-        }
-      ],
-      "Android": [
-        {
-          "host": "DATANODES",
-          "url": "https://datanodes.to/qp9dn7on7wpm/pm2.tfsb-release.apk"
-        },
-        {
-          "host": "GOFILE",
-          "url": "https://gofile.io/d/KRBeZQda"
-        },
-        {
-          "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/97MmSqPL"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://f95zone.to/dl/22839782/?k=f9a743798a19&h=workupload.com"
-        }
-      ]
-    },
-    "source_url": "https://f95zone.to.it/pm2-the-futa-strikes-back-ch-1-the-magical-gurl/",
-    "source": "f95zone.to.it"
-  },
-  {
-    "slug": "gamer-struggles-v0-3-5-the-cumbusters",
-    "title": "Gamer Struggles",
-    "version": "v0.3.5",
-    "version_full": "0.3.5",
-    "developer": "The Cumbusters",
-    "developer_links": [
-      {
-        "label": "Patreon",
-        "url": "https://www.patreon.com/cumbusters"
-      },
-      {
-        "label": "Itch.io",
-        "url": "https://cumbusters.itch.io/"
-      },
-      {
-        "label": "X (Twitter)",
-        "url": "https://twitter.com/CCumbusters"
+        "url": "https://discord.com/invite/q8UDHu35m8"
       }
     ],
     "installation": [],
@@ -1162,42 +28,27 @@
     "engine": "Unity",
     "os": "Windows, Android",
     "language": "English",
-    "release": "2026-12-31",
-    "updated": "2027-01-01",
-    "published": "2027-01-01",
+    "release": "2026-06-29",
+    "updated": "2027-01-03",
+    "published": "2027-01-02",
     "censored": "No",
     "rating": 0.0,
     "reviews": 0,
     "genres_raw": [
-      "2d game",
-      "2dcg",
-      "adventure",
-      "ahegao",
-      "animated",
-      "creampie",
-      "fantasy",
-      "female protagonist",
-      "furry",
-      "lesbian",
-      "male domination",
+      "3dcg",
+      "big ass",
+      "big tits",
+      "male protagonist",
+      "management",
       "Mobile",
-      "monster",
-      "monster girl",
-      "oral sex",
-      "rape",
-      "sexual harassment",
-      "side-scroller",
-      "vaginal sex"
+      "simulator"
     ],
     "genres": [
-      "2D Game",
-      "2DCG",
-      "Adventure",
-      "Animated",
-      "Fantasy",
-      "Female Protagonist"
+      "3DCG",
+      "Male Protagonist",
+      "Management"
     ],
-    "overview": "After years of rotting inside her room, Chiro finally gets kicked out for being a filthy, good for nothing, socially awkward, gamer. Will she change her ways and integrate into society, or will she sink further into degeneracy?",
+    "overview": "Health Points is a turn-based management simulation game inspired by classics like Lab Rats 2. You take on the role of a director running a specialized firm. Your goal? To research, manufacture, and dominate the market while managing a roster of unique characters.",
     "size": "",
     "format": "ZIP (Windows) · APK (Android)",
     "changelog": [],
@@ -1209,49 +60,1298 @@
       "Windows": [
         {
           "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/nz8yg7escjk8"
+          "url": "https://bzzhr.to/vuhqd2g8raki"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/5myn6qlq7cy2/Gamer_Struggles_0.3.5_Win.zip"
+          "url": "https://datanodes.to/9x03n5optd63/HealthPoints_v0.3.2.9-PC.zip"
         },
         {
-          "host": "MEGA",
-          "url": "https://mega.nz/#!1HE2kYjQ!mgXYdErhYN9Mxm8PE6w3p4atH244U65oIqNZr2xEyLI"
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/u2RUTsCC"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/HbiY86PJ"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/HQeASNs6q5H"
+          "url": "https://pixeldrain.com/u/MXdXGX8j"
         }
       ],
       "Android": [
         {
           "host": "BUZZHEAVIER",
-          "url": "https://bzzhr.to/a4xtyd76ewoq"
+          "url": "https://bzzhr.to/s1jhwsusnsms"
         },
         {
           "host": "DATANODES",
-          "url": "https://datanodes.to/soxo8mwfchyg/Gamer_Struggles_0.2.4.1.apk"
+          "url": "https://datanodes.to/i2e2d8gcwrfq/HealthPoints_v0.3.2.9-ANDROID.apk"
         },
         {
-          "host": "MEGA",
-          "url": "https://f95zone.to/dl/12790151/?k=9b694a9b9cec&h=mega.nz"
+          "host": "GOFILE",
+          "url": "https://f95zone.to/dl/19004498/?k=b348959ec1a8&h=gofile.io"
         },
         {
           "host": "PIXELDRAIN",
-          "url": "https://pixeldrain.com/u/ZKhd636o"
-        },
-        {
-          "host": "WORKUPLOAD",
-          "url": "https://workupload.com/file/uN8Pu4Df84b"
+          "url": "https://pixeldrain.com/u/ZZrMfgFf"
         }
       ]
     },
-    "source_url": "https://f95zone.to.it/gamer-struggles-v0-3-5-the-cumbusters/",
+    "source_url": "https://f95zone.to.it/health-points-v0-3-2-9-beetleroid/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "blossom-of-pleasure-v0-425-bildur",
+    "title": "Blossom of Pleasure",
+    "version": "v0.425",
+    "version_full": "0.425",
+    "developer": "Bildur",
+    "developer_links": [
+      {
+        "label": "Bildur",
+        "url": "https://f95zone.to/members/bildur.3403920/"
+      },
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/BildurTyr"
+      },
+      {
+        "label": "Subscribestar",
+        "url": "https://subscribestar.adult/bildur"
+      },
+      {
+        "label": "Discord",
+        "url": "https://discord.gg/nvSmHv9xnx"
+      },
+      {
+        "label": "Itch.io",
+        "url": "https://bildur.itch.io/blossom-of-pleasure"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "outdated commands have been updated",
+    "os": "Windows, Linux, Android",
+    "language": "English",
+    "release": "2027-01-02",
+    "updated": "2027-01-02",
+    "published": "2027-01-02",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "3dcg",
+      "adventure",
+      "animated",
+      "bdsm",
+      "big tits",
+      "corruption",
+      "creampie",
+      "drugs",
+      "female domination",
+      "footjob",
+      "furry",
+      "graphic violence",
+      "harem",
+      "humiliation",
+      "incest",
+      "internal view",
+      "male domination",
+      "male protagonist",
+      "masturbation",
+      "milf",
+      "mind control",
+      "Mobile",
+      "netorare",
+      "oral sex",
+      "point & click",
+      "pregnancy",
+      "sandbox",
+      "scat",
+      "sissification",
+      "slave",
+      "spanking",
+      "teasing",
+      "trainer",
+      "transformation",
+      "urination",
+      "vaginal sex",
+      "virgin",
+      "voyeurism"
+    ],
+    "genres": [
+      "3DCG",
+      "Adventure",
+      "Animated",
+      "Corruption",
+      "Harem",
+      "Male Protagonist",
+      "Sandbox",
+      "Transformation"
+    ],
+    "overview": "They taught you to kneel. They never told you why they were afraid. Rory never intended to challenge the Empire. He only wanted to know why pieces of his life were missing. The answers lead beneath the city, into secret laboratories and experiments that should have stayed buried. When his suppressed power awakens, the search for truth becomes a fight to keep it out of the wrong hands. Choose a Dominant, Submissive, or Switcher path as the hunt for answers draws you into dangerous missions, desperate escapes, and intimate betrayals. Pursue the women and desires that tempt you, uncover the Empire’s secrets, and decide whether to claim power, surrender to it, or hide yours in plain sight.",
+    "size": "approx. ~200 MB",
+    "format": "ZIP (Windows / Linux) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/ANJ3kIjA#imUpRziXLP9fMSSWl3vgHCgESAc_k1TxW7r8AdwZCJ8"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/fvcvBsKT"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file_premium/qkfra3lao9vovqp/BlossomOfPleasure-0.425-pc.zip/file"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/hznje19cvk5o"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/g3cgh5kxvozc/BlossomOfPleasure-0.425-pc.zip"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/ANJ3kIjA#imUpRziXLP9fMSSWl3vgHCgESAc_k1TxW7r8AdwZCJ8"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/fvcvBsKT"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file_premium/qkfra3lao9vovqp/BlossomOfPleasure-0.425-pc.zip/file"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/hznje19cvk5o"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/g3cgh5kxvozc/BlossomOfPleasure-0.425-pc.zip"
+        }
+      ],
+      "Android": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/URoHzSaQ#DH9n9IDL5727nzquSfK9uf7nvQR0TB6-Gm-i8c7pesc"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/fxro9V6v"
+        },
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file_premium/twzpgrhv7w3q72u/bildur.blossom.of.pleasure-0.425-release.apk/file"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/g59tffxqk5rv"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/fwvtwdte5qbn/BlossomOfPleasure-0.425.apk"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/blossom-of-pleasure-v0-425-bildur/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "slice-of-venture-remake-v0-60-ark-thompson-blue-axolotl",
+    "title": "Slice of Venture Remake",
+    "version": "v0.60",
+    "version_full": "0.60",
+    "developer": "Ark Thompson/Blue Axolotl",
+    "developer_links": [
+      {
+        "label": "Pixiv",
+        "url": "https://blueaxolotl.fanbox.cc/"
+      },
+      {
+        "label": "Discord",
+        "url": "https://discord.gg/u6XMvNW"
+      },
+      {
+        "label": "Ko-fi",
+        "url": "https://ko-fi.com/arkthompson"
+      },
+      {
+        "label": "Website",
+        "url": "https://blueaxolotl.com/home"
+      },
+      {
+        "label": "Subscribestar",
+        "url": "https://subscribestar.adult/ark-thompson"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "RPGM",
+    "os": "Windows, Mac",
+    "language": "English",
+    "release": "2026-12-29",
+    "updated": "2026-01-02",
+    "published": "2027-01-02",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2d game",
+      "2dcg",
+      "anal sex",
+      "animated",
+      "bestiality",
+      "big ass",
+      "big tits",
+      "creampie",
+      "female protagonist",
+      "groping",
+      "group sex",
+      "handjob",
+      "incest",
+      "lactation",
+      "lesbian",
+      "loli",
+      "male domination",
+      "masturbation",
+      "monster girl",
+      "oral sex",
+      "pregnancy",
+      "rpg",
+      "sandbox",
+      "scat",
+      "sexual harassment",
+      "shota",
+      "spanking",
+      "titfuck",
+      "urination",
+      "vaginal sex"
+    ],
+    "genres": [
+      "2D Game",
+      "2DCG",
+      "Animated",
+      "Female Protagonist",
+      "RPG",
+      "Sandbox"
+    ],
+    "overview": "A remake of Slice of Venture: A New Start",
+    "size": "",
+    "format": "ZIP (Windows / Mac)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/3s75an9snk6q"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/tws3smi2iwwc/Slice_of_Venture_Remake_v0.6.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!dV9AlAQa!lxpQcXBWAC58ANwg-A0sMqNoGyQjOqDqzOH7NHjR-HI"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/Zz3ukLPL"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/w2rcyrnfsv1e"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/ug1fax3ccmsi/Slice_of_Venture_Remake_v0.55_-_Mac.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!8M9zUJyZ!VsbSPqAYhFqkFRYOPEHKFE8RJNJmwbP5zSUfeCzneC4"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/M2ugd3Re"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/slice-of-venture-remake-v0-60-ark-thompson-blue-axolotl/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "in-the-limbo-v0-94-hengokustudio",
+    "title": "In The Limbo",
+    "version": "v0.94",
+    "version_full": "0.94",
+    "developer": "HengokuStudio",
+    "developer_links": [
+      {
+        "label": "DLsite",
+        "url": "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG01000205.html"
+      },
+      {
+        "label": "Ci-en",
+        "url": "https://ci-en.dlsite.com/creator/22872?_gl=1*1ny464p*_gcl_au*MTQ4MDA3Njc5Ni4xNzE3Nzg4NTU5LjE3NTcxMTg0Ny4xNzE4NDEzNjg0LjE3MTg0MTQzNDU."
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Unity",
+    "os": "Windows",
+    "language": "English, Japanese",
+    "release": "2026-12-31",
+    "updated": "2027-01-02",
+    "published": "2027-01-02",
+    "censored": "Yes (Mosaics)",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "3d game",
+      "adventure",
+      "animated",
+      "big ass",
+      "big tits",
+      "censored",
+      "combat",
+      "creampie",
+      "drugs",
+      "fantasy",
+      "female protagonist",
+      "futa/trans",
+      "graphic violence",
+      "groping",
+      "humiliation",
+      "japanese game",
+      "lesbian",
+      "oral sex",
+      "rape",
+      "shooter",
+      "teasing",
+      "urination",
+      "vaginal sex"
+    ],
+    "genres": [
+      "3D Game",
+      "Adventure",
+      "Animated",
+      "Fantasy",
+      "Female Protagonist",
+      "Japanese Game"
+    ],
+    "overview": "In the year 2041, when all humans have become female (including futanari), you visit the notorious crime city “Limbo” for money and fame. In this city where conspiracy desires swirl and gang organizations and dark corporations fight for territory, you become a rootless person who does not belong to any faction and start to rise from petty criminal business…",
+    "size": "",
+    "format": "ZIP (Windows)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/zepr9sfe4v8a"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/bzmscvl8qk0h/In_The_Limbo_0.94.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!kdFx1a5I!vkQC3R0aPsE32B26QY2BCRYjEEkZ3JQ-LoaK5RBe48Y"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/BdGWoeM5"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/f8Ker7L5cnH"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/in-the-limbo-v0-94-hengokustudio/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "2010kawaiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii-v1-0-nonhumans",
+    "title": "2010kawaiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "version": "v1.0",
+    "version_full": "1.0",
+    "developer": "nonhumans",
+    "developer_links": [
+      {
+        "label": "nonhumans",
+        "url": "https://f95zone.to/members/nonhumans.4995773/"
+      },
+      {
+        "label": "Itch.io",
+        "url": "https://nonhumans.itch.io/"
+      },
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/dianus"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Others",
+    "os": "Windows, Android, Linux",
+    "language": "English",
+    "release": "2027-01-01",
+    "updated": "2027-01-02",
+    "published": "2027-01-02",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "animated",
+      "bdsm",
+      "bukkake",
+      "furry",
+      "group sex",
+      "humor",
+      "interracial",
+      "Mobile",
+      "multiple penetration",
+      "oral sex",
+      "rape",
+      "tentacles",
+      "vaginal sex"
+    ],
+    "genres": [
+      "2DCG",
+      "Animated"
+    ],
+    "overview": "Cute girls doing cute GROSS things in the bEsT 2010s gAMe eVeR",
+    "size": "",
+    "format": "ZIP (Windows / Linux) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/f8PHpzoU"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/archive/D2xNFfxqYz"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/7qBkSBSR#Mrkk3vQx6vPHCDPZnzInNaO0_lD7c5ck_DGJ26MYpkE"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/xp5y8ucsk6yt/2010kawaiiiiiiiiiii_v1.zip"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/xEYGt56M"
+        }
+      ],
+      "Android": [
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/UDrfbd2k"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/archive/D2xNFfxqYz"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/eqowCLKK#hNN4UkvxwrrSaC3hrnDPTnpAOe0XDRCQFaIXSjCrhMA"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://f95zone.to/dl/22843390/?k=4015a94f2309&h=datanodes.to"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/d0MI6H3t"
+        }
+      ],
+      "Linux": []
+    },
+    "source_url": "https://f95zone.to.it/2010kawaiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii-v1-0-nonhumans/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "the-demon-lords-lover-v0-21-55-ayumu98",
+    "title": "The Demon Lord’s Lover",
+    "version": "v0.21.55",
+    "version_full": "0.21.55",
+    "developer": "ayumu98",
+    "developer_links": [
+      {
+        "label": "Itch.io",
+        "url": "https://ayumu98.itch.io/"
+      },
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/ayumu98"
+      },
+      {
+        "label": "Discord",
+        "url": "https://discord.gg/mDyS2EW588"
+      },
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/3569820/The_Demon_Lords_Lover/"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Others",
+    "os": "Windows, Mac, Linux, Android",
+    "language": "English",
+    "release": "2027-01-02",
+    "updated": "2027-01-02",
+    "published": "2027-01-02",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2d game",
+      "2dcg",
+      "adventure",
+      "animated",
+      "big ass",
+      "big tits",
+      "dating sim",
+      "fantasy",
+      "humor",
+      "male protagonist",
+      "Mobile",
+      "rpg",
+      "strategy",
+      "turn based combat",
+      "vaginal sex",
+      "virgin"
+    ],
+    "genres": [
+      "2D Game",
+      "2DCG",
+      "Adventure",
+      "Animated",
+      "Dating Sim",
+      "Fantasy",
+      "Male Protagonist",
+      "RPG",
+      "Strategy",
+      "Turn Based Combat"
+    ],
+    "overview": "The Demon Lord’s Lover is a roguelike rpg and adult dating sim. Explore the ever-changing dungeon, battle enemies in turn-based, grid-based tactical combat, and develop relationships with various heroines.",
+    "size": "approx. ~1 GB",
+    "format": "ZIP (Windows / Mac / Linux) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://f95zone.to/dl/14742720/?k=ec6f807ab7f5&h=bzzhr.to"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!SgYjyISZ!mo7RMhqJ7D0M1lPj0eVUhuGgNFgxIDNFl0P7ghQwscY"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/PAHy3xFy"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/JGbNcsXN8qz"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/fl24w3k68bz5"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!L8wmlZ5C!QdcaG9qqk2JPm3eG4q3_vEXn7YQ_RW8Rzw5QcR0wjlI"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/fXtUk3Bt"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/RwVr7jP8AfG"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/62yd32fvkedz"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!y4YjUBLa!HGsKDRSwvM976EMPW4DuSFZ8sZqilSg9z8m6gjH68SE"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/Aw79ow9q"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/JFGvhDCWGQE"
+        }
+      ],
+      "Android": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://f95zone.to/dl/14742720/?k=c724fb856005&h=bzzhr.to"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!HgpxyZaA!ncQlkNd3RqpDb9b5WzreVWjw2bv4cfbFho0G7Zfl6QQ"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/cdVt9uwy"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/8AB2ft9n9Bd"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/the-demon-lords-lover-v0-21-55-ayumu98/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "tabletop-bornstar-v0-96-basilicata",
+    "title": "TableTop BornStar",
+    "version": "v0.96",
+    "version_full": "0.96",
+    "developer": "Basilicata",
+    "developer_links": [
+      {
+        "label": "Patreon",
+        "url": "http://www.patreon.com/basilicata"
+      },
+      {
+        "label": "Subscribestar",
+        "url": "https://subscribestar.adult/basilicata"
+      },
+      {
+        "label": "Itch.io",
+        "url": "https://basilicata.itch.io/ttps"
+      },
+      {
+        "label": "Discord",
+        "url": "https://discord.com/invite/3PxX7kvnyj"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Ren'Py",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English",
+    "release": "2026-11-19",
+    "updated": "2027-01-01",
+    "published": "2027-01-02",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "adventure",
+      "ahegao",
+      "anal sex",
+      "animated",
+      "big ass",
+      "big tits",
+      "blackmail",
+      "corruption",
+      "creampie",
+      "drugs",
+      "exhibitionism",
+      "female domination",
+      "female protagonist",
+      "footjob",
+      "groping",
+      "group sex",
+      "handjob",
+      "harem",
+      "humor",
+      "lesbian",
+      "male protagonist",
+      "management",
+      "masturbation",
+      "milf",
+      "Mobile",
+      "multiple endings",
+      "multiple protagonist",
+      "oral sex",
+      "pov",
+      "pregnancy",
+      "romance",
+      "sex toys",
+      "sexual harassment",
+      "spanking",
+      "stripping",
+      "teasing",
+      "titfuck",
+      "trainer",
+      "vaginal sex",
+      "voiced"
+    ],
+    "genres": [
+      "2DCG",
+      "Adventure",
+      "Animated",
+      "Corruption",
+      "Female Protagonist",
+      "Harem",
+      "Male Protagonist",
+      "Management",
+      "Multiple Endings",
+      "Romance"
+    ],
+    "overview": "TableTop BornStar (aka TableTop PornStar) is an adult visual novel game with tabletop (dice and cards) gameplay, set in Hollywood in 1999 and its main fetish is corruption. Y ou control a washed-up talent agent, currently under house arrest. Confined in his office, he tries to guide Mary Jane , a young, pretty country girl who dreams of being an actress, to fame and riches. Whether he takes advantage of her or sincerely tries to help her through life is up to you.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/4ep13AxS#MBygUti6yRYDKVHOhGUTI0s9NVQXcd5d3_aJD3OrsOo"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/b886029cust8"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/MsdR4zgf"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/zhQXER6PqtE"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/4ep13AxS#MBygUti6yRYDKVHOhGUTI0s9NVQXcd5d3_aJD3OrsOo"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/b886029cust8"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/MsdR4zgf"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/zhQXER6PqtE"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/4K413AQJ#tOOLZi4cdvtA_I0fQ_tLRUXte-CiJMmXuTDwqfGDjj4"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/zmxqcefnze22"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/qs96Y37e"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/tgPQTZRekD3"
+        }
+      ],
+      "Android": [
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/file/IfgBWKIK#VqYMOr5T8VL0qSuvBd_xUPkm4whFwCbbsJfxbDlLlSs"
+        },
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/ztkt01l2ij4y"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/xaBeVCC1"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/SBxvp9TgTm7"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/tabletop-bornstar-v0-96-basilicata/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "naughtyphone-v0-7-beta-arci-games",
+    "title": "NaughtyPhone",
+    "version": "v0.7 Beta",
+    "version_full": "0.7.0 Beta",
+    "developer": "ARCI Games",
+    "developer_links": [
+      {
+        "label": "itch.io",
+        "url": "https://arcigames.itch.io/naughtyphone"
+      },
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/ARCIGames"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Unity",
+    "os": "Windows, Android",
+    "language": "English, Spanish, German, Portuguese (Brazil)",
+    "release": "2026-10-01",
+    "updated": "2027-01-02",
+    "published": "2027-01-02",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ai cg",
+      "big tits",
+      "cosplay",
+      "dating sim",
+      "female domination",
+      "footjob",
+      "male domination",
+      "male protagonist",
+      "masturbation",
+      "Mobile",
+      "multiple endings",
+      "romance"
+    ],
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Dating Sim",
+      "Male Protagonist",
+      "Multiple Endings",
+      "Romance"
+    ],
+    "overview": "Step inside an interactive mobile simulation featuring a dating app, private chats, dynamic social feeds, direct messages, deep story branches, and unlockable explicit rewards. Swipe and match with new girls, text the ones from your everyday life or slide into the DMs of the ones you follow, shape your relationships through your choices, discover intimate secrets, and navigate dozens of narrative paths.",
+    "size": "",
+    "format": "ZIP (Windows) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/qvnlgbixrxlajlr/NaughtyPhone_v0.7.0_Windows.zip/file"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/dect38odvyk6/NaughtyPhone_v0.7.0_Windows.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!5A1gxZyb!gJ28Nt6LxRRUOuH8mnK14oxr0HjS1m3D38-odKT6Hgw"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/VbMXp8iC"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/teQeCSx47mu"
+        }
+      ],
+      "Android": [
+        {
+          "host": "MEDIAFIRE",
+          "url": "https://www.mediafire.com/file/vqtun50h7w6y5ue/NaughtyPhone_v0.7.0_Android.apk/file"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/zyacnahzf6a1/NaughtyPhone_v0.7.0_Android.apk"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!oZ1RFQZC!LlEhwyv7MyzeJOKMJOSMNkNBRo4kb2qFQui_QYqfCCM"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/tdqtjSiD"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/B2F6jLYwMTX"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/naughtyphone-v0-7-beta-arci-games/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "married-technically-ch-1-2-v0-2-4-midnight-ink-games",
+    "title": "Married, Technically",
+    "version": "Ch. 1–2 v0.2.4",
+    "version_full": "Ch. 1–2 (0.2.4, free)",
+    "developer": "Midnight Ink Games",
+    "developer_links": [
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/cw/MidnightInkGames"
+      },
+      {
+        "label": "itch.io",
+        "url": "https://midnightinkgames.itch.io/married-technically"
+      },
+      {
+        "label": "Discord",
+        "url": "https://discord.gg/UYXSy6RfnG"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Others",
+    "os": "Windows, Android, Mac, Linux",
+    "language": "English, German, Spanish, Portuguese, Russian, Turkish, Simplified Chinese, Italian",
+    "release": "2026-11-26",
+    "updated": "2026-12-26",
+    "published": "2027-01-02",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "ai cg",
+      "male protagonist",
+      "romance",
+      "simulator",
+      "swinging",
+      "teasing",
+      "text based",
+      "voyeurism"
+    ],
+    "genres": [
+      "AI CG",
+      "Male Protagonist",
+      "Romance"
+    ],
+    "overview": "Your wife asks the question first. Then it’s your turn. Sofia is at a hotel bar in New York with a drink in her hand and her best friend beside her. You are home in Chicago with your phone. She has something to tell you, and something to ask. Whatever you answer decides how far the night goes. Married, Technically is an adult interactive story that plays out entirely on a phone: messages arrive as the night unfolds, her photos and short videos follow, and every reply is yours. An open marriage with one rule: tell each other everything. How hard that rule is to keep is the story.",
+    "size": "",
+    "format": "ZIP (Windows / Mac / Linux) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/b6wijok64iaa"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/1dipwbz7ifi1/Married_Technically_0.2.4_Windows.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!mWxH0BzR!62f5cisDThMqXecm_D6o0gDd-H92NTuKbG8PsIc55yA"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/wUSpSrKb"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/m5PqZF4Y6AF"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/pue3o4phqlsx"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/zgg1ulx734wd/Married_Technically_0.2.4_Linux.tar.gz"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://f95zone.to/dl/22282077/?k=f479f3483430&h=mega.nz"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/takTDrZN"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/2akst5xUHv9"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/26y4fuh6fk5c"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/qc4o252zna6i/Married_Technically_0.2.4_macOS_Apple_Silicon.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!KDIiGaQa!yjzFxn_yLaRRvJbx843T7ioOXaBvKhpxylxsbIwAV9s"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/e8hPxVE9"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/FEu6zKuGB75"
+        }
+      ],
+      "Android": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/9kpqnq7h9qgz"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/02jsdkj48hfp/Married_Technically_0.2.4.apk"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!KH41gCya!QHDNtFgbVVM0zrRIDLwEjKHk64vzOQDEUSiRYgqeW0Q"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/AGJzduYi"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/KfkmPmvAzhm"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/married-technically-ch-1-2-v0-2-4-midnight-ink-games/",
+    "source": "f95zone.to.it"
+  },
+  {
+    "slug": "raider-trainer-v0-09-3-overworked-peon",
+    "title": "Raider Trainer",
+    "version": "v0.09.3",
+    "version_full": "0.09.3",
+    "developer": "Overworked Peon",
+    "developer_links": [
+      {
+        "label": "Patreon",
+        "url": "https://www.patreon.com/cw/OverworkedPeonGames"
+      },
+      {
+        "label": "Subscribestar",
+        "url": "https://subscribestar.adult/overworked-peon-games"
+      },
+      {
+        "label": "Discord",
+        "url": "https://discord.com/invite/ZyRcHzub7z"
+      },
+      {
+        "label": "Itch.io",
+        "url": "https://overworked-peon.itch.io/"
+      },
+      {
+        "label": "Twitter",
+        "url": "https://x.com/Overworked78328"
+      },
+      {
+        "label": "Bsky",
+        "url": "https://bsky.app/profile/overworked-peon.bsky.social"
+      }
+    ],
+    "installation": [],
+    "status": "Ongoing",
+    "engine": "Others",
+    "os": "Windows, Linux, Mac, Android",
+    "language": "English, French, German, Spanish, Portuguese, Russian, Chinese",
+    "release": "2026-12-30",
+    "updated": "2027-01-02",
+    "published": "2027-01-02",
+    "censored": "No",
+    "rating": 0.0,
+    "reviews": 0,
+    "genres_raw": [
+      "2dcg",
+      "ai cg",
+      "animated",
+      "big ass",
+      "big tits",
+      "dystopian setting",
+      "fantasy",
+      "handjob",
+      "humiliation",
+      "interracial",
+      "male domination",
+      "male protagonist",
+      "milf",
+      "Mobile",
+      "oral sex",
+      "parody",
+      "prostitution",
+      "religion",
+      "sandbox",
+      "trainer"
+    ],
+    "genres": [
+      "2DCG",
+      "AI CG",
+      "Animated",
+      "Fantasy",
+      "Male Protagonist",
+      "Sandbox"
+    ],
+    "overview": "Raider Trainer is an adult sandbox VN about Agrahab, a kingdom that got rid of prudish fanatical tyranny and brought sexual freedom back. Sex, rank, bribes, guns, Training, jealous men, dangerous women, and a kingdom trying very hard not to crawl back into pious rot. Expect story quests, sandbox exploration, adult comedy, dating, a lot of mini-games, and Jaffar solving crises with a cigar in his mouth and very little respect for anyone’s dignity.",
+    "size": "",
+    "format": "ZIP (Windows / Linux / Mac) · APK (Android)",
+    "changelog": [],
+    "faq": [],
+    "reviews_list": [],
+    "cover_url": "",
+    "screenshots": [],
+    "mirrors": {
+      "Windows": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/zcdb5pngoqup"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!3LQgEQTZ!q-FyRke8hIrFI6p3a_LQ6NBqrtcrH9ntijIa8-v1b6k"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/ghsnVGNU"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/waJWtCxUu4f"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/6pyvfkah7cy4/raider-trainer-win-linux-v0.08.1.zip"
+        }
+      ],
+      "Mac": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/3yf88stoeulp"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!WXwG3IKR!HP-Yb3ZUJXuI6qija0_PN_QigzxIkAnk6WKpUA0oCTo"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/bo3BdV3A"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/5xTJYtH8WLv"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/bjk5jrolvn81/raider-trainer-mac-v0.08.1.zip"
+        }
+      ],
+      "Android": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/bjxusqlerp7l"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!2SZGlSTR!o57Z-nFZjjP7vHHM7d2LHccEWQS2HgQI5RYL64Z1sYA"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/kTZW1h1c"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/tbDskx8QTcb"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/wfn8y65knhii/com.overworkedpeongames.raidertrainer-0.08.1-1792785623-release.apk"
+        },
+        {
+          "host": "GOFILE",
+          "url": "https://gofile.io/d/RUYrT8lZ"
+        }
+      ],
+      "Linux": [
+        {
+          "host": "BUZZHEAVIER",
+          "url": "https://bzzhr.to/2hi0wubnm1c1"
+        },
+        {
+          "host": "DATANODES",
+          "url": "https://datanodes.to/6pyvfkah7cy4/raider-trainer-win-linux-v0.08.1.zip"
+        },
+        {
+          "host": "MEGA",
+          "url": "https://mega.nz/#!0R8ERDqL!oCiSad8j3LDzcUCWFUojnFwplkMseUjWoxteU5stpGY"
+        },
+        {
+          "host": "PIXELDRAIN",
+          "url": "https://pixeldrain.com/u/WpfszySL"
+        },
+        {
+          "host": "WORKUPLOAD",
+          "url": "https://workupload.com/file/W9NHCMeesNG"
+        }
+      ]
+    },
+    "source_url": "https://f95zone.to.it/raider-trainer-v0-09-3-overworked-peon/",
     "source": "f95zone.to.it"
   },
   {
